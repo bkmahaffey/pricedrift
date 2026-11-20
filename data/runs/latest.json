@@ -1,213 +1,253 @@
 {
-  "ranAt": "2026-11-13T14:32:24.784Z",
-  "ts": "20261113143224",
+  "ranAt": "2026-11-20T15:25:26.650Z",
+  "ts": "20261120152526",
   "checked": 265,
   "changed": [],
   "confirmed": [
     {
-      "slug": "appwrite",
-      "headline": "Appwrite: 17 prices, 10 limits changed (removed “Daily backups stored for 7 days”; added “1 member”)",
+      "slug": "ably",
+      "headline": "Ably: 32 prices, 10 limits, 96 plan names changed (removed “$2.50”; added “1K monthly active users. Free: $0. Pro: $29. …”)",
       "material": true
     },
     {
-      "slug": "better-stack",
-      "headline": "Better Stack: 1 price changed (removed “$5 per million tokens”)",
+      "slug": "1password",
+      "headline": "1Password: 2 prices, 2 limits changed (removed “$24.95”; added “$2.49 / user”)",
       "material": true
     },
     {
-      "slug": "bitbucket",
-      "headline": "Bitbucket: 2 prices changed (removed “$7.25”; added “$8”)",
-      "material": true
-    },
-    {
-      "slug": "buildkite",
-      "headline": "Buildkite: 8 prices, 7 limits changed (removed “250GB/month”; added “250GB/month Then $0.05/GB-month overage”)",
-      "material": true
-    },
-    {
-      "slug": "buttondown",
-      "headline": "Buttondown: 1 price changed ($9 → $29)",
-      "material": true
-    },
-    {
-      "slug": "cloudflare-d1",
-      "headline": "Cloudflare D1: 5 prices changed (added “Databases: The Workers Paid plan includes 100…”)",
-      "material": true
-    },
-    {
-      "slug": "cloudflare",
-      "headline": "Cloudflare: 15 prices, 5 limits, 5 plan names changed (added “50 GB / month”)",
-      "material": true
-    },
-    {
-      "slug": "azure-functions",
-      "headline": "Azure Functions: 2 plan names changed",
-      "material": true
-    },
-    {
-      "slug": "cloudflare-d1",
-      "headline": "Cloudflare D1: 2 prices, 4 limits changed (2 → 1)",
-      "material": true
-    },
-    {
-      "slug": "cloudflare-stream",
-      "headline": "Cloudflare Stream: pricing page text changed (no price or limit change detected)",
+      "slug": "amplitude",
+      "headline": "Amplitude: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "cloudflare-r2",
-      "headline": "Cloudflare R2: 1 price changed (added “First 100,000 included + $0.10 per additional…”)",
-      "material": true
-    },
-    {
-      "slug": "cloudflare-zero-trust",
-      "headline": "Cloudflare Zero Trust: pricing page text changed (no price or limit change detected)",
+      "slug": "aws-free-tier",
+      "headline": "AWS Free Tier: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "cockroachdb",
-      "headline": "CockroachDB Cloud: pricing page text changed (no price or limit change detected)",
-      "material": false
-    },
-    {
-      "slug": "cohere",
-      "headline": "Cohere: pricing page text changed (no price or limit change detected)",
-      "material": false
-    },
-    {
-      "slug": "cursor",
-      "headline": "Cursor: 26 prices, 1 limit, 14 plan names changed (removed “$20 / mo.”; added “$0 /month”)",
+      "slug": "brevo",
+      "headline": "Brevo: 3 prices changed (added “Starter: $9 per month in USD, or $97 per year.”)",
       "material": true
     },
     {
-      "slug": "depot",
-      "headline": "Depot: 19 prices, 14 limits, 2 plan names changed (removed “$0.04 / minute”; added “2,000 minutes Shared by all three”)",
-      "material": true
-    },
-    {
-      "slug": "docker",
-      "headline": "Docker: 5 prices, 1 plan name changed (removed “500 minutes: $25”)",
-      "material": true
-    },
-    {
-      "slug": "fathom",
-      "headline": "Fathom Analytics: pricing page text changed (no price or limit change detected)",
+      "slug": "checkly",
+      "headline": "Checkly: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "github",
-      "headline": "GitHub: 13 prices, 9 limits, 69 plan names changed (2,000 removed; 3,000 removed)",
+      "slug": "circleci",
+      "headline": "CircleCI: 1 price, 1 limit, 2 plan names changed (removed “Up to $20,000 in free compute credits for qua…”; added “Each plan includes a free monthly threshold: …”)",
       "material": true
     },
     {
-      "slug": "github",
-      "headline": "GitHub: 6 prices changed (10 → $0.06)",
+      "slug": "convex",
+      "headline": "Convex: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "deno-deploy",
+      "headline": "Deno Deploy: 4 prices, 2 limits changed (removed “5 GiB”)",
       "material": true
     },
     {
-      "slug": "github-pages",
-      "headline": "GitHub Pages: pricing page text changed (no price or limit change detected)",
+      "slug": "descope",
+      "headline": "Descope: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "google-colab",
-      "headline": "Google Colab: pricing page text changed (no price or limit change detected)",
+      "slug": "fal",
+      "headline": "fal: 101 prices, 20 limits, 2 plan names changed ($1.89 → $2.49)",
+      "material": true
+    },
+    {
+      "slug": "fal",
+      "headline": "fal: 1 price changed (added “Yellow: $1 - $ 2.50”)",
+      "material": true
+    },
+    {
+      "slug": "flagsmith",
+      "headline": "Flagsmith: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "groq",
-      "headline": "Groq: pricing page text changed (no price or limit change detected)",
+      "slug": "firebase",
+      "headline": "Firebase: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "fusionauth",
+      "headline": "FusionAuth: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "fly-io",
+      "headline": "Fly.io: 2 prices, 2 limits, 1 plan name changed (removed “A free trial on Fly.io includes 2 hours of ma…”; added “fly deploy creates 2 Machines per app by defa…”)",
+      "material": true
+    },
+    {
+      "slug": "ghost",
+      "headline": "Ghost(Pro): pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "google-cloud-free",
+      "headline": "Google Cloud Free Tier: 1 price, 4 limits changed (removed “Use your $300 free credit to build AI apps”; added “Try Gemini Enterprise Plus edition at no cost…”)",
+      "material": true
+    },
+    {
+      "slug": "contentful",
+      "headline": "Contentful: 1 price, 3 limits, 2 plan names changed (added “$850/month (limited to one Lite space)”)",
+      "material": true
+    },
+    {
+      "slug": "google-cloud-run",
+      "headline": "Google Cloud Run: 4 prices, 1 plan name changed (added “$0 / month”)",
+      "material": true
+    },
+    {
+      "slug": "hetzner",
+      "headline": "Hetzner Cloud: 6 prices changed (added “starting from max/mo. € 5.99 per month, excl.…”)",
+      "material": true
+    },
+    {
+      "slug": "honeycomb",
+      "headline": "Honeycomb: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
       "slug": "hugging-face",
-      "headline": "Hugging Face: 127 prices, 6 limits changed (removed “$0.03”; added “$0.03 $22”)",
-      "material": true
-    },
-    {
-      "slug": "imagekit",
-      "headline": "ImageKit: pricing page text changed (no price or limit change detected)",
+      "headline": "Hugging Face: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "inngest",
-      "headline": "Inngest: 24 prices, 11 limits changed (removed “1M executions + add-on”; added “24 hour max duration”)",
+      "slug": "hygraph",
+      "headline": "Hygraph: 6 prices, 3 limits, 6 plan names changed (removed “Hobby: 5req/sec”)",
       "material": true
     },
     {
-      "slug": "jira",
-      "headline": "Jira: pricing page text changed (no price or limit change detected)",
+      "slug": "imgix",
+      "headline": "imgix: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "jetbrains",
-      "headline": "JetBrains IDEs: 3 limits changed (10 → 30)",
+      "slug": "knock",
+      "headline": "Knock: 13 prices, 2 limits, 3 plan names changed (removed “From independent developers to Fortune 500 co…”; added “Agent credits Credits consumed by Knock agent…”)",
       "material": true
     },
     {
-      "slug": "mailersend",
-      "headline": "MailerSend: 2 prices, 1 limit changed (100 → 150; $0.90 → $1.30)",
+      "slug": "liveblocks",
+      "headline": "Liveblocks: 2 prices changed (removed “$600 credits Save $100”; added “$600 $500 /mo Save $100 $600 credits Save $100”)",
       "material": true
+    },
+    {
+      "slug": "logrocket",
+      "headline": "LogRocket: 36 prices, 2 limits, 1 plan name changed (removed “≈ $ 765 / mo”; added “≈ $ 860”)",
+      "material": true
+    },
+    {
+      "slug": "mailchimp",
+      "headline": "Mailchimp: 5 limits changed (removed “Find out why customers see up to 27x ROI* usi…”; added “Businesses with 10,000+ contacts can save 15%…”)",
+      "material": true
+    },
+    {
+      "slug": "mailgun",
+      "headline": "Mailgun: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "mailtrap",
+      "headline": "Mailtrap: 83 prices, 8 limits changed ($278 → $144; $1,046 → $566)",
+      "material": true
+    },
+    {
+      "slug": "matomo-cloud",
+      "headline": "Matomo Cloud: pricing page text changed (no price or limit change detected)",
+      "material": false
     },
     {
       "slug": "mistral",
-      "headline": "Mistral AI: 2 prices changed ($30 → $25.5)",
+      "headline": "Mistral AI: 63 prices, 7 limits, 3 plan names changed (removed “$5”; added “$0.7 /M Tokens”)",
       "material": true
     },
     {
-      "slug": "n8n",
-      "headline": "n8n Cloud: 1 price, 7 limits, 3 plan names changed (2.5K added; 10K added)",
+      "slug": "mux",
+      "headline": "Mux: 5 prices changed ($0.00075 → $0.0006; $0.0384 → $0.0375)",
       "material": true
     },
     {
-      "slug": "mongodb-atlas",
-      "headline": "MongoDB Atlas: 8 prices, 9 limits changed (added “Up to 128TB”)",
+      "slug": "ngrok",
+      "headline": "ngrok: 3 prices, 1 plan name changed (added “Yes. The Free plan costs $0 and comes with a …”)",
       "material": true
     },
     {
-      "slug": "jira",
-      "headline": "Jira: 2 prices, 2 plan names changed ($7.91 → $8.48; $14.54 → $15.56)",
+      "slug": "northflank",
+      "headline": "Northflank: 63 prices, 70 limits, 4 plan names changed ($0.00 → $53.48)",
       "material": true
     },
     {
-      "slug": "planetscale",
-      "headline": "PlanetScale: pricing page text changed (no price or limit change detected)",
+      "slug": "novu",
+      "headline": "Novu: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "polar",
-      "headline": "Polar: pricing page text changed (no price or limit change detected)",
+      "slug": "openrouter",
+      "headline": "OpenRouter: 1 price changed (added “OpenRouter charges a 5.5% ($0.80 minimum) fee…”)",
+      "material": true
+    },
+    {
+      "slug": "ory",
+      "headline": "Ory: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "pipedream",
-      "headline": "Pipedream: pricing page text changed (no price or limit change detected)",
+      "slug": "papertrail",
+      "headline": "Papertrail: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "replit",
-      "headline": "Replit: 9 prices changed (removed “$100 $90 / month, billed annually 10 parallel…”; added “$100 $90 / month, billed annually For commerc…”)",
-      "material": true
-    },
-    {
-      "slug": "resend",
-      "headline": "Resend: 3 prices, 1 plan name changed (added “$1 / inbox”)",
-      "material": true
-    },
-    {
-      "slug": "render",
-      "headline": "Render: 1 limit changed (18012, removed)",
-      "material": true
-    },
-    {
-      "slug": "segment",
-      "headline": "Segment: 1 price, 2 limits changed (removed “Yes! There is a 14-day free trial for the Tea…”; added “Pricing scales with monthly tracked users (MT…”)",
-      "material": true
-    },
-    {
-      "slug": "scaleway",
-      "headline": "Scaleway: pricing page text changed (no price or limit change detected)",
+      "slug": "pinecone",
+      "headline": "Pinecone: pricing page text changed (no price or limit change detected)",
       "material": false
+    },
+    {
+      "slug": "posthog",
+      "headline": "PostHog: 1 price, 4 limits changed (7 → 2)",
+      "material": true
+    },
+    {
+      "slug": "postmark",
+      "headline": "Postmark: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "postman",
+      "headline": "Postman: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "prisma-postgres",
+      "headline": "Prisma Postgres: 6 prices, 6 limits changed (100,000 → 200,000; $0 → $110)",
+      "material": true
+    },
+    {
+      "slug": "qdrant",
+      "headline": "Qdrant Cloud: pricing page text changed (no price or limit change detected)",
+      "material": false
+    },
+    {
+      "slug": "retool",
+      "headline": "Retool: 17 prices, 6 limits, 13 plan names changed (5,000 → $75; $75 added)",
+      "material": true
+    },
+    {
+      "slug": "runpod",
+      "headline": "RunPod: 29 prices, 11 limits changed (removed “$ 7.89 /hr”; added “$ 8.99 /hr”)",
+      "material": true
+    },
+    {
+      "slug": "sentry",
+      "headline": "Sentry: 1 price changed (removed “$0.00”)",
+      "material": true
     },
     {
       "slug": "sendgrid",
@@ -215,69 +255,39 @@
       "material": false
     },
     {
-      "slug": "scaleway",
-      "headline": "Scaleway: pricing page text changed (no price or limit change detected)",
+      "slug": "simple-analytics",
+      "headline": "Simple Analytics: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "snyk",
-      "headline": "Snyk: pricing page text changed (no price or limit change detected)",
+      "slug": "stripe",
+      "headline": "Stripe: 24 prices, 1 limit changed ($1.50 → $0.50)",
+      "material": true
+    },
+    {
+      "slug": "temporal-cloud",
+      "headline": "Temporal Cloud: 1 price, 2 limits changed (removed “Temporal Raises Series E at $12.55B Valuation…”; added “2.5 GB Active Storage”)",
+      "material": true
+    },
+    {
+      "slug": "trigger-dev",
+      "headline": "Trigger.dev: 5 prices, 1 limit changed (removed “On the Free plan, you'll need to upgrade to k…”; added “$500/month · Request a BAA”)",
+      "material": true
+    },
+    {
+      "slug": "val-town",
+      "headline": "Val Town: pricing page text changed (no price or limit change detected)",
       "material": false
     },
     {
-      "slug": "strapi-cloud",
-      "headline": "Strapi Cloud: 2 prices changed ($1,50 → $1.50; $0,60 → $0.60)",
+      "slug": "weaviate",
+      "headline": "Weaviate Cloud: 4 prices, 1 limit changed ($0.1505 → $0.33; $0.0290 → $0.03036)",
       "material": true
     },
     {
-      "slug": "storyblok",
-      "headline": "Storyblok: 8 prices, 5 limits changed (removed “Includes 1 team member seat, add 1 more user …”; added “1 seat (up to 2)”)",
-      "material": true
-    },
-    {
-      "slug": "surge",
-      "headline": "Surge: 1 price, 1 limit, 1 plan name changed (added “$0”)",
-      "material": true
-    },
-    {
-      "slug": "umami",
-      "headline": "Umami Cloud: pricing page text changed (no price or limit change detected)",
+      "slug": "zapier",
+      "headline": "Zapier: pricing page text changed (no price or limit change detected)",
       "material": false
-    },
-    {
-      "slug": "upstash",
-      "headline": "Upstash: 2 prices, 4 limits changed (256MB → 250MB; 256MB → 250MB)",
-      "material": true
-    },
-    {
-      "slug": "vast-ai",
-      "headline": "Vast.ai: pricing page text changed (no price or limit change detected)",
-      "material": false
-    },
-    {
-      "slug": "wasabi",
-      "headline": "Wasabi: 2 prices, 4 limits changed (added “$7.99/month”)",
-      "material": true
-    },
-    {
-      "slug": "wasabi",
-      "headline": "Wasabi: 3 limits changed (added “For example, a 100 TB, one-year RCS contract …”)",
-      "material": true
-    },
-    {
-      "slug": "windsurf",
-      "headline": "Windsurf: pricing page text changed (no price or limit change detected)",
-      "material": false
-    },
-    {
-      "slug": "xata",
-      "headline": "Xata: pricing page text changed (no price or limit change detected)",
-      "material": false
-    },
-    {
-      "slug": "webflow",
-      "headline": "Webflow: 1 price, 1 limit changed (removed “100 MB”; added “1 GB”)",
-      "material": true
     }
   ],
   "pending": [
@@ -286,20 +296,12 @@
       "url": "https://1password.com/pricing/personal"
     },
     {
-      "slug": "ably",
-      "url": "https://ably.com/pricing"
-    },
-    {
-      "slug": "aiven",
-      "url": "https://aiven.io/pricing"
-    },
-    {
       "slug": "airtable",
       "url": "https://support.airtable.com/articles/2277136852-airtable-plans-overview"
     },
     {
-      "slug": "1password",
-      "url": "https://1password.com/pricing/business"
+      "slug": "aiven",
+      "url": "https://aiven.io/pricing"
     },
     {
       "slug": "algolia",
@@ -314,16 +316,24 @@
       "url": "https://claude.com/pricing"
     },
     {
-      "slug": "amplitude",
-      "url": "https://amplitude.com/pricing"
-    },
-    {
       "slug": "anthropic",
       "url": "https://platform.claude.com/docs/en/api/rate-limits"
     },
     {
+      "slug": "linode",
+      "url": "https://www.akamai.com/cloud/pricing"
+    },
+    {
+      "slug": "linode",
+      "url": "https://www.akamai.com/cloud/pricing/north-america"
+    },
+    {
       "slug": "assemblyai",
       "url": "https://www.assemblyai.com/pricing"
+    },
+    {
+      "slug": "aws-amplify",
+      "url": "https://aws.amazon.com/amplify/pricing/"
     },
     {
       "slug": "anthropic",
@@ -342,32 +352,48 @@
       "url": "https://www.beam.cloud/pricing"
     },
     {
-      "slug": "bolt",
-      "url": "https://bolt.new/pricing"
-    },
-    {
-      "slug": "brevo",
-      "url": "https://www.brevo.com/pricing/"
-    },
-    {
       "slug": "azure-free",
       "url": "https://azure.microsoft.com/en-us/pricing/free-services"
     },
     {
-      "slug": "azure-free",
-      "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account"
+      "slug": "bolt",
+      "url": "https://bolt.new/pricing"
     },
     {
-      "slug": "circleci",
-      "url": "https://circleci.com/pricing/"
+      "slug": "buildkite",
+      "url": "https://buildkite.com/pricing/"
+    },
+    {
+      "slug": "buttondown",
+      "url": "https://buttondown.com/pricing"
     },
     {
       "slug": "clerk",
       "url": "https://clerk.com/pricing"
     },
     {
-      "slug": "checkly",
-      "url": "https://www.checklyhq.com/pricing/"
+      "slug": "cloudflare-d1",
+      "url": "https://developers.cloudflare.com/d1/platform/pricing/"
+    },
+    {
+      "slug": "azure-free",
+      "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account"
+    },
+    {
+      "slug": "azure-functions",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/functions/"
+    },
+    {
+      "slug": "cloudflare-d1",
+      "url": "https://developers.cloudflare.com/d1/platform/limits/"
+    },
+    {
+      "slug": "cloudflare-r2",
+      "url": "https://developers.cloudflare.com/r2/pricing/"
+    },
+    {
+      "slug": "cloudflare-pages",
+      "url": "https://developers.cloudflare.com/pages/platform/limits/"
     },
     {
       "slug": "cloudflare-pages",
@@ -375,23 +401,31 @@
     },
     {
       "slug": "cloudflare-workers",
-      "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+      "url": "https://developers.cloudflare.com/workers/platform/limits/"
     },
     {
-      "slug": "cloudflare-workers",
-      "url": "https://developers.cloudflare.com/workers/platform/limits/"
+      "slug": "cloudflare-stream",
+      "url": "https://developers.cloudflare.com/stream/pricing/"
     },
     {
       "slug": "cloudflare-workers-ai",
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
     },
     {
-      "slug": "convex",
-      "url": "https://www.convex.dev/pricing"
+      "slug": "cloudflare-workers",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+    },
+    {
+      "slug": "cockroachdb",
+      "url": "https://www.cockroachlabs.com/pricing/"
     },
     {
       "slug": "cohere",
       "url": "https://cohere.com/pricing"
+    },
+    {
+      "slug": "cronitor",
+      "url": "https://cronitor.io/pricing"
     },
     {
       "slug": "datadog",
@@ -406,16 +440,16 @@
       "url": "https://deepgram.com/pricing"
     },
     {
-      "slug": "deno-deploy",
-      "url": "https://deno.com/deploy/pricing"
-    },
-    {
-      "slug": "descope",
-      "url": "https://www.descope.com/pricing"
+      "slug": "cloudflare-zero-trust",
+      "url": "https://www.cloudflare.com/sase/products/access/"
     },
     {
       "slug": "digitalocean",
       "url": "https://www.digitalocean.com/pricing/droplets"
+    },
+    {
+      "slug": "docker",
+      "url": "https://www.docker.com/pricing/"
     },
     {
       "slug": "deepseek",
@@ -426,32 +460,16 @@
       "url": "https://elevenlabs.io/pricing"
     },
     {
-      "slug": "fal",
-      "url": "https://fal.ai/pricing"
-    },
-    {
       "slug": "figma",
       "url": "https://www.figma.com/pricing/"
-    },
-    {
-      "slug": "fal",
-      "url": "https://fal.ai/docs/documentation/model-apis/sandbox"
-    },
-    {
-      "slug": "fireworks-ai",
-      "url": "https://docs.fireworks.ai/serverless/rate-limits"
     },
     {
       "slug": "fireworks-ai",
       "url": "https://fireworks.ai/pricing"
     },
     {
-      "slug": "firebase",
-      "url": "https://firebase.google.com/pricing"
-    },
-    {
-      "slug": "flagsmith",
-      "url": "https://www.flagsmith.com/pricing"
+      "slug": "fireworks-ai",
+      "url": "https://docs.fireworks.ai/serverless/rate-limits"
     },
     {
       "slug": "fly-io",
@@ -462,20 +480,12 @@
       "url": "https://www.framer.com/pricing/"
     },
     {
-      "slug": "fusionauth",
-      "url": "https://fusionauth.io/pricing"
-    },
-    {
       "slug": "ghost",
       "url": "https://ghost.org/pricing/"
     },
     {
-      "slug": "fly-io",
-      "url": "https://fly.io/docs/about/free-trial/"
-    },
-    {
-      "slug": "ghost",
-      "url": "https://ghost.org/help/manage-your-subscription/"
+      "slug": "github",
+      "url": "https://github.com/pricing"
     },
     {
       "slug": "github-copilot",
@@ -487,31 +497,23 @@
     },
     {
       "slug": "google-cloud-free",
-      "url": "https://cloud.google.com/free"
-    },
-    {
-      "slug": "google-cloud-free",
       "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
     },
     {
       "slug": "google-cloud-run",
-      "url": "https://cloud.google.com/run/pricing"
+      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
     },
     {
       "slug": "fly-io",
       "url": "https://fly.io/docs/about/pricing/"
     },
     {
-      "slug": "google-cloud-run",
-      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
-    },
-    {
       "slug": "google-maps-platform",
       "url": "https://mapsplatform.google.com/pricing/"
     },
     {
-      "slug": "contentful",
-      "url": "https://www.contentful.com/pricing/"
+      "slug": "grafana-cloud",
+      "url": "https://grafana.com/pricing/"
     },
     {
       "slug": "growthbook",
@@ -522,28 +524,12 @@
       "url": "https://healthchecks.io/pricing/"
     },
     {
-      "slug": "hetzner",
-      "url": "https://www.hetzner.com/cloud/"
-    },
-    {
-      "slug": "honeycomb",
-      "url": "https://www.honeycomb.io/pricing"
-    },
-    {
       "slug": "hostinger",
       "url": "https://www.hostinger.com/web-hosting"
     },
     {
       "slug": "hugging-face",
-      "url": "https://huggingface.co/docs/hub/storage-limits"
-    },
-    {
-      "slug": "hygraph",
-      "url": "https://hygraph.com/pricing"
-    },
-    {
-      "slug": "imgix",
-      "url": "https://www.imgix.com/pricing"
+      "url": "https://huggingface.co/pricing"
     },
     {
       "slug": "influxdb-cloud",
@@ -558,6 +544,10 @@
       "url": "https://ai.google.dev/gemini-api/docs/pricing"
     },
     {
+      "slug": "jetbrains",
+      "url": "https://www.jetbrains.com/store/comparison.html"
+    },
+    {
       "slug": "google-gemini",
       "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
     },
@@ -566,12 +556,12 @@
       "url": "https://kinde.com/pricing/"
     },
     {
-      "slug": "kinsta",
-      "url": "https://kinsta.com/plans/"
+      "slug": "jira",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/explore-jira-cloud-plans/"
     },
     {
-      "slug": "knock",
-      "url": "https://knock.app/pricing"
+      "slug": "kinsta",
+      "url": "https://kinsta.com/plans/"
     },
     {
       "slug": "lambda-labs",
@@ -582,16 +572,16 @@
       "url": "https://launchdarkly.com/pricing/"
     },
     {
+      "slug": "lemon-squeezy",
+      "url": "https://www.lemonsqueezy.com/pricing"
+    },
+    {
       "slug": "linear",
       "url": "https://linear.app/pricing"
     },
     {
-      "slug": "liveblocks",
-      "url": "https://liveblocks.io/pricing"
-    },
-    {
-      "slug": "logrocket",
-      "url": "https://logrocket.com/pricing"
+      "slug": "lovable",
+      "url": "https://lovable.dev/pricing"
     },
     {
       "slug": "loops",
@@ -602,44 +592,28 @@
       "url": "https://docs.lovable.dev/introduction/subscription-plans"
     },
     {
-      "slug": "mailchimp",
-      "url": "https://mailchimp.com/pricing/marketing/"
-    },
-    {
-      "slug": "mailgun",
-      "url": "https://www.mailgun.com/pricing/"
-    },
-    {
-      "slug": "mailtrap",
-      "url": "https://mailtrap.io/pricing/"
-    },
-    {
       "slug": "mapbox",
       "url": "https://www.mapbox.com/pricing"
-    },
-    {
-      "slug": "matomo-cloud",
-      "url": "https://matomo.org/pricing/"
     },
     {
       "slug": "meilisearch",
       "url": "https://www.meilisearch.com/pricing"
     },
     {
+      "slug": "mistral",
+      "url": "https://mistral.ai/pricing"
+    },
+    {
+      "slug": "kit",
+      "url": "https://kit.com/pricing"
+    },
+    {
       "slug": "mixpanel",
       "url": "https://mixpanel.com/pricing"
     },
     {
-      "slug": "mistral",
-      "url": "https://mistral.ai/pricing/api/"
-    },
-    {
       "slug": "modal",
       "url": "https://modal.com/pricing"
-    },
-    {
-      "slug": "mux",
-      "url": "https://www.mux.com/pricing"
     },
     {
       "slug": "neon",
@@ -650,96 +624,64 @@
       "url": "https://www.netlify.com/pricing/"
     },
     {
-      "slug": "ngrok",
-      "url": "https://ngrok.com/pricing"
-    },
-    {
-      "slug": "northflank",
-      "url": "https://northflank.com/pricing"
+      "slug": "make",
+      "url": "https://www.make.com/en/pricing"
     },
     {
       "slug": "notion",
       "url": "https://www.notion.com/pricing"
     },
     {
-      "slug": "novu",
-      "url": "https://novu.co/pricing/"
-    },
-    {
       "slug": "openai",
       "url": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "slug": "openai",
-      "url": "https://developers.openai.com/api/docs/guides/rate-limits"
     },
     {
       "slug": "openrouter",
       "url": "https://openrouter.ai/docs/api-reference/limits"
     },
     {
-      "slug": "ory",
-      "url": "https://www.ory.com/pricing"
+      "slug": "openai",
+      "url": "https://developers.openai.com/api/docs/guides/rate-limits"
     },
     {
       "slug": "ovhcloud",
       "url": "https://www.ovhcloud.com/en/public-cloud/prices/"
     },
     {
-      "slug": "openrouter",
-      "url": "https://openrouter.ai/docs/faq"
-    },
-    {
-      "slug": "papertrail",
-      "url": "https://www.papertrail.com/plans/"
-    },
-    {
       "slug": "perplexity",
       "url": "https://docs.perplexity.ai/getting-started/pricing"
     },
     {
-      "slug": "pinecone",
-      "url": "https://www.pinecone.io/pricing/"
+      "slug": "jira",
+      "url": "https://www.atlassian.com/software/jira/pricing"
+    },
+    {
+      "slug": "pirsch",
+      "url": "https://pirsch.io/pricing"
     },
     {
       "slug": "plausible",
       "url": "https://plausible.io/#pricing"
     },
     {
-      "slug": "posthog",
-      "url": "https://posthog.com/pricing"
+      "slug": "polar",
+      "url": "https://polar.sh/resources/pricing"
     },
     {
-      "slug": "postmark",
-      "url": "https://postmarkapp.com/pricing"
-    },
-    {
-      "slug": "postman",
-      "url": "https://www.postman.com/pricing/"
-    },
-    {
-      "slug": "prisma-postgres",
-      "url": "https://www.prisma.io/pricing"
+      "slug": "planetscale",
+      "url": "https://planetscale.com/pricing"
     },
     {
       "slug": "prismic",
       "url": "https://prismic.io/pricing"
     },
     {
-      "slug": "qdrant",
-      "url": "https://qdrant.tech/pricing/"
-    },
-    {
-      "slug": "raycast",
-      "url": "https://www.raycast.com/pricing"
-    },
-    {
       "slug": "railway",
       "url": "https://railway.com/pricing"
     },
     {
-      "slug": "pipedream",
-      "url": "https://pipedream.com/pricing"
+      "slug": "raycast",
+      "url": "https://www.raycast.com/pricing"
     },
     {
       "slug": "render",
@@ -754,16 +696,8 @@
       "url": "https://replicate.com/pricing"
     },
     {
-      "slug": "paddle",
-      "url": "https://www.paddle.com/pricing"
-    },
-    {
-      "slug": "retool",
-      "url": "https://retool.com/pricing"
-    },
-    {
-      "slug": "runpod",
-      "url": "https://www.runpod.io/pricing"
+      "slug": "resend",
+      "url": "https://resend.com/pricing"
     },
     {
       "slug": "sanity",
@@ -774,36 +708,24 @@
       "url": "https://semaphore.io/pricing"
     },
     {
-      "slug": "sentry",
-      "url": "https://sentry.io/pricing/"
-    },
-    {
       "slug": "slack",
       "url": "https://slack.com/pricing"
-    },
-    {
-      "slug": "sendgrid",
-      "url": "https://www.twilio.com/en-us/products/email-api/pricing"
-    },
-    {
-      "slug": "simple-analytics",
-      "url": "https://www.simpleanalytics.com/pricing"
     },
     {
       "slug": "statsig",
       "url": "https://www.statsig.com/pricing"
     },
     {
-      "slug": "stripe",
-      "url": "https://stripe.com/pricing"
+      "slug": "storyblok",
+      "url": "https://www.storyblok.com/pricing"
+    },
+    {
+      "slug": "rollbar",
+      "url": "https://rollbar.com/pricing/"
     },
     {
       "slug": "supabase",
       "url": "https://supabase.com/pricing"
-    },
-    {
-      "slug": "temporal-cloud",
-      "url": "https://temporal.io/pricing"
     },
     {
       "slug": "tailscale",
@@ -814,36 +736,36 @@
       "url": "https://www.together.ai/pricing"
     },
     {
-      "slug": "trigger-dev",
-      "url": "https://trigger.dev/pricing"
-    },
-    {
       "slug": "twilio",
       "url": "https://www.twilio.com/en-us/sms/pricing/us"
+    },
+    {
+      "slug": "umami",
+      "url": "https://umami.is/pricing"
     },
     {
       "slug": "typesense",
       "url": "https://cloud.typesense.org/pricing"
     },
     {
-      "slug": "uptimerobot",
-      "url": "https://uptimerobot.com/pricing/"
+      "slug": "upstash",
+      "url": "https://upstash.com/pricing"
     },
     {
-      "slug": "val-town",
-      "url": "https://www.val.town/pricing"
+      "slug": "v0",
+      "url": "https://v0.app/pricing"
     },
     {
       "slug": "vercel",
       "url": "https://vercel.com/pricing"
     },
     {
-      "slug": "warp",
-      "url": "https://www.warp.dev/pricing"
+      "slug": "uptimerobot",
+      "url": "https://uptimerobot.com/pricing/"
     },
     {
-      "slug": "weaviate",
-      "url": "https://weaviate.io/pricing"
+      "slug": "warp",
+      "url": "https://www.warp.dev/pricing"
     },
     {
       "slug": "vast-ai",
@@ -862,91 +784,32 @@
       "url": "https://docs.x.ai/docs/models"
     },
     {
-      "slug": "zapier",
-      "url": "https://zapier.com/pricing"
-    },
-    {
       "slug": "zilliz",
       "url": "https://zilliz.com/pricing"
+    },
+    {
+      "slug": "vultr",
+      "url": "https://www.vultr.com/pricing/"
+    },
+    {
+      "slug": "webflow",
+      "url": "https://webflow.com/pricing"
     }
   ],
   "unreachable": [
-    {
-      "slug": "linode",
-      "url": "https://www.akamai.com/cloud/pricing",
-      "notes": [
-        "http 403",
-        "browser: 403, 3 lines",
-        "wayback: no snapshot"
-      ]
-    },
-    {
-      "slug": "linode",
-      "url": "https://www.akamai.com/cloud/pricing/north-america",
-      "notes": [
-        "http 403",
-        "browser: 403, 3 lines",
-        "wayback: no snapshot"
-      ]
-    },
-    {
-      "slug": "codesandbox",
-      "url": "https://codesandbox.io/pricing",
-      "notes": [
-        "http 403",
-        "browser: 403, 7 lines",
-        "wayback: no snapshot"
-      ]
-    },
-    {
-      "slug": "hetzner",
-      "url": "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
-      "notes": [
-        "http 404",
-        "browser: 404, 1 lines",
-        "wayback: no snapshot"
-      ]
-    },
-    {
-      "slug": "kit",
-      "url": "https://kit.com/pricing",
-      "notes": [
-        "http 403",
-        "browser: 403, 3 lines",
-        "wayback: no snapshot"
-      ]
-    },
     {
       "slug": "new-relic",
       "url": "https://newrelic.com/pricing",
       "notes": [
         "http: only 0 lines",
         "browser: 200, 0 lines",
-        "wayback: no snapshot"
-      ]
-    },
-    {
-      "slug": "tabnine",
-      "url": "https://www.tabnine.com/pricing",
-      "notes": [
-        "http error: fetch failed",
-        "browser: 200, 297 lines",
-        "wayback: no snapshot"
-      ]
-    },
-    {
-      "slug": "vultr",
-      "url": "https://www.vultr.com/pricing/",
-      "notes": [
-        "http 403",
-        "browser: 403, 7 lines",
-        "wayback: no snapshot"
+        "wayback: 0 lines"
       ]
     }
   ],
   "sources": {
-    "http": 244,
-    "browser": 12,
-    "wayback": 1
+    "http": 242,
+    "browser": 15,
+    "wayback": 7
   }
 }

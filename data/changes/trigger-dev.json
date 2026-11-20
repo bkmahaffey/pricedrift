@@ -655,5 +655,42 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "trigger-dev-pricing-20261113143224",
+    "url": "https://trigger.dev/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260729221813",
+    "kind": "price",
+    "score": 16,
+    "counts": {
+      "price": 5,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Trigger.dev: 5 prices, 1 limit changed (removed “On the Free plan, you'll need to upgrade to k…”; added “$500/month · Request a BAA”)",
+    "pairs": [],
+    "added": [
+      "No credit card required",
+      "$500/month · Request a BAA",
+      "$500/month · Request a BAA",
+      "The Free plan includes $5 of compute credits every month and 20 concurrent runs. Once those credits are used, you'll need to upgrade to keep running tasks. On paid plans, your tasks keep running and compute past your included credits is billed at our compute usage rates",
+      "Yes. A signed Business Associate Agreement is available as a $500/month add-on, so you can run tasks that process Protected Health Information on Trigger.dev Cloud. Request a BAA",
+      "Start building for free, or talk to our team."
+    ],
+    "removed": [
+      "On the Free plan, you'll need to upgrade to keep running tasks once the included $5 of credits is used.",
+      "Build and deploy your first task in 3 mins with no timeouts and no infrastructure to manage."
+    ],
+    "totals": {
+      "removed": 8,
+      "added": 14,
+      "materialRemoved": 2,
+      "materialAdded": 6
+    }
   }
 ]

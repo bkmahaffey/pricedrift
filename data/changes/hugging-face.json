@@ -1681,5 +1681,32 @@
       "materialRemoved": 62,
       "materialAdded": 79
     }
+  },
+  {
+    "id": "huggingface-co-docs-hub-storage-limits-20261113143224",
+    "url": "https://huggingface.co/docs/hub/storage-limits",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260708032422",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Hugging Face: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 7,
+      "added": 13,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

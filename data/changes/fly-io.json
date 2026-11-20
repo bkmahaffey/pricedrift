@@ -683,5 +683,43 @@
       "materialRemoved": 4,
       "materialAdded": 4
     }
+  },
+  {
+    "id": "fly-io-docs-about-free-trial-20261113143224",
+    "url": "https://fly.io/docs/about/free-trial/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 12,
+    "counts": {
+      "price": 2,
+      "limit": 2,
+      "plan": 1
+    },
+    "material": true,
+    "headline": "Fly.io: 2 prices, 2 limits, 1 plan name changed (removed “A free trial on Fly.io includes 2 hours of ma…”; added “fly deploy creates 2 Machines per app by defa…”)",
+    "pairs": [],
+    "added": [
+      "fly deploy creates 2 Machines per app by default, so 10 Machines covers 5 apps. Use fly deploy --ha=false to run 1 Machine per app.",
+      "You can create a Managed Postgres cluster during the trial, but it uses up the $1 credit quickly.",
+      "Your apps are kept, so you can deploy them again after you add a card. If Fly.io feels like a fit, adding a payment method from the dashboard is all it takes to keep going. After you add a card, any month where your bill comes to less than $5 is waived. See Free Waiver",
+      "Free Waiver"
+    ],
+    "removed": [
+      "A free trial on Fly.io includes 2 hours of machine runtime or 7 days of access, whichever comes first. That’s just enough to get a real app up and running before you decide if it’s a fit for you.",
+      "If you hit any of the limits below before your 7 days are up, your trial is considered exhausted, and your apps will stop until you add a payment method.",
+      "Up to 2 vCPUs per machine",
+      "These are not included in the free trial: Dedicated IPv4 addresses",
+      "You can add a credit card from the dashboard at any time during the trial. This lifts the resource limits and keeps your apps running without interruption. Note: adding a card ends the free trial and your usage starts counting toward your bill from that point on.",
+      "What happens when the free trial ends?"
+    ],
+    "totals": {
+      "removed": 18,
+      "added": 24,
+      "materialRemoved": 10,
+      "materialAdded": 8
+    }
   }
 ]

@@ -304,5 +304,31 @@
       "materialRemoved": 28,
       "materialAdded": 16
     }
+  },
+  {
+    "id": "aws-amazon-com-free-20261031122445",
+    "url": "https://aws.amazon.com/free/",
+    "ts": "20261031122445",
+    "date": "2026-10-31",
+    "source": "http",
+    "prevTs": "20260902202107",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "AWS Free Tier: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 10,
+      "added": 10,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

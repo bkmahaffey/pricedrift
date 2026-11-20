@@ -230,5 +230,33 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "flagsmith-com-pricing-20261113143224",
+    "url": "https://www.flagsmith.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260912104509",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Flagsmith: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "Flagsmith has a free plan to get started—or for solo developers. This is a great way to start with feature flags or to try things out before choosing the deployment option and team plan type that suits your needs. We're here for any questions along the way!"
+    ],
+    "totals": {
+      "removed": 4,
+      "added": 2,
+      "materialRemoved": 1,
+      "materialAdded": 0
+    }
   }
 ]

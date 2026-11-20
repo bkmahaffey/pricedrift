@@ -1246,5 +1246,36 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "ngrok-com-pricing-20261113143224",
+    "url": "https://ngrok.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260905103405",
+    "kind": "price",
+    "score": 11,
+    "counts": {
+      "price": 3,
+      "limit": 0,
+      "plan": 1
+    },
+    "material": true,
+    "headline": "ngrok: 3 prices, 1 plan name changed (added “Yes. The Free plan costs $0 and comes with a …”)",
+    "pairs": [],
+    "added": [
+      "Is ngrok free?",
+      "Yes. The Free plan costs $0 and comes with a $5 one-time usage credit, 3 online endpoints, and a development domain. TCP endpoints also need a verified credit card, and ngrok doesn't charge it.",
+      "Yes, on Pay-as-you-go and up, for $0.01 per active hour. Hobbyist includes 10 ngrok-branded domains instead.",
+      "Free and Hobbyist have one user. Pay-as-you-go includes 3 users, then $5 per user. Service users for automation are unlimited and don't count as users."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 4,
+      "added": 16,
+      "materialRemoved": 0,
+      "materialAdded": 4
+    }
   }
 ]

@@ -239,5 +239,35 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "brevo-com-pricing-20261113143224",
+    "url": "https://www.brevo.com/pricing/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260918111244",
+    "kind": "price",
+    "score": 9,
+    "counts": {
+      "price": 3,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Brevo: 3 prices changed (added “Starter: $9 per month in USD, or $97 per year.”)",
+    "pairs": [],
+    "added": [
+      "Starter: $9 per month in USD, or $97 per year.",
+      "Standard: $18 per month in USD, or $194 per year.",
+      "Professional: $499 per month in USD, or $5389 per year."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 0,
+      "added": 7,
+      "materialRemoved": 0,
+      "materialAdded": 3
+    }
   }
 ]

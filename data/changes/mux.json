@@ -416,5 +416,59 @@
       "materialRemoved": 1,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "mux-com-pricing-20261113143224",
+    "url": "https://www.mux.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260923113416",
+    "kind": "price",
+    "score": 15,
+    "counts": {
+      "price": 5,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Mux: 5 prices changed ($0.00075 → $0.0006; $0.0384 → $0.0375)",
+    "pairs": [
+      {
+        "before": "starting at $0.00075",
+        "after": "starting at $0.0006",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.00075",
+            "after": "$0.0006"
+          }
+        ]
+      },
+      {
+        "before": "Input starting at $0.0384/min for 720p",
+        "after": "Input starting at $0.0375/min for 720p",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.0384",
+            "after": "$0.0375"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "$0.0050 / min + $0.0300 / job",
+      "$0.00010 / min + $0.0050 / job + $0.0025/ artifact"
+    ],
+    "removed": [
+      "$0.0040 / min + $0.0100 / job"
+    ],
+    "totals": {
+      "removed": 7,
+      "added": 13,
+      "materialRemoved": 3,
+      "materialAdded": 4
+    }
   }
 ]

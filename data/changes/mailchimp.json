@@ -2152,5 +2152,54 @@
       "materialAdded": 1
     },
     "flap": true
+  },
+  {
+    "id": "mailchimp-com-pricing-marketing-20261113143224",
+    "url": "https://mailchimp.com/pricing/marketing/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260923113416",
+    "kind": "limits",
+    "score": 9,
+    "counts": {
+      "price": 0,
+      "limit": 5,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Mailchimp: 5 limits changed (removed “Find out why customers see up to 27x ROI* usi…”; added “Businesses with 10,000+ contacts can save 15%…”)",
+    "pairs": [],
+    "added": [
+      "Cancel or downgrade to our basic Free",
+      "Businesses with 10,000+ contacts can save 15% on their first 12 months.† Keep your discount if you change to Premium",
+      "Cancel or downgrade to our basic Free",
+      "Send up to 6,000 emails each month."
+    ],
+    "removed": [
+      "Find out why customers see up to 27x ROI* using the Standard plan with a risk-free 14-day trial†. Cancel or downgrade to our Essentials",
+      "Find out why customers see up to 27x ROI* using the Standard plan with a risk-free 14-day trial†. Cancel or downgrade to our Essentials",
+      "Find out why customers see up to 27x ROI* using the Standard plan with a free 14-day trial†. Cancel or downgrade to our Essentials",
+      "or basic Free",
+      "Find out why customers see up to 27x ROI* using the Standard plan with a free 14-day trial†. Cancel or downgrade to our Essentials",
+      "or basic Free",
+      "Send up to 6,000 emails each month. Send up to 100 emails risk-free—no credit card required. Save a payment method to unlock 5,900 sends for the rest of your free trial.",
+      "Risk-Free • No Credit Card Required Save 15% for 12 months",
+      "apply if contact or email send limit is exceeded. †See Free Trial Terms",
+      "Send up to 100 emails without payment info. Overages",
+      "†See Free Trial Terms",
+      "No Credit Card Required Save 15% for 12 months",
+      "Send up to 100 emails without payment info. Overages",
+      "†See Free Trial Terms",
+      "No Credit Card Required Save 15% for 12 months",
+      "Send up to 100 emails without payment info. Overages",
+      "†See Free Trial Terms"
+    ],
+    "totals": {
+      "removed": 27,
+      "added": 16,
+      "materialRemoved": 19,
+      "materialAdded": 6
+    }
   }
 ]

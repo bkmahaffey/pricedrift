@@ -574,5 +574,34 @@
       "materialRemoved": 2,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "openrouter-ai-docs-faq-20261113143224",
+    "url": "https://openrouter.ai/docs/faq",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260916113123",
+    "kind": "price",
+    "score": 3,
+    "counts": {
+      "price": 1,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "OpenRouter: 1 price changed (added “OpenRouter charges a 5.5% ($0.80 minimum) fee…”)",
+    "pairs": [],
+    "added": [
+      "How do I use the best free models in OpenRouter?",
+      "OpenRouter charges a 5.5% ($0.80 minimum) fee when you purchase credits. We pass through the pricing of the underlying model providers without any markup, so you pay the same rate as you would directly with the provider. Crypto payments are charged a fee of 5%."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 6,
+      "added": 19,
+      "materialRemoved": 0,
+      "materialAdded": 2
+    }
   }
 ]

@@ -790,5 +790,123 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "retool-com-pricing-20261113143224",
+    "url": "https://retool.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260925114938",
+    "kind": "price",
+    "score": 88,
+    "counts": {
+      "price": 17,
+      "limit": 6,
+      "plan": 13
+    },
+    "material": true,
+    "headline": "Retool: 17 prices, 6 limits, 13 plan names changed (5,000 → $75; $75 added)",
+    "pairs": [
+      {
+        "before": "5,000/month Additional runs are available at $75 per 5,000 runs per month.",
+        "after": "Additional runs are available at $75 per 5,000 runs per month. Additional runs are available at $75 per 5,000 runs per month.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "5,000",
+            "after": "$75"
+          },
+          {
+            "before": "$75",
+            "after": "5,000"
+          },
+          {
+            "before": "5,000",
+            "after": "$75"
+          },
+          {
+            "before": null,
+            "after": "5,000"
+          }
+        ]
+      },
+      {
+        "before": "Additional runs are available at $75 per 5,000 runs per month.",
+        "after": "Additional runs are available at $75 per 5,000 runs per month. Additional runs are available at $75 per 5,000 runs per month.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$75"
+          },
+          {
+            "before": null,
+            "after": "5,000"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Free for everyone",
+      "$ 0",
+      "$ 0",
+      "250 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Upgrade to Team for additional packs. 250 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Upgrade to Team for additional packs.",
+      "$ 10",
+      "$ 5",
+      "Included: Unlimited users",
+      "$ 50",
+      "$ 15",
+      "Included: Unlimited users + metered external",
+      "3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase. 3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase.",
+      "Included: Unlimited environments",
+      "Included: Unlimited users + unlimited external",
+      "Free",
+      "Free",
+      "250 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Upgrade to Team for additional packs. 250 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Upgrade to Team for additional packs.",
+      "3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase. 3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase.",
+      "Free",
+      "Free",
+      "Free",
+      "5,000/month",
+      "5,000/month",
+      "Free",
+      "Free Hours",
+      "Free",
+      "Free",
+      "Free",
+      "Free",
+      "Get started for free Get started for free",
+      "Start free trial Start free trial"
+    ],
+    "removed": [
+      "$ 0 0 1 2 3 4 5 6 7 8 9",
+      "$ 0 0 1 2 3 4 5 6 7 8 9",
+      "Unlimited web & mobile apps",
+      "5GB of database capacity",
+      "5GB of file storage",
+      "$ 10 0 1 2 3 4 5 6 7 8 9",
+      "$ 5 0 1 2 3 4 5 6 7 8 9",
+      "Everything in Free, plus...",
+      ">5 users",
+      "$ 50 0 1 2 3 4 5 6 7 8 9",
+      "$ 15 0 1 2 3 4 5 6 7 8 9",
+      "Unlimited resource environments",
+      "Unlimited modules",
+      "Customers who sign an Enterprise plan contract by September 30, 2026, will receive AI credits worth up to $10k per year of their contract term. §",
+      "Unlimited end users",
+      "1,000 credits/builder + 4,000 pooled AI credits/month; additional packs available §",
+      "Build for free",
+      "5,000/month Additional runs are available at $75 per 5,000 runs per month.",
+      "Additional runs are available at $75 per 5,000 runs per month.",
+      "Free Hours Useful for experimentation and light automation. Upgrade for larger use cases. Useful for experimentation and light automation. Upgrade for larger use cases.",
+      "Up to 20/month Additional capacity scales based on model capability."
+    ],
+    "totals": {
+      "removed": 157,
+      "added": 261,
+      "materialRemoved": 30,
+      "materialAdded": 39
+    }
   }
 ]

@@ -405,5 +405,43 @@
       "materialRemoved": 2,
       "materialAdded": 4
     }
+  },
+  {
+    "id": "contentful-com-pricing-20261113143224",
+    "url": "https://www.contentful.com/pricing/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "browser",
+    "prevTs": "20260923113416",
+    "kind": "price",
+    "score": 13,
+    "counts": {
+      "price": 1,
+      "limit": 3,
+      "plan": 2
+    },
+    "material": true,
+    "headline": "Contentful: 1 price, 3 limits, 2 plan names changed (added “$850/month (limited to one Lite space)”)",
+    "pairs": [],
+    "added": [
+      "Start for free",
+      "$850/month (limited to one Lite space)",
+      "1M/month + Lite Space allowance if purchased (paid overages allowed)",
+      "100 GB/month + Lite Space allowance if purchased (paid overages allowed)",
+      "1000 MB",
+      "Free Spaces included on all plans",
+      "Start for free",
+      "2M/month",
+      "750 GB/month",
+      "Unlimited Spaces can be enabled",
+      "500K (upgrades available)"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 4,
+      "added": 51,
+      "materialRemoved": 0,
+      "materialAdded": 11
+    }
   }
 ]

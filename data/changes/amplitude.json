@@ -918,5 +918,33 @@
       "materialRemoved": 0,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "amplitude-com-pricing-20261113143224",
+    "url": "https://amplitude.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20261003113802",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Amplitude: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "Amplitude can enter a Business Associate Agreement (BAA) with customers on Growth and Enterprise plans that process protected health information. A BAA is not available on Free or Plus plans. Contact your account team to discuss your requirements and start the process."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 2,
+      "added": 5,
+      "materialRemoved": 0,
+      "materialAdded": 1
+    }
   }
 ]

@@ -1844,5 +1844,110 @@
       "materialRemoved": 0,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "prisma-io-pricing-20261113143224",
+    "url": "https://www.prisma.io/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260928135207",
+    "kind": "price",
+    "score": 30,
+    "counts": {
+      "price": 6,
+      "limit": 6,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Prisma Postgres: 6 prices, 6 limits changed (100,000 → 200,000; $0 → $110)",
+    "pairs": [
+      {
+        "before": "100,000 ops • 0.5GB storage • free forever",
+        "after": "200,000 ops • 2GB storage • free forever",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "100,000",
+            "after": "200,000"
+          },
+          {
+            "before": "0.5GB",
+            "after": "2GB"
+          }
+        ]
+      },
+      {
+        "before": "$ 0 – 0 /month",
+        "after": "$ 110 – 270 /month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0",
+            "after": "$110"
+          },
+          {
+            "before": "0",
+            "after": "270"
+          }
+        ]
+      },
+      {
+        "before": "$ 0 – 0 /month",
+        "after": "$ 95 – 145 /month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0",
+            "after": "$95"
+          },
+          {
+            "before": "0",
+            "after": "145"
+          }
+        ]
+      },
+      {
+        "before": "$ 0 – 0 /month",
+        "after": "$ 72 – 90 /month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0",
+            "after": "$72"
+          },
+          {
+            "before": "0",
+            "after": "90"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Builder's Day Talks on building AI agents in production, free to watch on demand Free, on demand Watch the talks",
+      "2 GB storage",
+      "Side project 200K · 500 MB",
+      "500 GB egress per project included, then $0.10/GB",
+      "2 GB",
+      "Fixed at $0, no card required",
+      "10 min pooled, unlimited direct",
+      "2 GB",
+      "Fixed at $0, no card required",
+      "10 min pooled, unlimited direct"
+    ],
+    "removed": [
+      "500 MB storage",
+      "Hobby 100K · 500 MB",
+      "500 MB",
+      "Unlimited",
+      "500 MB",
+      "Unlimited"
+    ],
+    "totals": {
+      "removed": 43,
+      "added": 61,
+      "materialRemoved": 12,
+      "materialAdded": 16
+    }
   }
 ]

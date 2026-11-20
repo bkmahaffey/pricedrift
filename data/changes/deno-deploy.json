@@ -24,5 +24,40 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "deno-com-deploy-pricing-20261113143224",
+    "url": "https://deno.com/deploy/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260912104509",
+    "kind": "price",
+    "score": 16,
+    "counts": {
+      "price": 4,
+      "limit": 2,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Deno Deploy: 4 prices, 2 limits changed (removed “5 GiB”)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "5 GiB",
+      "(then $0.20/GiB-mo)",
+      "50 GiB",
+      "(then $0.20/GiB-mo)",
+      "5 GiB",
+      "(then $0.20/GiB-mo)",
+      "50 GiB",
+      "(then $0.20/GiB-mo)"
+    ],
+    "totals": {
+      "removed": 89,
+      "added": 4,
+      "materialRemoved": 8,
+      "materialAdded": 0
+    }
   }
 ]

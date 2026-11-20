@@ -3056,5 +3056,38 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "hetzner-com-cloud-20261113143224",
+    "url": "https://www.hetzner.com/cloud/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260923113416",
+    "kind": "price",
+    "score": 18,
+    "counts": {
+      "price": 6,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Hetzner Cloud: 6 prices changed (added “starting from max/mo. € 5.99 per month, excl.…”)",
+    "pairs": [],
+    "added": [
+      "starting from max/mo. € 5.99 per month, excl. VAT",
+      "starting from max/mo. € 5.49 per month, excl. VAT",
+      "starting from max/mo. € 36.99 per month, excl. VAT",
+      "starting from max/mo. € 5.99 per month, excl. VAT",
+      "starting from max/mo. € 5.49 per month, excl. VAT",
+      "starting from max/mo. € 36.99 per month, excl. VAT"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 7,
+      "added": 10,
+      "materialRemoved": 0,
+      "materialAdded": 6
+    }
   }
 ]

@@ -953,5 +953,71 @@
       "materialRemoved": 1,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "stripe-com-pricing-20261113143224",
+    "url": "https://stripe.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 74,
+    "counts": {
+      "price": 24,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Stripe: 24 prices, 1 limit changed ($1.50 → $0.50)",
+    "pairs": [
+      {
+        "before": "$1.50 per payout",
+        "after": "$0.50 per payout",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$1.50",
+            "after": "$0.50"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Dispute appealed fee $15.00 for each dispute you appeal.",
+      "$329.00 Stripe Reader T600",
+      "Pay other Stripe businesses instantly and for free",
+      "ACH (next day) $0.50 per payout",
+      "ACH (same day) $1.00 per payout",
+      "Real time payments (instant) $2.50 per payout",
+      "Fedwire $25.00 per payout",
+      "Payouts to UK, Canada, Australia, or EU Starting at £0.50 per payout to the UK",
+      "Local rails in any other country $2.50 per payout",
+      "SWIFT wire transfer $25.00",
+      "0.75% + $1.50 per payout",
+      "First $1M in monthly volume across all rails Included 0.05% of monthly payout volume after allowance",
+      "Pay as you go $0.0025 per row synced",
+      "5,000 rows synced free per month",
+      "Monthly subscription Starting at $100.00 per month, includes up to 50,000 rows synced",
+      "Monthly subscription Starting at $65.00 per month, includes up to 1,000 charges",
+      "Annual subscription Starting at $50.00 per month, 1-year contract, includes up to 1,000 charges"
+    ],
+    "removed": [
+      "$2.00 per wire",
+      "Local bank payout $1.50 per payout",
+      "Debit card payout $1.50 per payout",
+      "$1.50 per payout",
+      "Local bank payout $1.50 per payout",
+      "Debit card payout $1.50 per payout",
+      "$65.00 per month",
+      "Try for free for 30 days",
+      "Starting at $50.00 per month, 1-year contract"
+    ],
+    "totals": {
+      "removed": 52,
+      "added": 64,
+      "materialRemoved": 10,
+      "materialAdded": 18
+    }
   }
 ]

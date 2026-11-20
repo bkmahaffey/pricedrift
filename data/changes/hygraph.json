@@ -727,5 +727,51 @@
       "materialRemoved": 0,
       "materialAdded": 6
     }
+  },
+  {
+    "id": "hygraph-com-pricing-20261113143224",
+    "url": "https://hygraph.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260929125054",
+    "kind": "price",
+    "score": 36,
+    "counts": {
+      "price": 6,
+      "limit": 3,
+      "plan": 6
+    },
+    "material": true,
+    "headline": "Hygraph: 6 prices, 3 limits, 6 plan names changed (removed “Hobby: 5req/sec”)",
+    "pairs": [],
+    "added": [
+      "Start for free",
+      "Start for free"
+    ],
+    "removed": [
+      "Start free, stay free forever",
+      "Hobby: 5req/sec",
+      "Growth: 25req/sec",
+      "Enterprise: Up to 500req/sec",
+      "What happens when my free trial expires?",
+      "Pricing generally ranges from about $32,000 to $300,000 per year, depending on scale and needs. It is made up of a platform fee for infrastructure plus one or more projects aligned to specific use cases. Teams new to a use case typically start at the lower end and scale up over time.",
+      "Pricing has two parts: platform and infrastructure, covering support, SLA, and security, plus project 'dials' such as API usage limits and user seats. Enterprise plans typically range from about $32,000 to $300,000 per year, depending on requirements, and Hygraph tailors a proposal aligned to actual usage.",
+      "Per-locale pricing is $150 per month. Locales can be added at any time through a quick contract amendment, without needing to renegotiate the entire agreement, which makes it straightforward to expand language coverage as needs grow.",
+      "Start free, stay free forever",
+      "Hobby: 5req/sec",
+      "Growth: 25req/sec",
+      "Enterprise: Up to 500req/sec",
+      "What happens when my free trial expires?",
+      "Pricing generally ranges from about $32,000 to $300,000 per year, depending on scale and needs. It is made up of a platform fee for infrastructure plus one or more projects aligned to specific use cases. Teams new to a use case typically start at the lower end and scale up over time.",
+      "Pricing has two parts: platform and infrastructure, covering support, SLA, and security, plus project 'dials' such as API usage limits and user seats. Enterprise plans typically range from about $32,000 to $300,000 per year, depending on requirements, and Hygraph tailors a proposal aligned to actual usage.",
+      "Per-locale pricing is $150 per month. Locales can be added at any time through a quick contract amendment, without needing to renegotiate the entire agreement, which makes it straightforward to expand language coverage as needs grow."
+    ],
+    "totals": {
+      "removed": 68,
+      "added": 42,
+      "materialRemoved": 16,
+      "materialAdded": 2
+    }
   }
 ]

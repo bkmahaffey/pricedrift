@@ -590,5 +590,38 @@
       "materialRemoved": 49,
       "materialAdded": 19
     }
+  },
+  {
+    "id": "temporal-io-pricing-20261113143224",
+    "url": "https://temporal.io/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260915114303",
+    "kind": "price",
+    "score": 7,
+    "counts": {
+      "price": 1,
+      "limit": 2,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Temporal Cloud: 1 price, 2 limits changed (removed “Temporal Raises Series E at $12.55B Valuation…”; added “2.5 GB Active Storage”)",
+    "pairs": [],
+    "added": [
+      "2.5 GB Active Storage",
+      "10 GB Active Storage"
+    ],
+    "removed": [
+      "Temporal Raises Series E at $12.55B Valuation | AI Drives Demand for Durable Execution ›",
+      "2.5M GB Active Storage",
+      "10M GB Active Storage"
+    ],
+    "totals": {
+      "removed": 3,
+      "added": 3,
+      "materialRemoved": 3,
+      "materialAdded": 2
+    }
   }
 ]

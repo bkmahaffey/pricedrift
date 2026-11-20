@@ -3,12 +3,12 @@
   "urls": {
     "mistral-ai-pricing": {
       "url": "https://mistral.ai/pricing",
-      "lastChecked": "20261031122445",
+      "lastChecked": "20261120152526",
       "lastSource": "http",
       "latestTs": "20261031122445",
       "hash": "524a19b24e12c7e6",
       "firstTs": "20250525061708",
-      "status": "ok",
+      "status": "pending",
       "lastChanged": "20261031122445",
       "lastNote": "capture 20260905103405 had 211 lines vs 582; ignored (2/3)",
       "failures": 0,
@@ -18,13 +18,13 @@
       "url": "https://mistral.ai/pricing/api/",
       "lastChecked": "20261113143224",
       "lastSource": "http",
-      "latestTs": "20260918111244",
-      "hash": "fcc0fb6a3793f8aa",
+      "latestTs": "20261113143224",
+      "hash": "c0a38bdbc31774e4",
       "firstTs": "20260701172032",
-      "status": "pending",
-      "lastChanged": "20260918111244",
+      "status": "ok",
+      "lastChanged": "20261113143224",
       "failures": 0,
-      "lineCount": 314
+      "lineCount": 211
     }
   }
 }

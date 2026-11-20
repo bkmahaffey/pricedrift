@@ -224,5 +224,32 @@
       "materialRemoved": 0,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "qdrant-tech-pricing-20261113143224",
+    "url": "https://qdrant.tech/pricing/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260723100619",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Qdrant Cloud: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 1,
+      "added": 0,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

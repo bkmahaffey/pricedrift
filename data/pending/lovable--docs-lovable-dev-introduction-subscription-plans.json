@@ -1,14 +1,16 @@
 {
   "slug": "lovable",
   "url": "https://docs.lovable.dev/introduction/subscription-plans",
-  "ts": "20261113143224",
-  "hash": "73d85bc8dd8e705d",
+  "ts": "20261120152526",
+  "hash": "412fc485c91bdc82",
   "source": "http",
   "lines": [
     "Documentation Index",
     "Fetch the complete documentation index at: /llms.txt",
     "Use this file to discover all available pages before exploring further.",
     "Skip to main content",
+    "Assistant",
+    "Responses are generated using AI and may contain mistakes.",
     "Lovable has a Free plan and three paid plans: Pro, Business, and Enterprise. This page compares what each plan includes. For current prices and credit tiers, see Lovable pricing",
     ".",
     "Change or cancel your subscription",
@@ -82,7 +84,7 @@
     "Bulk CSV import of member credit limits",
     "—",
     "Yes",
-    "*After you reach the monthly cap, Lovable stops granting the daily 5 credits for the rest of that calendar month and resumes on the 1st at 00:00 UTC. For example, on Free, you receive daily build credits for the first 6 days each month (6 × 5 = 30), then none until the next month starts.",
+    "*After you reach the monthly cap, Lovable stops granting the daily 5 credits for the rest of that calendar month and resumes on the 1st at 00:00 UTC. The cap counts daily build credits your workspace uses. Unused daily build credits expire at the end of the day and do not count. For example, on Free, if you use all 5 daily build credits every day, you receive them for the first 6 days of the month (6 × 5 = 30), then none until the next month starts.",
     "Make the most of your included daily chat allowance and daily build credits. Chat usage follows its own pricing model, including a per-message price and a daily chat allowance. Free, Pro, and Business plans include the daily chat allowance for messages in Chats",
     "and Chat mode",
     "including Lovable in Slack",
@@ -329,9 +331,12 @@
     "The discount has these limits: It applies only to the Pro plan with 100 credits per month, billed monthly. Higher Pro credit tiers, annual billing, and other plans are not available with the discount.",
     "Credit top-ups are charged at standard prices.",
     "The discount is tied to the account that verified and cannot be transferred to another account or person.",
-    "My institution’s email domain is not recognized If the verification dialog shows Invalid email, either your address is a personal one, which Lovable cannot verify, or your institution’s domain is not on the list yet. For an institution domain, select Why did this happen? and then Request review. Lovable reviews requested domains and adds eligible institutions to the list. If Lovable adds yours, verify again from lovable.dev/students",
-    ".",
-    "If your projects are in a workspace owned by an account with a personal email, verify with a new account that uses your academic email and subscribe there. Then invite your personal account to the new workspace, because you can move a project only between workspaces you belong to. Logged in as your personal account, select Move workspace in each project’s settings to move the project there. See Move a project to another workspace",
+    "Invalid email If the verification dialog shows Invalid email, Lovable cannot verify your status with your account’s email address, for one of these reasons: Your address is a personal one. Lovable cannot verify personal addresses. Create an account with your academic email, and verify from that account.",
+    "Your address contains a plus sign ( +) or the word alumni. Lovable does not accept these addresses for verification. Create an account with an academic email that contains neither, and verify from that account.",
+    "Your institution’s domain is not on the list, or Lovable does not accept that domain for verification.",
+    "If your institution’s domain is not on the list, select Why did this happen? and then Request review. Lovable reviews requested domains and contacts you only if it adds your domain to the list. If Lovable adds it, verify again from lovable.dev/students",
+    "If your institution does not give you an academic email on its own domain, you cannot verify your status.",
+    "If your projects are in a workspace owned by an account with a personal email, verify with a new account that uses your academic email and subscribe there. Then invite your personal account to the new workspace, because you can move a project only between workspaces you belong to. Logged in as your personal account, select Move to workspace in each project’s settings to move the project there. See Move a project to another workspace",
     ".",
     "FAQ",
     "How do I upgrade, downgrade, or cancel my plan?",
@@ -353,8 +358,6 @@
     ".",
     "Was this page helpful?",
     "Yes",
-    "No",
-    "Assistant",
-    "Responses are generated using AI and may contain mistakes."
+    "No"
   ]
 }

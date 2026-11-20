@@ -301,5 +301,65 @@
       "materialRemoved": 0,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "knock-app-pricing-20261113143224",
+    "url": "https://knock.app/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260828131049",
+    "kind": "price",
+    "score": 48,
+    "counts": {
+      "price": 13,
+      "limit": 2,
+      "plan": 3
+    },
+    "material": true,
+    "headline": "Knock: 13 prices, 2 limits, 3 plan names changed (removed “From independent developers to Fortune 500 co…”; added “Agent credits Credits consumed by Knock agent…”)",
+    "pairs": [],
+    "added": [
+      "Free",
+      "Free",
+      "For evaluation or small-scale deployments. Start building for free, no credit card required.",
+      "Sign up for free",
+      "Agent credits Credits consumed by Knock agents. Additional credits are $0.01 each.",
+      "Unlimited stored profiles",
+      "Unlimited in-app guides",
+      "50,000 then $0.005/ea",
+      "2,500 then $0.05/ea",
+      "Agent credits Credits consumed by Knock agents. Additional credits are $0.01 each.",
+      "2,000 then $0.01 per credit",
+      "Everything in Free, plus...",
+      "Free",
+      "Sign up for free",
+      "50,000 then $0.005/ea",
+      "2,500 then $0.05/ea",
+      "Agent credits Credits consumed by Knock agents. Additional credits are $0.01 each.",
+      "2,000 then $0.01 per credit",
+      "Stored profiles Store unlimited profiles to send messages to without per-user fees.",
+      "Unlimited"
+    ],
+    "removed": [
+      "From independent developers to Fortune 500 companies, Knock scales for any organization. Start powering your notifications today for free.",
+      "10K messages Includes messages sent from workflows and broadcasts.",
+      "Get started for free",
+      "50K messages Includes messages sent from workflows and broadcasts. Prepaid usage, then $.005 per message.",
+      "2.5K guide active users A user that sees at least one guide in the month. Prepaid usage, then $.05 per user.",
+      "Get started for free",
+      "50,000 $.005 per additional message sent.",
+      "2,500 $.05 per additional active user.",
+      "500 $.01 per additional credit.",
+      "2,000 $.01 per additional credit.",
+      "Unlimited"
+    ],
+    "totals": {
+      "removed": 66,
+      "added": 151,
+      "materialRemoved": 15,
+      "materialAdded": 24
+    }
   }
 ]

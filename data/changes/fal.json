@@ -834,5 +834,130 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "fal-ai-pricing-20261113143224",
+    "url": "https://fal.ai/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260904112336",
+    "kind": "price",
+    "score": 347,
+    "counts": {
+      "price": 101,
+      "limit": 20,
+      "plan": 2
+    },
+    "material": true,
+    "headline": "fal: 101 prices, 20 limits, 2 plan names changed ($1.89 → $2.49)",
+    "pairs": [
+      {
+        "before": "Deploy your own app on our competitively priced GPU fleet, as low as $1.89/hr for H100.",
+        "after": "Deploy your own app on our competitively priced GPU fleet, as low as $2.49/hr for H100.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$1.89",
+            "after": "$2.49"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "$12.99/h",
+      "$5.99/h",
+      "192 GB",
+      "$9.99/h",
+      "$5.89/h",
+      "192 GB",
+      "$7.99/h",
+      "$5.49/h",
+      "$6.00/h",
+      "$2.49/h",
+      "$4.00/h",
+      "$1.99/h",
+      "Units per $1",
+      "$0.03",
+      "Units per $1",
+      "$0.015",
+      "Units per $1",
+      "$0.015",
+      "Units per $1",
+      "Units per $1",
+      "$0.14",
+      "Units per $1",
+      "$0.14",
+      "Units per $1",
+      "1000 tokens",
+      "$0.014",
+      "Units per $1",
+      "71.43 1000 tokens",
+      "Seedance 2 Image to Video",
+      "1000 tokens",
+      "$0.014",
+      "Units per $1",
+      "71.43 1000 tokens",
+      "Units per $1",
+      "$0.08",
+      "Units per $1",
+      "12.5 images",
+      "$0.08",
+      "Units per $1",
+      "12.5 images"
+    ],
+    "removed": [
+      "$8.50/h",
+      "$4.49/h",
+      "180GB",
+      "$6.25/h",
+      "$3.49/h",
+      "$4.50/h",
+      "$2.10/h",
+      "$1.89/h",
+      "$1.10/h",
+      "$ 0.4",
+      "$ 0.2",
+      "5 videos",
+      "33 images",
+      "$ 0.04",
+      "25 images",
+      "25 images"
+    ],
+    "totals": {
+      "removed": 69,
+      "added": 457,
+      "materialRemoved": 30,
+      "materialAdded": 140
+    }
+  },
+  {
+    "id": "fal-ai-docs-documentation-model-apis-sandbox-20261113143224",
+    "url": "https://fal.ai/docs/documentation/model-apis/sandbox",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260831074328",
+    "kind": "price",
+    "score": 3,
+    "counts": {
+      "price": 1,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "fal: 1 price changed (added “Yellow: $1 - $ 2.50”)",
+    "pairs": [],
+    "added": [
+      "Yellow: $1 - $ 2.50"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 4,
+      "added": 5,
+      "materialRemoved": 0,
+      "materialAdded": 1
+    }
   }
 ]

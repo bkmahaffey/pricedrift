@@ -1249,5 +1249,158 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "mailtrap-io-pricing-20261113143224",
+    "url": "https://mailtrap.io/pricing/",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260926112331",
+    "kind": "price",
+    "score": 264,
+    "counts": {
+      "price": 83,
+      "limit": 8,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Mailtrap: 83 prices, 8 limits changed ($278 → $144; $1,046 → $566)",
+    "pairs": [
+      {
+        "before": "$278 billed annually",
+        "after": "$144 billed annually",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$278",
+            "after": "$144"
+          }
+        ]
+      },
+      {
+        "before": "$1,046 billed annually",
+        "after": "$566 billed annually",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$1,046",
+            "after": "$566"
+          }
+        ]
+      },
+      {
+        "before": "$2,054 billed annually",
+        "after": "$1,046 billed annually",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$2,054",
+            "after": "$1,046"
+          }
+        ]
+      },
+      {
+        "before": "$4,790 billed annually",
+        "after": "$2,054 billed annually",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$4,790",
+            "after": "$2,054"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "4,000 emails",
+      "$ 0 per month",
+      "Up to 4,000 emails",
+      "Start for Free →",
+      "Not enough for 4,000 emails",
+      "$ 15 $ 12 $15 per month",
+      "$ 20 $ 16 $20 per month",
+      "$192 billed annually",
+      "$ 30 $ 24 $30 per month",
+      "$288 billed annually",
+      "Up to 100,000 emails",
+      "Not enough for 4,000 emails",
+      "$ 85 $ 68 $85 per month",
+      "$816 billed annually",
+      "$ 200 $ 160 $200 per month",
+      "$1,920 billed annually",
+      "$ 300 $ 240 $300 per month",
+      "$2,880 billed annually",
+      "$ 450 $ 360 $450 per month",
+      "$4,320 billed annually",
+      "Up to 750,000 emails",
+      "Not enough for 4,000 emails",
+      "$ 750 $ 600 $750 per month",
+      "$7,200 billed annually",
+      "$ 1,250 $ 1,000 $1,250 per month",
+      "$12,000 billed annually",
+      "Up to Unlimited emails",
+      "Not enough for 4,000 emails",
+      "Basic $15 $12 /month $20 $16 /month $30 $24 /month Get Started",
+      "Business $85 $68 /month $200 $160 /month $300 $240 /month $450 $360 /month Get Started",
+      "Enterprise $750 $600 /month $1,250 $1,000 /month Custom Get Started",
+      "$0.88",
+      "$0.55",
+      "$ 0 per month",
+      "Start for Free →",
+      "$ 17 $ 14 $17 per month",
+      "$ 42 $ 34 $42 per month",
+      "$ 123 $ 99 $123 per month",
+      "$ 498 $ 399 $498 per month",
+      "Up to Unlimited test emails"
+    ],
+    "removed": [
+      "Start for Free Start for Free",
+      "$15 $15 /month",
+      "$20 $20 /month",
+      "$30 $30 /month",
+      "$85 $85 /month",
+      "$200 $200 /month",
+      "$300 $300 /month",
+      "$450 $450 /month",
+      "$750 $750 /month",
+      "$1,250 $1,250 /month",
+      "Start for Free Start for Free",
+      "$15 $15 /month",
+      "$20 $20 /month",
+      "$30 $30 /month",
+      "$85 $85 /month",
+      "$200 $200 /month",
+      "$300 $300 /month",
+      "$450 $450 /month",
+      "$750 $750 /month",
+      "$1,250 $1,250 /month",
+      "$0,88",
+      "$0,55",
+      "Start for Free Start for Free",
+      "$0 $0 /month",
+      "Start for Free Start for Free",
+      "$17 $14 /month",
+      "$42 $34 /month",
+      "$123 $99 /month",
+      "$498 $399 /month",
+      "$0 $0 /month",
+      "Start for Free Start for Free",
+      "$15 $12 /month",
+      "$29 $23 /month",
+      "$59 $47 /month",
+      "$566 billed annually",
+      "$109 $87 /month",
+      "$214 $171 /month",
+      "$499 $399 /month",
+      "$0 $0 /month",
+      "Start for Free Start for Free"
+    ],
+    "totals": {
+      "removed": 173,
+      "added": 301,
+      "materialRemoved": 71,
+      "materialAdded": 85
+    }
   }
 ]

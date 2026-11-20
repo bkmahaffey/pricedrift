@@ -1539,5 +1539,37 @@
       "materialRemoved": 6,
       "materialAdded": 8
     }
+  },
+  {
+    "id": "cloud-google-com-run-pricing-20261113143224",
+    "url": "https://cloud.google.com/run/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260922113650",
+    "kind": "price",
+    "score": 14,
+    "counts": {
+      "price": 4,
+      "limit": 0,
+      "plan": 1
+    },
+    "material": true,
+    "headline": "Google Cloud Run: 4 prices, 1 plan name changed (added “$0 / month”)",
+    "pairs": [],
+    "added": [
+      "Free Tier",
+      "$0 / month",
+      "$0 (Unlimited requests)",
+      "$10 / month per Ambient sidecar, prorated per active minute. Each container instance with Ambient networking enabled runs one managed Ambient sidecar. This is not a flat fee per service. Billing follows the lifecycle of each container instance, so you aren't charged when your service scales to zero.",
+      "$2.00 / Million requests"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 8,
+      "added": 20,
+      "materialRemoved": 1,
+      "materialAdded": 6
+    }
   }
 ]

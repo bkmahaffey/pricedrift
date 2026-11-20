@@ -8,10 +8,12 @@
       "latestTs": "20260804171912",
       "hash": "0c82a93feec6d142",
       "firstTs": "20230104000856",
-      "status": "pending",
+      "status": "suspicious",
       "lastChanged": "20260804171912",
       "failures": 0,
-      "lineCount": 213
+      "lineCount": 213,
+      "suspiciousCount": 1,
+      "lastNote": "capture 20261113143224 had 81 lines vs 213; ignored (1/3)"
     }
   }
 }

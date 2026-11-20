@@ -892,5 +892,36 @@
       "materialRemoved": 3,
       "materialAdded": 3
     }
+  },
+  {
+    "id": "zapier-com-pricing-20261113143224",
+    "url": "https://zapier.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260922113650",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Zapier: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "Team and Enterprise. Team includes up to 25 users, and Enterprise includes unlimited users. Both let your organization build, share and manage automations in one account. Free and Professional plans are for one user."
+    ],
+    "removed": [
+      "Which plans allow for unlimited users?",
+      "Unlimited users are available on Team and Enterprise plans."
+    ],
+    "totals": {
+      "removed": 14,
+      "added": 7,
+      "materialRemoved": 3,
+      "materialAdded": 2
+    }
   }
 ]

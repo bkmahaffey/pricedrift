@@ -499,5 +499,34 @@
       "materialRemoved": 19,
       "materialAdded": 20
     }
+  },
+  {
+    "id": "ory-com-pricing-20261113143224",
+    "url": "https://www.ory.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260819030524",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Ory: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "Ory builds things to last. Ory Network is always up to date and backwards compatible. Security patches are merged and released within 48 hours after disclosure, see details in the Ory security policy here"
+    ],
+    "totals": {
+      "removed": 3,
+      "added": 248,
+      "materialRemoved": 1,
+      "materialAdded": 0
+    }
   }
 ]

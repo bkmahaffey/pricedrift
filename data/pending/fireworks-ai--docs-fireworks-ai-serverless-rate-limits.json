@@ -1,14 +1,16 @@
 {
   "slug": "fireworks-ai",
   "url": "https://docs.fireworks.ai/serverless/rate-limits",
-  "ts": "20261113143224",
-  "hash": "481e3b99ed07741d",
+  "ts": "20261120152526",
+  "hash": "1b4c6b9d1f5d0f6c",
   "source": "http",
   "lines": [
     "Documentation Index",
     "Fetch the complete documentation index at: /llms.txt",
     "Use this file to discover all available pages before exploring further.",
     "Skip to main content",
+    "Assistant",
+    "Responses are generated using AI and may contain mistakes.",
     "When using Serverless, you may experience 429 Too Many Requests or 503 Service Overloaded. To avoid 429s, you need to stay below our adaptive rate limits. To reduce the likelihood of 503s, you can upgrade to Priority tier",
     "Rate limits are per account and per model — there is no single account-wide token pool. Each model has its own TPM limits, and each model’s adaptive limit grows, shrinks, and resets based only on your usage of that model. Using one model does not consume another model’s limit, and hitting a limit on one model does not rate limit your traffic to other models.",
     "What are your rate limits?",
@@ -141,8 +143,6 @@
     "Was this page helpful?",
     "Yes",
     "No",
-    "⌘ I",
-    "Assistant",
-    "Responses are generated using AI and may contain mistakes."
+    "⌘ I"
   ]
 }

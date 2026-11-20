@@ -1259,5 +1259,57 @@
       "materialRemoved": 175,
       "materialAdded": 44
     }
+  },
+  {
+    "id": "posthog-com-pricing-20261113143224",
+    "url": "https://posthog.com/pricing",
+    "ts": "20261113143224",
+    "date": "2026-11-13",
+    "source": "http",
+    "prevTs": "20260922113650",
+    "kind": "price",
+    "score": 10,
+    "counts": {
+      "price": 1,
+      "limit": 4,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "PostHog: 1 price, 4 limits changed (7 → 2)",
+    "pairs": [
+      {
+        "before": "7-year data retention – up from 1 year",
+        "after": "2-year data retention – up from 1 year",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "7",
+            "after": "2"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Data modeling Billed with data warehouse. Free for now.",
+      "Endpoints Billed with data warehouse. Free for now.",
+      "Inbox 1,000 credits, first month only",
+      "Data modeling Billed with data warehouse. Free for now.",
+      "Endpoints Billed with data warehouse. Free for now.",
+      "Inbox 1,000 credits, first month only",
+      "Not for most products. You pay for what you capture, ingest, or sync in a given month, and storing it costs nothing extra. The exception is Logs custom retention: if you keep logs or traces longer than the 14-day default, each GB costs $0.05 for every month you keep it.",
+      "Events are retained for 1 year on free plans and 2 years on pay-as-you-go plans. Platform packages let you set a custom retention policy to keep events for longer: up to 3 years on Boost, 5 years on Scale, and 7 years on Enterprise. For more information on data retention, see the events data retention docs",
+      "Do multiple projects share usage and free allowances?",
+      "Yes. Billing is organization-wide, so usage from all your projects is combined into one bill with one free allowance. Adding projects doesn't add extra free usage. The free plan includes one project, and paid plans include more. See how to organize projects"
+    ],
+    "removed": [
+      "Events and metadata are guaranteed to be retained for 7 years on any paid plan and 1 year on a free plan. After 1 year, data may be moved into cold storage so queries may run more slowly.",
+      "Logs are retained for 14 days."
+    ],
+    "totals": {
+      "removed": 21,
+      "added": 36,
+      "materialRemoved": 10,
+      "materialAdded": 18
+    }
   }
 ]
