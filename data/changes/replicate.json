@@ -1038,5 +1038,39 @@
       "materialRemoved": 4,
       "materialAdded": 18
     }
+  },
+  {
+    "id": "replicate-com-pricing-20261120152526",
+    "url": "https://replicate.com/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260902165710",
+    "kind": "price",
+    "score": 14,
+    "counts": {
+      "price": 4,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Replicate: 4 prices, 1 limit changed (removed “$ 0.000025 /sec”)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "$ 0.000025 /sec",
+      "$ 0.09 /hr",
+      "2GB",
+      "$ 0.000025 /sec",
+      "$ 0.09 /hr",
+      "2GB"
+    ],
+    "totals": {
+      "removed": 21,
+      "added": 1,
+      "materialRemoved": 6,
+      "materialAdded": 0
+    }
   }
 ]

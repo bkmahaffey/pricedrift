@@ -783,5 +783,39 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "tailscale-com-pricing-20261120152526",
+    "url": "https://tailscale.com/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260911111957",
+    "kind": "limits",
+    "score": 2,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Tailscale: 1 limit changed (removed “Yes! Business customers can enjoy a 14-day fr…”; added “For 14 days, you have access to the full Ente…”)",
+    "pairs": [],
+    "added": [
+      "During the trial, you can explore all Enterprise features with unlimited users, devices, and usage, so you can evaluate Tailscale across your team and network without needing to choose a plan right away.",
+      "What do I have access to with a free trial?",
+      "For 14 days, you have access to the full Enterprise experience, including all Enterprise features and no limits on users, devices, or usage.",
+      "If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network.",
+      "You can choose Tailscale's generous Free plan from the Plans page and continue using Tailscale for your personal tailnet."
+    ],
+    "removed": [
+      "Yes! Business customers can enjoy a 14-day free trial of the product with no user limit. After the 14-day trial, you’ll just need to choose a plan to keep using Tailscale. If you need an extension, our sales team is happy to help, and we’ll talk through your options."
+    ],
+    "totals": {
+      "removed": 26,
+      "added": 48,
+      "materialRemoved": 3,
+      "materialAdded": 7
+    }
   }
 ]

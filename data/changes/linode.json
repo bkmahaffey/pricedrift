@@ -916,5 +916,111 @@
       "materialRemoved": 1184,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "akamai-com-cloud-pricing-north-america-20261002111808",
+    "url": "https://www.akamai.com/cloud/pricing/north-america",
+    "ts": "20261002111808",
+    "date": "2026-10-02",
+    "source": "wayback",
+    "prevTs": "20260902202107",
+    "kind": "price",
+    "score": 78,
+    "counts": {
+      "price": 8,
+      "limit": 27,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Akamai Linode: 8 prices, 27 limits changed (removed “G7 Dedicated 512 GB, node”; added “58 GB”)",
+    "pairs": [],
+    "added": [
+      "58 GB",
+      "130 GB",
+      "280 GB",
+      "576 GB",
+      "1178 GB",
+      "1788 GB",
+      "2324 GB",
+      "4704 GB",
+      "58 GB",
+      "130 GB",
+      "280 GB",
+      "576 GB",
+      "1178 GB",
+      "1788 GB",
+      "2324 GB",
+      "4704 GB",
+      "9 GB",
+      "30 GB",
+      "58 GB",
+      "130 GB",
+      "280 GB",
+      "576 GB",
+      "1178 GB",
+      "1788 GB",
+      "2382 GB",
+      "3600 GB",
+      "58 GB",
+      "130 GB",
+      "280 GB",
+      "576 GB",
+      "1178 GB",
+      "1788 GB",
+      "2324 GB",
+      "4704 GB",
+      "58 GB",
+      "130 GB",
+      "280 GB",
+      "576 GB",
+      "1178 GB",
+      "1788 GB"
+    ],
+    "removed": [
+      "G7 Dedicated 512 GB, node",
+      "$11,073.60",
+      "$22,147.20",
+      "$33,220.80",
+      "G7 Dedicated 512 GB, node",
+      "$11,073.60",
+      "$22,147.20",
+      "$33,220.80"
+    ],
+    "totals": {
+      "removed": 17,
+      "added": 66,
+      "materialRemoved": 8,
+      "materialAdded": 54
+    }
+  },
+  {
+    "id": "akamai-com-cloud-pricing-20261110195003",
+    "url": "https://www.akamai.com/cloud/pricing",
+    "ts": "20261110195003",
+    "date": "2026-11-10",
+    "source": "wayback",
+    "prevTs": "20260905102957",
+    "kind": "price",
+    "score": 4,
+    "counts": {
+      "price": 1,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Akamai Linode: 1 price, 1 limit changed (added “Support your AI, CDN origin, and web apps usi…”)",
+    "pairs": [],
+    "added": [
+      "Support your AI, CDN origin, and web apps using an S3-compatible solution, with per-gigabyte pricing and free outbound network transfer every month before overage.",
+      "Enroll in a Managed Service from an existing account with no obligation or contract for $100 per compute instance, per month.",
+      "Older plans include transfer that scales based on plan family and size, from 0 TB to 20 TB per month. G8 and GPU accelerated plans do not include bundled transfer or egress with the plan. Read more about network transfer usage and costs."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 20,
+      "added": 128,
+      "materialRemoved": 0,
+      "materialAdded": 3
+    }
   }
 ]

@@ -760,5 +760,40 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "api-docs-deepseek-com-quick-start-pricing-20261120152526",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260919105727",
+    "kind": "price",
+    "score": 22,
+    "counts": {
+      "price": 7,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "DeepSeek API: 7 prices, 1 limit changed (added “$0.75”)",
+    "pairs": [],
+    "added": [
+      "$0.75",
+      "$0.75",
+      "$0.225",
+      "Per 10,000 characters",
+      "$0.45",
+      "$0.225",
+      "$0.116",
+      "$0.058"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 4,
+      "added": 46,
+      "materialRemoved": 1,
+      "materialAdded": 9
+    }
   }
 ]

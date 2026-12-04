@@ -164,5 +164,34 @@
       "materialRemoved": 2,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "healthchecks-io-pricing-20261120152526",
+    "url": "https://healthchecks.io/pricing/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260614033237",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Healthchecks.io: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "Customers are entitled to a refund for the most recent payment if it is requested within 14 days of the billing date. The paid subscription must be cancelled to qualify for this refund. To request a refund, please contact us"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 6,
+      "added": 2,
+      "materialRemoved": 0,
+      "materialAdded": 1
+    }
   }
 ]

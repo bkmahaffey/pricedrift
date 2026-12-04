@@ -1015,5 +1015,31 @@
       "materialRemoved": 10,
       "materialAdded": 11
     }
+  },
+  {
+    "id": "github-com-pricing-20261120152526",
+    "url": "https://github.com/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "GitHub: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 2,
+      "added": 0,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

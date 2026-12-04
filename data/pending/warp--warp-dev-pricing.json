@@ -1,11 +1,11 @@
 {
   "slug": "warp",
   "url": "https://www.warp.dev/pricing",
-  "ts": "20261120152526",
-  "hash": "4c488b85866314f8",
+  "ts": "20261204144817",
+  "hash": "2a7ca16551aeaa33",
   "source": "http",
   "lines": [
-    "Introducing Warp Learn: A free, hands-on course for building your own software factory Get Started →",
+    "Factory Blueprints - Define, visualize, and iterate on how work flows through your software factory. Learn more →",
     "Warp Factories",
     "Build and run self-improving software factories with Warp's open infrastructure.",
     "For developers who want Warp’s modern terminal with the flexibility to use Warp’s AI or bring their own.",
@@ -86,7 +86,6 @@
     "Configure organization-wide data, telemetry, retention, model, and agent policies for your security and compliance needs.",
     "Enterprise Analytics API",
     "Pull team-level usage data into your own dashboards, cost allocation tools, or audit pipelines. Includes access to summary metrics, per-user rollups, and message-level activity metadata.",
-    "Multi-admin support",
     "Route inference through your own cloud (BYOLLM)",
     "Run inference through models hosted in your own cloud, including AWS Bedrock and Google Vertex AI. Warp handles routing, orchestration, governance, and observability.",
     "Self-hosted cloud agents on your infrastructure",
@@ -176,7 +175,6 @@
     "Configure organization-wide data, telemetry, retention, model, and agent policies for your security and compliance needs.",
     "Enterprise Analytics API",
     "Pull team-level usage data into your own dashboards, cost allocation tools, or audit pipelines. Includes access to summary metrics, per-user rollups, and message-level activity metadata.",
-    "Multi-admin support",
     "Route inference through your own cloud (BYOLLM)",
     "Run inference through models hosted in your own cloud, including AWS Bedrock and Google Vertex AI. Warp handles routing, orchestration, governance, and observability.",
     "Self-hosted cloud agents on your infrastructure",
@@ -626,6 +624,7 @@
     "Start today",
     "Everything in Start, plus:",
     "Team usage metrics and admin-configurable data controls",
+    "Multi-admin support",
     "SAML-based SSO",
     "Bring your own API keys and custom inference endpoints",
     "For orgs that need custom usage terms, self-hosting, and advanced admin controls",
@@ -727,6 +726,10 @@
     "Monitor team usage and centrally configure telemetry and data settings.",
     "—",
     "Included",
+    "Multi-admin controls",
+    "The team owner and existing admins can add additional team admins.",
+    "—",
+    "Included",
     "Bring your own API keys and custom inference endpoints",
     "Connect provider API keys or OpenAI-compatible custom inference endpoints.",
     "—",
@@ -795,6 +798,9 @@
     "Team usage metrics and admin-configurable data controls",
     "Monitor team usage and centrally configure telemetry and data settings.",
     "—",
+    "Multi-admin controls",
+    "The team owner and existing admins can add additional team admins.",
+    "—",
     "Bring your own API keys and custom inference endpoints",
     "Connect provider API keys or OpenAI-compatible custom inference endpoints.",
     "—",
@@ -844,6 +850,6 @@
     "a Factories specialist",
     "Schedule session",
     "*based on team size and pilot scope",
-    "Product Hunt 4.8★ (82)"
+    "Product Hunt 4.8★ (83)"
   ]
 }

@@ -731,5 +731,52 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "twilio-com-en-us-sms-pricing-us-20261120152526",
+    "url": "https://www.twilio.com/en-us/sms/pricing/us",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260926112331",
+    "kind": "price",
+    "score": 54,
+    "counts": {
+      "price": 18,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Twilio: 18 prices changed (removed “$0.0045”; added “A short number (5-6 digits) that is free to t…”)",
+    "pairs": [],
+    "added": [
+      "A short number (5-6 digits) that is free to the end user.",
+      "$0.0500",
+      "$0.1000",
+      "$300 /month",
+      "$0.005",
+      "$0.005",
+      "$0.0042",
+      "$0.005",
+      "$0.0042",
+      "$0.005",
+      "$0.0042",
+      "The base rate to send or receive standard outbound or inbound SMS segments in the US is $0.0083 per 160-character segment across long codes, toll-free numbers, and short codes. Additional carrier fees apply depending on the destination and mobile network operator."
+    ],
+    "removed": [
+      "$0.0045",
+      "$0.0045",
+      "$0.004",
+      "$0.0045",
+      "$0.004",
+      "$0.0045",
+      "$0.004"
+    ],
+    "totals": {
+      "removed": 15,
+      "added": 36,
+      "materialRemoved": 10,
+      "materialAdded": 15
+    }
   }
 ]

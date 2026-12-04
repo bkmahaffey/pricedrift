@@ -504,5 +504,56 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "lambda-ai-pricing-20261120152526",
+    "url": "https://lambda.ai/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260901102422",
+    "kind": "price",
+    "score": 66,
+    "counts": {
+      "price": 22,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Lambda: 22 prices changed (removed “$6.69”; added “$7.69”)",
+    "pairs": [],
+    "added": [
+      "$7.69",
+      "$4.59",
+      "$3.19",
+      "$7.79",
+      "$4.69",
+      "$7.89",
+      "$4.79",
+      "$7.99",
+      "$2.59",
+      "$4.89",
+      "$3.79"
+    ],
+    "removed": [
+      "$6.69",
+      "$3.99",
+      "$2.79",
+      "$6.79",
+      "$4.09",
+      "$6.89",
+      "$4.19",
+      "$6.99",
+      "$2.29",
+      "$4.29",
+      "$3.29"
+    ],
+    "totals": {
+      "removed": 19,
+      "added": 19,
+      "materialRemoved": 11,
+      "materialAdded": 11
+    }
   }
 ]

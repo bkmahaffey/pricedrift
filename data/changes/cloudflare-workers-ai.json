@@ -779,5 +779,45 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "developers-cloudflare-com-workers-ai-platform-pricing-20261120152526",
+    "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260926112331",
+    "kind": "price",
+    "score": 39,
+    "counts": {
+      "price": 13,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Cloudflare Workers AI: 13 prices changed (added “$0.300 per M input tokens”)",
+    "pairs": [],
+    "added": [
+      "$0.300 per M input tokens",
+      "$0.006 per M cached input tokens",
+      "$1.200 per M output tokens",
+      "$0.060 per M input tokens",
+      "$0.240 per M output tokens",
+      "$0.300 per M input tokens",
+      "$0.100 per M cached input tokens",
+      "$1.000 per M output tokens",
+      "$0.0017 per M input tokens",
+      "$0.240 per M input tokens",
+      "$0.150 per M input tokens",
+      "$0.038 per M input tokens",
+      "$0.100 per M input tokens"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 3,
+      "added": 38,
+      "materialRemoved": 0,
+      "materialAdded": 13
+    }
   }
 ]

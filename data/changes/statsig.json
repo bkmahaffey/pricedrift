@@ -540,5 +540,38 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "statsig-com-pricing-20261120152526",
+    "url": "https://www.statsig.com/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260901085224",
+    "kind": "limits",
+    "score": 2,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Statsig: 1 limit changed (added “2M/month”)",
+    "pairs": [],
+    "added": [
+      "Unlimited",
+      "Unlimited",
+      "Unlimited",
+      "2M/month",
+      "10M/month"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 0,
+      "added": 30,
+      "materialRemoved": 0,
+      "materialAdded": 5
+    }
   }
 ]

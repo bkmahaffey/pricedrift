@@ -213,5 +213,33 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "support-airtable-com-articles-2277136852-airtable-plans-overview-20261120152526",
+    "url": "https://support.airtable.com/articles/2277136852-airtable-plans-overview",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260915114303",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Airtable: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "After your 14-day trial is over, you can choose to stay on the Free plan or upgrade your plan. Keep in mind that if you add a payment method"
+    ],
+    "totals": {
+      "removed": 4,
+      "added": 15,
+      "materialRemoved": 2,
+      "materialAdded": 1
+    }
   }
 ]

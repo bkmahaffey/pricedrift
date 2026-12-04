@@ -1156,5 +1156,46 @@
       "materialRemoved": 4,
       "materialAdded": 18
     }
+  },
+  {
+    "id": "buildkite-com-pricing-20261120152526",
+    "url": "https://buildkite.com/pricing/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "price",
+    "score": 24,
+    "counts": {
+      "price": 5,
+      "limit": 5,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Buildkite: 5 prices, 5 limits changed (added “100GB of OpenTelemetry traces for your test s…”)",
+    "pairs": [],
+    "added": [
+      "100GB of OpenTelemetry traces for your test suites",
+      "100GB of OpenTelemetry traces for your test suites",
+      "Up to 1GB/month of OpenTelemetry traces for your test suites",
+      "100GB of OpenTelemetry traces for your test suites",
+      "100GB of OpenTelemetry traces for your test suites",
+      "10GB/month of OpenTelemetry traces for your test suites",
+      "1GB/month Hard cap",
+      "10GB/month included Then $0.50/GB",
+      "600GB/year included Then $0.50/GB",
+      "1GB/month Hard cap",
+      "10GB/month included Then $0.50/GB",
+      "600GB/year included Then $0.50/GB",
+      "By the uncompressed size of the spans Test Engine receives over OTLP, in GB. The test span itself is already counted as a test execution, so you only pay for what happens inside your tests: queries, HTTP calls, cache hits and the like. Traces are kept for 30 days.",
+      "Free includes 1GB/month, Pro includes 10GB/month, and Enterprise includes 600GB/year. Pro and Enterprise overage is $0.50/GB. OpenTelemetry tracing is available on 2026 plans; customers on legacy plans need to upgrade to access it."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 4,
+      "added": 24,
+      "materialRemoved": 0,
+      "materialAdded": 14
+    }
   }
 ]

@@ -616,5 +616,79 @@
       "materialRemoved": 1,
       "materialAdded": 11
     }
+  },
+  {
+    "id": "digitalocean-com-pricing-droplets-20261120152526",
+    "url": "https://www.digitalocean.com/pricing/droplets",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260901103025",
+    "kind": "price",
+    "score": 28,
+    "counts": {
+      "price": 7,
+      "limit": 4,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "DigitalOcean: 7 prices, 4 limits changed ($0.181 → $0.09; $0.052 → $0.04)",
+    "pairs": [
+      {
+        "before": "$0.181 /hour General Purpose • Dedicated CPU:",
+        "after": "$0.09 /hour General Purpose • Dedicated CPU",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.181",
+            "after": "$0.09"
+          }
+        ]
+      },
+      {
+        "before": "$0.052 /hour Shared • Shared CPU:",
+        "after": "$0.04 /hour Shared • Shared CPU",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.052",
+            "after": "$0.04"
+          }
+        ]
+      },
+      {
+        "before": "$0.024 /hour Shared • Shared CPU:",
+        "after": "$0.02 /hour Shared • Shared CPU",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.024",
+            "after": "$0.02"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "2vCPUs",
+      "$0.0560/hr",
+      "4GB",
+      "$0.0162/hr",
+      "50GB",
+      "$0.006850/hr",
+      "$0.07902/hr"
+    ],
+    "removed": [
+      "(selected: 4 vCPU, 16 GB RAM)",
+      "(selected: 2 vCPU, 4 GB RAM)",
+      "(selected: 1 vCPU, 1 GB RAM)",
+      "(selected: 8 vCPU, 32 GB RAM)"
+    ],
+    "totals": {
+      "removed": 13,
+      "added": 29,
+      "materialRemoved": 8,
+      "materialAdded": 11
+    }
   }
 ]

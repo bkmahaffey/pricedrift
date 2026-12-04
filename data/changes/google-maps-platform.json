@@ -278,5 +278,35 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "mapsplatform-google-com-pricing-20261120152526",
+    "url": "https://mapsplatform.google.com/pricing/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260912104509",
+    "kind": "price",
+    "score": 6,
+    "counts": {
+      "price": 2,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Google Maps Platform: 2 prices changed (removed “Can I use the Google Cloud Platform $300 no c…”)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "Can I use the Google Cloud Platform $300 no charge trial with Google Maps Platform?",
+      "How can I learn more about pricing per product after I have used the free monthly calls?",
+      "Can I use the Google Cloud Platform $300 no charge trial with Google Maps Platform?"
+    ],
+    "totals": {
+      "removed": 82,
+      "added": 27,
+      "materialRemoved": 3,
+      "materialAdded": 0
+    }
   }
 ]

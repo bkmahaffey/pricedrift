@@ -1075,5 +1075,62 @@
       "materialRemoved": 11,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "github-com-features-copilot-plans-20261120152526",
+    "url": "https://github.com/features/copilot/plans",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 29,
+    "counts": {
+      "price": 7,
+      "limit": 1,
+      "plan": 3
+    },
+    "material": true,
+    "headline": "GitHub Copilot: 7 prices, 1 limit, 3 plan names changed (removed “GitHub Copilot Free users are limited to 2000…”; added “$ 0 USD”)",
+    "pairs": [],
+    "added": [
+      "Free",
+      "$ 0 USD",
+      "No credit card required. Verified students have access to the GitHub Copilot Student plan. Learn more",
+      "$ 10 USD per user / month",
+      "Everything in Free and:",
+      "Unlimited code completion and next edit suggestions",
+      "$15 monthly total credits for Pro",
+      "$ 39 USD per user / month",
+      "$70 monthly total credits for Pro+",
+      "$200 monthly total credits for Max",
+      "Free plan Included",
+      "Free plan Not included",
+      "Free plan Not included",
+      "Free plan Included",
+      "GitHub Copilot Free users are limited to 2,000 completions and access to entry level models per month. If you're on the Free plan, you can upgrade to Pro through your Copilot settings page",
+      "GitHub Copilot Free users are limited to 2,000 completions and access to entry level models per month. If you're on the Free plan, you can upgrade to Pro through your Copilot settings page"
+    ],
+    "removed": [
+      "Who is eligible to access GitHub Copilot for free?",
+      "How can I upgrade my GitHub Copilot Free license to Copilot Pro?",
+      "If you're on the Free plan, you can upgrade to Pro through your Copilot settings page",
+      "GitHub Copilot Free users are limited to 2000 completions and 50 chat requests (including Copilot Edits).",
+      "Prompts and Suggestions: Retained for 28 days.",
+      "We are conducting internal testing of GitHub Copilot’s ease of use by developers with disabilities and working to ensure that GitHub Copilot is accessible to all developers. Please feel free to share your feedback on GitHub Copilot accessibility in our feedback forum",
+      "Who is eligible to access GitHub Copilot for free?",
+      "GitHub Copilot Max is built for heavy Copilot usage, including sustained agent-driven workflows, and includes $100/month in GitHub AI Credits.",
+      "How can I upgrade my GitHub Copilot Free license to Copilot Pro?",
+      "If you're on the Free plan, you can upgrade to Pro through your Copilot settings page",
+      "GitHub Copilot Free users are limited to 2000 completions and 50 chat requests (including Copilot Edits).",
+      "Prompts and Suggestions: Retained for 28 days.",
+      "We are conducting internal testing of GitHub Copilot’s ease of use by developers with disabilities and working to ensure that GitHub Copilot is accessible to all developers. Please feel free to share your feedback on GitHub Copilot accessibility in our feedback forum"
+    ],
+    "totals": {
+      "removed": 215,
+      "added": 196,
+      "materialRemoved": 21,
+      "materialAdded": 24
+    }
   }
 ]

@@ -1518,5 +1518,41 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "developers-cloudflare-com-workers-platform-limits-20261120152526",
+    "url": "https://developers.cloudflare.com/workers/platform/limits/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260926112331",
+    "kind": "limits",
+    "score": 7,
+    "counts": {
+      "price": 0,
+      "limit": 4,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Cloudflare Workers: 4 limits changed (removed “30 seconds (< 1 hour interval)”; added “30 days”)",
+    "pairs": [],
+    "added": [
+      "30 days",
+      "to 100 MiB by default. Increasing Maximum Upload Size for your domain does not increase this limit. Refer to the product limits for upload guidance and how to request an increase.",
+      "5 min (default: 30 seconds) for intervals under 1 hour",
+      "Cloudflare regularly updates the Workers runtime. During routine updates, processes running the previous version of the Workers runtime give existing Workers requests and connections up to 20 minutes to finish. This includes streaming HTTP responses and WebSocket connections.",
+      "which runs an unlimited number of user Workers.",
+      "30 days",
+      "Versions older than 30 days are deleted, unless they are one of the Worker's 100 most recent versions or are currently deployed."
+    ],
+    "removed": [
+      "30 seconds (< 1 hour interval)"
+    ],
+    "totals": {
+      "removed": 8,
+      "added": 32,
+      "materialRemoved": 3,
+      "materialAdded": 9
+    }
   }
 ]

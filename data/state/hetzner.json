@@ -3,12 +3,12 @@
   "urls": {
     "hetzner-com-cloud": {
       "url": "https://www.hetzner.com/cloud/",
-      "lastChecked": "20261113143224",
+      "lastChecked": "20261204144817",
       "lastSource": "http",
       "latestTs": "20261113143224",
       "hash": "a717c5084c2fc2a4",
       "firstTs": "20230309224401",
-      "status": "ok",
+      "status": "pending",
       "lastChanged": "20261113143224",
       "lastNote": "capture 20260905103405 had 142 lines vs 519; ignored (2/3)",
       "failures": 0,
@@ -16,15 +16,15 @@
     },
     "docs-hetzner-com-general-infrastructure-and-availability-price-adjustment": {
       "url": "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
-      "lastChecked": "20261120152526",
+      "lastChecked": "20261204144817",
       "lastSource": "http",
       "latestTs": "20260902202804",
       "hash": "5531e2a93a417526",
       "firstTs": "20260223101431",
-      "status": "ok",
+      "status": "unreachable",
       "lastChanged": "20260902202804",
       "lastNote": "http 404; browser: 404, 1 lines; wayback: no snapshot",
-      "failures": 0,
+      "failures": 1,
       "lineCount": 465
     }
   }

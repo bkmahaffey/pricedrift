@@ -329,5 +329,55 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "aws-amazon-com-lambda-pricing-20261120152526",
+    "url": "https://aws.amazon.com/lambda/pricing/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 57,
+    "counts": {
+      "price": 17,
+      "limit": 3,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "AWS Lambda: 17 prices, 3 limits changed (added “You pay for requests, the CPU time your code …”)",
+    "pairs": [],
+    "added": [
+      "You pay for requests, the CPU time your code actively uses, and the memory consumed by each execution environment for as long as it runs. Compute is billed at 1 ms granularity. Because a single execution environment can serve multiple concurrent requests, compute and memory usage are shared across those requests.",
+      "Suppose you run a server-side rendered web application where each page is rendered on the server at request time. The application serves 15 million requests per month. Each request takes 150 ms end to end, of which 40 ms is active CPU. The execution environment consumes approximately 500 MB (0.49 GB) of memory.",
+      "The active vCPU price is $0.0000276944 per vCPU-second and the memory price is $0.0000036667 per GB-second.",
+      "Active vCPU: 15,000,000 × 0.040 s = 600,000 vCPU-seconds × $0.0000276944 = $16.62.",
+      "Memory: 0.49 GB × 2,592,000 s = 1,270,080 GB-seconds × $0.0000036667 = $4.66.",
+      "Requests: 15,000,000 × $0.30 per million = $4.50.",
+      "Total charges = Compute charges + Request charges = ($16.62 + $4.66) + $4.50 = $25.78",
+      "Suppose you run an API backend that spends most of each request waiting on a database or a downstream API. The service handles 10 million requests per month. Each request takes 200 ms end to end, of which only 50 ms is active CPU. The execution environment consumes approximately 300 MB (0.29 GB) of memory.",
+      "Active vCPU: 10,000,000 × 0.050 s = 500,000 vCPU-seconds × $0.0000276944 = $13.85.",
+      "Memory: 0.29 GB × 2,592,000 s = 751,680 GB-seconds × $0.0000036667 = $2.76.",
+      "Requests: 10,000,000 × $0.30 per million = $3.00.",
+      "Total charges = Compute charges + Request charges = ($13.85 + $2.76) + $3.00 = $19.61",
+      "Because CPU is billed while your code is actively processing, you pay for the 50 ms of active work.",
+      "Suppose you run a lightweight authorizer that runs on every request to your application. The service handles 100 million requests per month. Each request takes 50 ms end to end, of which 12 ms is active CPU. The execution environment consumes approximately 145 MB (0.14 GB) of memory.",
+      "Active vCPU: 100,000,000 × 0.012 s = 1,200,000 vCPU-seconds × $0.0000276944 = $33.23",
+      "Memory: 0.14 GB × 2,592,000 s = 362,880 GB-seconds × $0.0000036667 = $1.33",
+      "Requests: 100,000,000 × $0.30 per million = $30.00",
+      "Total charges = Compute charges + Request charges = ($33.23 + $1.33) + $30.00 = $64.56",
+      "Suppose you run a service that streams tokens back from a large language model over a long-lived connection. The service handles 5 million requests per month. Each request stays open for 3,000 ms end to end, of which 200 ms is active CPU. The execution environment consumes approximately 512 MB (0.50 GB) of memory.",
+      "Active vCPU: 5,000,000 × 0.200 s = 1,000,000 vCPU-seconds × $0.0000276944 = $27.69.",
+      "Memory: 0.50 GB × 2,592,000 s = 1,296,000 GB-seconds × $0.0000036667 = $4.75.",
+      "Requests: 5,000,000 × $0.30 per million = $1.50.",
+      "Total charges = Compute charges + Request charges = ($27.69 + $4.75) + $1.50 = $33.94"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 22,
+      "added": 81,
+      "materialRemoved": 1,
+      "materialAdded": 24
+    }
   }
 ]

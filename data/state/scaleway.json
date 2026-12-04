@@ -3,12 +3,12 @@
   "urls": {
     "scaleway-com-en-pricing": {
       "url": "https://www.scaleway.com/en/pricing/",
-      "lastChecked": "20261120152526",
+      "lastChecked": "20261204144817",
       "lastSource": "http",
       "latestTs": "20261031122445",
       "hash": "07b5b8e18bf86f86",
       "firstTs": "20230104231656",
-      "status": "ok",
+      "status": "pending",
       "lastChanged": "20261031122445",
       "lastNote": "capture 20260905103405 had 124 lines vs 3054; ignored (2/3)",
       "failures": 0,
@@ -16,7 +16,7 @@
     },
     "scaleway-com-en-pricing-serverless": {
       "url": "https://www.scaleway.com/en/pricing/serverless/",
-      "lastChecked": "20261120152526",
+      "lastChecked": "20261204144817",
       "lastSource": "http",
       "latestTs": "20261031122445",
       "hash": "c3c5538a41df7ef5",

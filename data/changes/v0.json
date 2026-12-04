@@ -664,5 +664,52 @@
       "materialRemoved": 1,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "v0-app-pricing-20261120152526",
+    "url": "https://v0.app/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20261003113802",
+    "kind": "price",
+    "score": 57,
+    "counts": {
+      "price": 19,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "v0: 19 prices changed (removed “$0.25/1M”; added “$0.10/1M”)",
+    "pairs": [],
+    "added": [
+      "$0.10/1M",
+      "$0.125/1M",
+      "$0.01/1M",
+      "$0.10/1M",
+      "$4/1M",
+      "$20/1M",
+      "$8/1M",
+      "$0.40/1M",
+      "$40/1M",
+      "v0 Mini pricing above 272K input tokens: $0.20 input, $0.02 cache read, $0.25 cache write, and $0.75 output per 1M tokens."
+    ],
+    "removed": [
+      "$0.25/1M",
+      "$0.02/1M",
+      "$1.20/1M",
+      "$0.20/1M",
+      "$6.25/1M",
+      "$25/1M",
+      "$12.50/1M",
+      "$1/1M",
+      "$50/1M"
+    ],
+    "totals": {
+      "removed": 11,
+      "added": 12,
+      "materialRemoved": 11,
+      "materialAdded": 12
+    }
   }
 ]

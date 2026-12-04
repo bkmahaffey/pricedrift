@@ -790,5 +790,100 @@
       "materialRemoved": 0,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "mixpanel-com-pricing-20261120152526",
+    "url": "https://mixpanel.com/pricing",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260903111316",
+    "kind": "price",
+    "score": 147,
+    "counts": {
+      "price": 36,
+      "limit": 19,
+      "plan": 1
+    },
+    "material": true,
+    "headline": "Mixpanel: 36 prices, 19 limits, 1 plan name changed (365 → 360; 365 → 360)",
+    "pairs": [
+      {
+        "before": "7-365 days",
+        "after": "7-360 days",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "365",
+            "after": "360"
+          }
+        ]
+      },
+      {
+        "before": "7-365 days",
+        "after": "7-360 days",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "365",
+            "after": "360"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "$ 100",
+      "$ 1,200",
+      "$ 100",
+      "$ 1,200",
+      "$ 100",
+      "$ 140",
+      "$ 1,200",
+      "18 M",
+      "Save $480/yr with annual billing",
+      "Add up to 500k sessions",
+      "May add up to 100k MEU/month",
+      "Add up to 500k sessions",
+      "May add up to 100k MEU/month",
+      "Add up to 500k sessions",
+      "May add up to 100k MEU/month",
+      "Unlimited",
+      "Up to 1M",
+      "First 1M free",
+      "up to 20M",
+      "Unlimited",
+      "10k monthly sessions",
+      "20k monthly sessions",
+      "Add up to 500k sessions",
+      "20k monthly sessions, customizable",
+      "1k MEU / month",
+      "5k MEU / month",
+      "May add up to 100k MEU/month",
+      "30 days",
+      "7-360 days",
+      "Free and Growth plans retain logs for 90 days. Enterprise plans retain logs for 2 years.",
+      "Automatic delayed deletion of data after ingestion. Default 2 years for Free, Growth, and Enterprise plans.",
+      "Free and Growth plans retain logs for 90 days. Enterprise plans retain logs for 2 years.",
+      "Automatic delayed deletion of data after ingestion. Default 2 years for Free, Growth, and Enterprise plans.",
+      "Free and Growth plans retain logs for 90 days. Enterprise plans retain logs for 2 years.",
+      "Automatic delayed deletion of data after ingestion. Default 2 years for Free, Growth, and Enterprise plans.",
+      "1M events/month: $0/month, $0/year (12M events/year), $0 annual savings compared to monthly billing.",
+      "1.5M events/month: $100/month, $1,200/year (18M events/year), $480 annual savings compared to monthly billing.",
+      "2M events/month: $185/month, $2,220/year (24M events/year), $887 annual savings compared to monthly billing.",
+      "3M events/month: $270/month, $3,240/year (36M events/year), $1,296 annual savings compared to monthly billing.",
+      "4M events/month: $360/month, $4,320/year (48M events/year), $1,728 annual savings compared to monthly billing."
+    ],
+    "removed": [
+      "Experiments and Feature Flags are now included with Free and Growth plans!",
+      "Experiments and Feature Flags are now included with Free and Growth plans!",
+      "$ 120",
+      "$ 120"
+    ],
+    "totals": {
+      "removed": 37,
+      "added": 982,
+      "materialRemoved": 9,
+      "materialAdded": 181
+    }
   }
 ]

@@ -5851,5 +5851,191 @@
       "materialRemoved": 0,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "ovhcloud-com-en-public-cloud-prices-20261120152526",
+    "url": "https://www.ovhcloud.com/en/public-cloud/prices/",
+    "ts": "20261120152526",
+    "date": "2026-11-20",
+    "source": "http",
+    "prevTs": "20260923113416",
+    "kind": "price",
+    "score": 354,
+    "counts": {
+      "price": 91,
+      "limit": 38,
+      "plan": 3
+    },
+    "material": true,
+    "headline": "OVHcloud: 91 prices, 38 limits, 3 plan names changed ($0.039 added; $0.039 added)",
+    "pairs": [
+      {
+        "before": "*Price for a 12 months Savings Plan. The Windows instance rate displayed covers the licence price (-). The Savings Plans page",
+        "after": "*Price for a 12 months Savings Plan. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+        "confidence": 0.78,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$0.039"
+          }
+        ]
+      },
+      {
+        "before": "*Price for a 36 months Savings Plan. The Windows instance rate displayed covers the licence price (-). The Savings Plans page",
+        "after": "*Price for a 36 months Savings Plan. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+        "confidence": 0.78,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$0.039"
+          }
+        ]
+      },
+      {
+        "before": "*Price for a 12 months Savings Plan. The Windows instance rate displayed covers the licence price (-). The Savings Plans page",
+        "after": "*Price for a 12 months Savings Plan. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+        "confidence": 0.78,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$0.039"
+          }
+        ]
+      },
+      {
+        "before": "*Price for a 36 months Savings Plan. The Windows instance rate displayed covers the licence price (-). The Savings Plans page",
+        "after": "*Price for a 36 months Savings Plan. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+        "confidence": 0.78,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$0.039"
+          }
+        ]
+      },
+      {
+        "before": "*Price for a 12 months Savings Plan. The Windows instance rate displayed covers the licence price (-). The Savings Plans page",
+        "after": "*Price for a 12 months Savings Plan. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+        "confidence": 0.78,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$0.039"
+          }
+        ]
+      },
+      {
+        "before": "*Price for a 36 months Savings Plan. The Windows instance rate displayed covers the licence price (-). The Savings Plans page",
+        "after": "*Price for a 36 months Savings Plan. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+        "confidence": 0.78,
+        "deltas": [
+          {
+            "before": null,
+            "after": "$0.039"
+          }
+        ]
+      },
+      {
+        "before": "Qwen3-Embedding-8B",
+        "after": "qwen3-embedding-0.6b",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "8B",
+            "after": "0.6b"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "12 months plan $37.54 *",
+      "12 months plan $74.96 *",
+      "12 months plan $149.85 *",
+      "12 months plan $299.64 *",
+      "12 months plan $600.02 *",
+      "12 months plan $1,198.81 *",
+      "12 months plan $2,397.61 *",
+      "12 months plan $2,996.39 *",
+      "*No-commitment price. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+      "12 months plan $33.51 *",
+      "12 months plan $66.89 *",
+      "12 months plan $133.66 *",
+      "12 months plan $267.25 *",
+      "12 months plan $534.62 *",
+      "12 months plan $1,069.74 *",
+      "12 months plan $2,138.86 *",
+      "12 months plan $2,673.73 *",
+      "*No-commitment price. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+      "12 months plan $48.59 *",
+      "12 months plan $96.98 *",
+      "12 months plan $193.91 *",
+      "12 months plan $388.43 *",
+      "12 months plan $775.63 *",
+      "12 months plan $1,551.25 *",
+      "12 months plan $3,101.88 *",
+      "*No-commitment price. The Windows instance rate displayed covers the licence price ($0.039 * excl. VAT/vCore/hour). The Savings Plans page",
+      "1920 GB",
+      "8x B 300 HGX ( 288 GB HBM3e)",
+      "400 GB NVMe + 8 x 3 TB NVMe Ephemeral",
+      "$99.3",
+      "12 months plan $50,742.30 *",
+      "$194.89",
+      "12 months plan $88,950.50 *",
+      "1x L40S ( 48 GB GDDR6)",
+      "2x L40S ( 48 GB GDDR6)",
+      "4x L40S ( 48 GB GDDR6)",
+      "1x A10 ( 24 GB GDDR6)",
+      "2x A10 ( 24 GB GDDR6)",
+      "4x A10 ( 24 GB GDDR6)",
+      "1x A100 ( 80 GB HBM2e)"
+    ],
+    "removed": [
+      "50 GB NVMe",
+      "~$44.165",
+      "100 GB NVMe",
+      "~$88.184",
+      "200 GB NVMe",
+      "~$176.295",
+      "400 GB NVMe",
+      "~$352.517",
+      "400 GB NVMe",
+      "~$705.91",
+      "400 GB NVMe",
+      "~$1,410.36",
+      "400 GB NVMe",
+      "~$2,820.72",
+      "400 GB NVMe",
+      "~$3,525.17",
+      "50 GB NVMe",
+      "~$39.42",
+      "100 GB NVMe",
+      "~$78.694",
+      "200 GB NVMe",
+      "~$157.242",
+      "400 GB NVMe",
+      "~$314.411",
+      "400 GB NVMe",
+      "~$628.968",
+      "400 GB NVMe",
+      "~$1,258.52",
+      "400 GB NVMe",
+      "~$2,516.31",
+      "400 GB NVMe",
+      "~$3,145.57",
+      "50 GB NVMe",
+      "~$57.159",
+      "100 GB NVMe",
+      "~$114.099",
+      "200 GB NVMe",
+      "~$228.125",
+      "400 GB NVMe",
+      "~$456.98"
+    ],
+    "totals": {
+      "removed": 143,
+      "added": 173,
+      "materialRemoved": 103,
+      "materialAdded": 114
+    }
   }
 ]
