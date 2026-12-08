@@ -662,5 +662,33 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "prismic-io-pricing-20261204144817",
+    "url": "https://prismic.io/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260925114938",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Prismic: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [
+      "Request a 30 day free trial"
+    ],
+    "totals": {
+      "removed": 6,
+      "added": 12,
+      "materialRemoved": 1,
+      "materialAdded": 0
+    }
   }
 ]

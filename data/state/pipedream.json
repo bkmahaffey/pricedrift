@@ -3,29 +3,29 @@
   "urls": {
     "pipedream-com-pricing": {
       "url": "https://pipedream.com/pricing",
-      "lastChecked": "20261204144817",
+      "lastChecked": "20261208181947",
       "lastSource": "browser",
       "latestTs": "20260919105727",
       "hash": "805b8b2165c542ef",
       "firstTs": "20230202133327",
-      "status": "pending",
+      "status": "unreachable",
       "lastChanged": "20260919105727",
-      "failures": 0,
+      "failures": 1,
       "lineCount": 298,
       "suspiciousCount": 2,
-      "lastNote": "capture 20261113143224 had 114 lines vs 298; ignored (2/3)"
+      "lastNote": "http 503; browser: 503, 2 lines; wayback: no snapshot"
     },
     "pipedream-com-docs-pricing": {
       "url": "https://pipedream.com/docs/pricing",
       "lastChecked": "20261204144817",
       "lastSource": "http",
-      "latestTs": "20261031122445",
-      "hash": "cdebda878f4e6336",
+      "latestTs": "20261204144817",
+      "hash": "21f72e75c20dc5f6",
       "firstTs": "20250108155459",
-      "status": "pending",
-      "lastChanged": "20261031122445",
+      "status": "ok",
+      "lastChanged": "20261204144817",
       "failures": 0,
-      "lineCount": 126
+      "lineCount": 132
     }
   }
 }

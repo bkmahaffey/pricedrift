@@ -76,5 +76,33 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "cloud-typesense-org-pricing-20261204144817",
+    "url": "https://cloud.typesense.org/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260925114938",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Typesense Cloud: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "or start with a free cluster"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 13,
+      "added": 7,
+      "materialRemoved": 0,
+      "materialAdded": 1
+    }
   }
 ]

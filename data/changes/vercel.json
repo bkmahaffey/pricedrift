@@ -2033,5 +2033,81 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "vercel-com-pricing-20261204144817",
+    "url": "https://vercel.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260929125054",
+    "kind": "price",
+    "score": 58,
+    "counts": {
+      "price": 16,
+      "limit": 5,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Vercel: 16 prices, 5 limits changed ($0.60 → $0.35; $0.60 → $4.50)",
+    "pairs": [
+      {
+        "before": "Starting at $0.60 per 1M",
+        "after": "Starting at $0.35 per 1M",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.60",
+            "after": "$0.35"
+          }
+        ]
+      },
+      {
+        "before": "Starting at $0.60 per 1M",
+        "after": "Starting at $4.50 per 1M",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.60",
+            "after": "$4.50"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "$200 / project / month",
+      "$2 per 1,000 views",
+      "$0.60 per 1M",
+      "$0.60 per 1,000,000 creations",
+      "15 GB (lifetime) included",
+      "Starting at $0.05 per GB-month",
+      "30 GB / month included",
+      "Starting at $0.0015 per GB",
+      "30 GB / month included",
+      "Starting at $0.004 per GB",
+      "5 hours / month included",
+      "Starting at $0.128 per hour",
+      "420 GB-hrs / month included",
+      "Starting at $0.0212 per GB-hr",
+      "200 CPU minutes / month included",
+      "$0.0035 per CPU minute",
+      "10 GB included",
+      "$0.10 per GB-month",
+      "$0.0035 per GB scanned",
+      "14 days of traces",
+      "Our Hobby plan is free and a great way to get started. Pro is designed for professional developers, freelancers, and businesses who need enhanced features and team collaboration. Enterprise is for teams seeking greater performance, collaboration, and security. Contact our sales team"
+    ],
+    "removed": [
+      "$0.40 per 1M",
+      "$5 per 1M",
+      "1 hour of traces",
+      "1 day of traces"
+    ],
+    "totals": {
+      "removed": 26,
+      "added": 77,
+      "materialRemoved": 11,
+      "materialAdded": 28
+    }
   }
 ]

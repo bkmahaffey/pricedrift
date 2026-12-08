@@ -1045,5 +1045,108 @@
       "materialRemoved": 2,
       "materialAdded": 3
     }
+  },
+  {
+    "id": "about-gitlab-com-pricing-20261204144817",
+    "url": "https://about.gitlab.com/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260918111244",
+    "kind": "price",
+    "score": 30,
+    "counts": {
+      "price": 8,
+      "limit": 3,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "GitLab: 8 prices, 3 limits changed ($12 → $8; $24 → $16)",
+    "pairs": [
+      {
+        "before": "$12 included GitLab Credits per user/month to access AI features. *",
+        "after": "$8 included GitLab Credits per user/month to access AI features. *",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$12",
+            "after": "$8"
+          }
+        ]
+      },
+      {
+        "before": "$24 included GitLab Credits per user/month to access AI features. *",
+        "after": "$16 included GitLab Credits per user/month to access AI features. *",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$24",
+            "after": "$16"
+          }
+        ]
+      },
+      {
+        "before": "$12 included GitLab Credits per user/month to access AI features. *",
+        "after": "$8 included GitLab Credits per user/month to access AI features. *",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$12",
+            "after": "$8"
+          }
+        ]
+      },
+      {
+        "before": "$24 included GitLab Credits per user/month to access AI features. *",
+        "after": "$16 included GitLab Credits per user/month to access AI features. *",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$24",
+            "after": "$16"
+          }
+        ]
+      },
+      {
+        "before": "12 credits/user/month *",
+        "after": "8 credits/user/month *",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "12",
+            "after": "8"
+          }
+        ]
+      },
+      {
+        "before": "24 credits/user/month *",
+        "after": "16 credits/user/month *",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "24",
+            "after": "16"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "50,000 requests per minute and 500,000 requests per hour for your top-level group",
+      "Daily overage for occasional spikes, from $100 a day",
+      "which is free to use.",
+      "Overage has three bands, priced at $100, $500, and $1,500 a day. You authorize one band, and your group can't go past it. New and renewing subscriptions start on the $100 band.",
+      "The $100 band gives the same capacity as the Advanced Capacity Pack. If your group uses it on more than 120 days a year, the Pack costs less."
+    ],
+    "removed": [
+      "If you choose not to renew your GitLab subscription, your key will no longer work and GitLab Enterprise Edition will not be functional anymore. You will be able to downgrade to GitLab Community Edition, which is free to use.",
+      "Included credits: For a limited time, Premium customers receive 12 credits/user/month, and Ultimate customers receive 24 credits/user/month at no additional cost. These included promotional credits are available for a limited time after GA, and subject to change at GitLab’s discretion. See Promo Terms",
+      "If you enable a capability without reserving credits for it, its consumption draws from your GitLab Flex commitment as on-demand usage at list rate ($1/credit)."
+    ],
+    "totals": {
+      "removed": 27,
+      "added": 75,
+      "materialRemoved": 10,
+      "materialAdded": 12
+    }
   }
 ]

@@ -923,5 +923,106 @@
       "materialRemoved": 3,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "zapier-com-pricing-20261204144817",
+    "url": "https://zapier.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "price",
+    "score": 87,
+    "counts": {
+      "price": 6,
+      "limit": 11,
+      "plan": 24
+    },
+    "material": true,
+    "headline": "Zapier: 6 prices, 11 limits, 24 plan names changed (9,000 → 10,000)",
+    "pairs": [
+      {
+        "before": "Zapier offers integrations for more than 9,000 apps and helps you easily move data between them to automate repetitive tasks. Premium apps",
+        "after": "Zapier offers integrations for more than 10,000 apps and helps you easily move data between them to automate repetitive tasks. Premium apps",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "9,000",
+            "after": "10,000"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Free features:",
+      "Everything in Free, plus:",
+      "Unlimited looping",
+      "15 min",
+      "1 min",
+      "1 sec / step",
+      "2 min / step",
+      "Free",
+      "1 month",
+      "6 months",
+      "1 year",
+      "Free",
+      "Free",
+      "Free",
+      "Unlimited",
+      "Free",
+      "Free",
+      "Limited time Free Zapier MCP usage",
+      "Connect your AI agent to 10,000+ apps and put it to work. Free through Jan. 5, 2027",
+      "Advanced logic with loops and unlimited paths",
+      "Zapier MCP is available to all accounts. MCP tool calls use tasks from your Zapier plan's quota. MCP tool calls are free through noon Eastern time on Jan. 5, 2027. After that, a successful tool call through Zapier MCP will use 1 task from your plan's allowance. See our rate card"
+    ],
+    "removed": [
+      "Try it free",
+      "Unlimited Zaps, Tables, and Forms",
+      "Unlock the full power of the Zapier platform with unlimited access to Zaps, Tables, and Forms.",
+      "Free",
+      "Free",
+      "Free",
+      "Free tasks in Zapier",
+      "Unlimited",
+      "100 users",
+      "500 users",
+      "5 MB at 3 files max",
+      "10 MB at 100 files max",
+      "25 MB at 100 files max",
+      "25 MB+",
+      "Unlimited app integrations",
+      "Our commitment to flexible, risk-free pricing",
+      "Forms is now included as part of your Zapier plan. You can create an unlimited number of Forms. The number of pages you can have across these Forms will vary depending on which plan tier you are on.",
+      "Zapier SDK is free while in beta. We'll notify you before the beta ends, and before any changes to pricing or task usage take effect.",
+      "Create your own AI-powered teammates in minutes. Try it free, and scale as needed.",
+      "Agents Free",
+      "Free",
+      "Try it free",
+      "$400 billed annually",
+      "$33.33 /month",
+      "Try it free",
+      "Anyone can try Zapier Agents for free today by going to agents.zapier.com",
+      "Chatbots Free",
+      "Free",
+      "Try it free",
+      "$160 billed annually",
+      "$13.33 /month",
+      "Try it free",
+      "Upload 1 knowledge source (1MB text file)",
+      "$800 billed annually",
+      "$66.67 /month",
+      "Try it free",
+      "Free",
+      "7 days",
+      "14 days",
+      "30 days"
+    ],
+    "totals": {
+      "removed": 410,
+      "added": 230,
+      "materialRemoved": 54,
+      "materialAdded": 27
+    }
   }
 ]

@@ -703,5 +703,86 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "clerk-com-pricing-20261204144817",
+    "url": "https://clerk.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260928135207",
+    "kind": "price",
+    "score": 47,
+    "counts": {
+      "price": 14,
+      "limit": 3,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Clerk: 14 prices, 3 limits changed (500 → 250; 500 → 250)",
+    "pairs": [
+      {
+        "before": "101 - 500 $30/mo each",
+        "after": "101 - 250 $48/mo each",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "500",
+            "after": "250"
+          },
+          {
+            "before": "$30",
+            "after": "$48"
+          }
+        ]
+      },
+      {
+        "before": "101 - 500 $30/mo each",
+        "after": "101 - 250 $48/mo each",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "500",
+            "after": "250"
+          },
+          {
+            "before": "$30",
+            "after": "$48"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Additional $75/mo each from January 1, 2027",
+      "Included Free in all plans",
+      "Brute force prevention On by default, always free",
+      "0 $0 /mo",
+      "10,000 free per month, then $ 0.002 per check Custom pricing above 1M checks",
+      "10k 200k 400k 600k 800k 1M",
+      "1 connection included per app",
+      "2 - 15 $75/mo each",
+      "16 - 100 $60/mo each",
+      "101 - 250 $48/mo each",
+      "1 connection included per app",
+      "2 - 15 $75/mo each",
+      "16 - 100 $60/mo each",
+      "101 - 250 $48/mo each",
+      "A monthly retained user is a user who returns to your app in a given month at least 24 hours after signing up. This is our First Day Free policy: a user's first 24 hours never count toward MRU billing, so users who sign up and never return aren't billed.",
+      "Directory Sync connections are counted separately from SSO connections. Paid plans include one Directory Sync connection per app. Additional Directory Sync connections are $75/mo each from January 1, 2027, with volume discounts. Directory Sync is optional for SSO. See self-serve SSO setup and requirements"
+    ],
+    "removed": [
+      "501+ $15/mo each",
+      "501+ $15/mo each",
+      "Create unlimited custom roles and organize them into RoleSets for advanced access control hierarchies.",
+      "What is \"First Day Free\"?",
+      "A monthly retained user is a user who visits your app in a given month at least one day after signing up. This free day avoids unwelcome fees from users who don't activate.",
+      "A monthly retained organization is an organization with at least 2 members, where at least one of those members is a monthly retained user for that month. Like users, you are only billed for retained organizations."
+    ],
+    "totals": {
+      "removed": 38,
+      "added": 88,
+      "materialRemoved": 9,
+      "materialAdded": 19
+    }
   }
 ]

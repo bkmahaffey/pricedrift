@@ -726,5 +726,34 @@
       "materialRemoved": 1,
       "materialAdded": 4
     }
+  },
+  {
+    "id": "circleci-com-pricing-20261204144817",
+    "url": "https://circleci.com/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "CircleCI: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "Jobs on runners can still use storage and network. Restoring caches and workspaces to a runner counts as network egress, and saving caches, workspaces, test results and artifacts counts as storage. Usage above your plan’s monthly allowance is billed at 420 credits per GB.",
+      "Self-hosted runner concurrency depends on your plan. Free runs up to 5 tasks at once, Performance up to 20, and Scale has no limit. Your organization needs at least one credit to use runners."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 2,
+      "added": 21,
+      "materialRemoved": 0,
+      "materialAdded": 2
+    }
   }
 ]

@@ -1420,5 +1420,154 @@
       "materialRemoved": 0,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "warp-dev-pricing-20261204144817",
+    "url": "https://www.warp.dev/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260916113123",
+    "kind": "price",
+    "score": 140,
+    "counts": {
+      "price": 36,
+      "limit": 8,
+      "plan": 8
+    },
+    "material": true,
+    "headline": "Warp: 36 prices, 8 limits, 8 plan names changed (1,500 → $20; 1,500 → $20)",
+    "pairs": [
+      {
+        "before": "○ 1,500 credits ($20 of included agent usage at API rates)",
+        "after": "$20 of agent usage included each month at API rates",
+        "confidence": 0.63,
+        "deltas": [
+          {
+            "before": "1,500",
+            "after": "$20"
+          },
+          {
+            "before": "$20",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "○ 1,500 credits per seat ($20 of included agent usage at API rates)",
+        "after": "$20 of agent usage included per seat each month at API rates",
+        "confidence": 0.7,
+        "deltas": [
+          {
+            "before": "1,500",
+            "after": "$20"
+          },
+          {
+            "before": "$20",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "○ 1,500 credits ($20 of included agent usage at API rates)",
+        "after": "$20 of agent usage included each month at API rates",
+        "confidence": 0.63,
+        "deltas": [
+          {
+            "before": "1,500",
+            "after": "$20"
+          },
+          {
+            "before": "$20",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "○ 1,500 credits per seat ($20 of included agent usage at API rates)",
+        "after": "$20 of agent usage included per seat each month at API rates",
+        "confidence": 0.7,
+        "deltas": [
+          {
+            "before": "1,500",
+            "after": "$20"
+          },
+          {
+            "before": "$20",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "○ Up to 10 seats",
+        "after": "Up to 50 seats",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "10",
+            "after": "50"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Save and continue past AI conversations across devices. Free includes up to 30 cloud-stored conversations.",
+      "$200 of agent usage included each month (10× Build)",
+      "Save and continue past AI conversations across devices. Free includes up to 30 cloud-stored conversations.",
+      "$200 of agent usage included each month (10× Build)",
+      "Free $0/mo",
+      "Build $20/mo",
+      "Max $200/mo",
+      "Business $50/mo",
+      "Unlimited",
+      "$20",
+      "$200",
+      "$20 per seat",
+      "Each plan's default machine size is listed. Warp-hosted Linux runners can be configured up to 16 vCPUs and 64 GB; larger machine sizes cost more.",
+      "2 vCPUs, 4 GB",
+      "4 vCPUs, 8 GB",
+      "8 vCPUs, 16 GB",
+      "Unlimited",
+      "Unlimited",
+      "Unlimited",
+      "Usage reporting varies by plan. Free users can view their own usage. Build and Max admins can view aggregate team usage. Business admins can view usage by user. Enterprise admins get advanced reporting by user, usage type, and harness, including AI, compute, and platform cost breakdowns.",
+      "Free",
+      "Free $0/mo",
+      "Free plan comparison Seats",
+      "Each plan's default machine size is listed. Warp-hosted Linux runners can be configured up to 16 vCPUs and 64 GB; larger machine sizes cost more.",
+      "2 vCPUs, 4 GB",
+      "Usage reporting varies by plan. Free users can view their own usage. Build and Max admins can view aggregate team usage. Business admins can view usage by user. Enterprise admins get advanced reporting by user, usage type, and harness, including AI, compute, and platform cost breakdowns.",
+      "Warp shows agent usage in dollars. Build includes $20 of agent usage each month, Business includes $20 per seat each month, and Max includes $200 each month. These amounts cover usage in the Warp app, Warp Agent CLI, and Oz cloud agents.",
+      "CLI requests draw on the same included or purchased agent usage as the Warp app. Free users can purchase additional usage or add an OpenAI, Anthropic, or Google API key or SuperGrok subscription with /api-keys. Warp's Auto models use Warp-provided inference.",
+      "On the Free plan, you can bring your own inference instead: use your own API keys, connect your SuperGrok subscription, or connect a custom OpenAI-compatible endpoint.",
+      "Build is a good fit for individual developers or small teams that want flexible access to Warp AI. It includes $20 of usage at API rates each month, optional add-on usage, full Warp Agent access, and higher codebase indexing limits.",
+      "Max is best for heavy AI users who consistently need more capacity. It includes $200 of usage each month — 10× Build.",
+      "Business is best for teams that need SSO, team usage metrics, admin-configurable data controls, and centralized spend management. It supports up to 25 team members and includes $20 of usage per seat each month.",
+      "For larger organizations needing unlimited seats, advanced governance, custom usage terms, or self-hosted cloud agents, contact us",
+      "Yes. Free, Build, Max, and Business users can purchase additional agent usage.",
+      "Included monthly usage resets every 30 days from your subscription or renewal date. You can view your remaining balance under Settings > Billing & usage.",
+      "Included monthly usage is assigned to each paid seat and resets every 30 days from the team's subscription or renewal date. Purchased add-on usage is pooled across the team: when any member purchases more, the whole team shares the balance.",
+      "At this time, Warp does not offer discounts for students, non-profits, or open-source teams. We recommend Warp's Free plan, which includes the core terminal features plus support for bringing your own AI inference.",
+      "$0 / month + usage",
+      "$0 included usage pool",
+      "$3.50 / agent hour"
+    ],
+    "removed": [
+      "Warp Factories, now in Early Access — select teams get up to $10,000 in factory usage Learn more",
+      "Start free and scale as your team grows. Simple, transparent pricing with no surprises.",
+      "Free",
+      "○ 18,000 credits (12× the included usage of Build)",
+      "Free",
+      "○ 18,000 credits (12× the included usage of Build)",
+      "○ Up to 25 seats, with per-seat included credits",
+      "○ Unlimited seats with custom shared usage pools",
+      "Select teams get up to $10,000 in factory usage during Early Access."
+    ],
+    "totals": {
+      "removed": 181,
+      "added": 769,
+      "materialRemoved": 29,
+      "materialAdded": 77
+    }
   }
 ]

@@ -787,5 +787,73 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "sanity-io-pricing-20261204144817",
+    "url": "https://www.sanity.io/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260910111800",
+    "kind": "price",
+    "score": 25,
+    "counts": {
+      "price": 1,
+      "limit": 9,
+      "plan": 2
+    },
+    "material": true,
+    "headline": "Sanity: 1 price, 9 limits, 2 plan names changed (10 → 20; 10 → 20)",
+    "pairs": [
+      {
+        "before": "10 Functions",
+        "after": "20 Functions",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "10",
+            "after": "20"
+          }
+        ]
+      },
+      {
+        "before": "10 Functions",
+        "after": "20 Functions",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "10",
+            "after": "20"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Knowledge Base Free plan",
+      "+ $299 per month",
+      "Knowledge Bases Free",
+      "1 KB, 10k source chunks",
+      "5 KB, 50k source chunks",
+      "5+ KB, 100k source chunks",
+      "2 Functions",
+      "Knowledge Bases Free",
+      "1 KB, 10k source chunks",
+      "5 KB, 50k source chunks",
+      "5+ KB, 100k source chunks",
+      "2 Functions",
+      "A source chunk is a unit of source content that is ingested during the Knowledge Base build. One source chunk is approximately 250 words or 1,500 characters. See below for common estimates.",
+      "Short page ~300 words",
+      "Article ~1k words",
+      "Long guide, ~2k words",
+      "Product entry, ~150 words",
+      "Long article, ~2k words"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 13,
+      "added": 78,
+      "materialRemoved": 2,
+      "materialAdded": 20
+    }
   }
 ]

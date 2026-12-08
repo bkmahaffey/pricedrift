@@ -731,5 +731,40 @@
       "materialRemoved": 1,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "datocms-com-pricing-20261204144817",
+    "url": "https://www.datocms.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "transition": true,
+    "prevTs": "20260731061759",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "DatoCMS: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "Your projects are deactivated, not deleted. Resubscribe within 90 days to get them back; after that, we delete them for good.",
+      "Want to keep your projects running? Switch to the Free plan instead. Your projects need to fit within its limits."
+    ],
+    "removed": [
+      "To cancel your paying subscription, you have the option to switch to the free plan. However, please be aware that your current projects might exceed the limits allowed in the free plan. In order to proceed with the switch, you will need to take either of the following actions:",
+      "Delete the project(s) that exceed the free plan limits.",
+      "Reduce your project's resource usage to stay within the free plan limits.",
+      "By following these steps, you can successfully cancel your paying subscription and transition to the free plan."
+    ],
+    "totals": {
+      "removed": 10,
+      "added": 9,
+      "materialRemoved": 4,
+      "materialAdded": 2
+    }
   }
 ]

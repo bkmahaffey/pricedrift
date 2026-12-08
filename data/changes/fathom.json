@@ -524,5 +524,64 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "usefathom-com-pricing-20261204144817",
+    "url": "https://usefathom.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "price",
+    "score": 11,
+    "counts": {
+      "price": 2,
+      "limit": 1,
+      "plan": 2
+    },
+    "material": true,
+    "headline": "Fathom Analytics: 2 prices, 1 limit, 2 plan names changed (15 → 50)",
+    "pairs": [
+      {
+        "before": "Every plan includes at least 50 sites, and bigger plans include more. Select a plan above to see exactly how many. If you need more, you can add up to 15 packs of 50 extra sites yourself from your billing settings, at $10/month or $100/year per pack. Need to go really big? Get in touch",
+        "after": "Every plan includes at least 50 sites, and bigger plans include more. Select a plan above to see exactly how many. If you need more, you can add packs of 50 extra sites yourself from your billing settings, at $10/month or $100/year per pack.",
+        "confidence": 0.89,
+        "deltas": [
+          {
+            "before": "15",
+            "after": "50"
+          },
+          {
+            "before": "50",
+            "after": "$10"
+          },
+          {
+            "before": "$10",
+            "after": "$100"
+          },
+          {
+            "before": "$100",
+            "after": null
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Choose the monthly pageviews you need across all your sites. Every plan includes every feature, unlimited team members",
+      "Unlimited team members",
+      "Cookie-free analytics",
+      "Unlimited data retention",
+      "Uptime for our ingest and dashboard services over the 60 days from 28 September to 26 November 2026, as reported on our status page. Past uptime doesn’t guarantee future uptime.",
+      "As many as you like. Every plan includes unlimited team members, with admin, editor and viewer roles and control over which sites each editor and viewer sees. The people you invite don’t need a plan or a card of their own, and you never pay per seat. See our teams guide"
+    ],
+    "removed": [
+      "$15/month · Up to 100,000 monthly pageviews · 50 sites included"
+    ],
+    "totals": {
+      "removed": 13,
+      "added": 33,
+      "materialRemoved": 3,
+      "materialAdded": 8
+    }
   }
 ]

@@ -1445,5 +1445,31 @@
       "materialRemoved": 19,
       "materialAdded": 13
     }
+  },
+  {
+    "id": "storyblok-com-pricing-20261204144817",
+    "url": "https://www.storyblok.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Storyblok: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 1,
+      "added": 4,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

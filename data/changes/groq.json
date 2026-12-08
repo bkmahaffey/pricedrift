@@ -2369,5 +2369,77 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "console-groq-com-docs-models-20261204144817",
+    "url": "https://console.groq.com/docs/models",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "price",
+    "score": 9,
+    "counts": {
+      "price": 3,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Groq: 3 prices changed ($0.15 → $0.33; $0.075 → $0.17)",
+    "pairs": [
+      {
+        "before": "$0.15 input $0.60 output",
+        "after": "$0.33 input $0.71 output",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.15",
+            "after": "$0.33"
+          },
+          {
+            "before": "$0.60",
+            "after": "$0.71"
+          }
+        ]
+      },
+      {
+        "before": "$0.075 input $0.30 output",
+        "after": "$0.17 input $0.36 output",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.075",
+            "after": "$0.17"
+          },
+          {
+            "before": "$0.30",
+            "after": "$0.36"
+          }
+        ]
+      },
+      {
+        "before": "$0.075 input $0.30 output",
+        "after": "$0.17 input $0.36 output",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.075",
+            "after": "$0.17"
+          },
+          {
+            "before": "$0.30",
+            "after": "$0.36"
+          }
+        ]
+      }
+    ],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 3,
+      "added": 3,
+      "materialRemoved": 3,
+      "materialAdded": 3
+    }
   }
 ]

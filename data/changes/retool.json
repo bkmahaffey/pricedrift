@@ -908,5 +908,77 @@
       "materialRemoved": 30,
       "materialAdded": 39
     }
+  },
+  {
+    "id": "retool-com-pricing-20261204144817",
+    "url": "https://retool.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "limits",
+    "score": 6,
+    "counts": {
+      "price": 0,
+      "limit": 3,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Retool: 3 limits changed (3,000 → 1,000; 3,000 → 1,000)",
+    "pairs": [
+      {
+        "before": "3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase. 3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase.",
+        "after": "1,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase. 1,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "3,000",
+            "after": "1,000"
+          },
+          {
+            "before": "3,000",
+            "after": "1,000"
+          }
+        ]
+      },
+      {
+        "before": "3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase. 3,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase.",
+        "after": "1,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase. 1,000 credits shared across your account for app building and AI Actions. Renews monthly, doesn't roll over. Additional packs are available for purchase.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "3,000",
+            "after": "1,000"
+          },
+          {
+            "before": "3,000",
+            "after": "1,000"
+          }
+        ]
+      },
+      {
+        "before": "Enough for real work. A Business plan includes credits for 36–84 apps per month. If it helps to think in prompts: each AI prompt uses about 12 credits, and a typical app takes 3–6 prompts to build. Credits cover all app building and AI actions. The pool works across however your team builds.",
+        "after": "Enough for real work. A Business plan includes credits for 14–27 apps per month. If it helps to think in prompts: each AI prompt uses about 12 credits, and a typical app takes 3–6 prompts to build. Credits cover all app building and AI actions. The pool works across however your team builds.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "36",
+            "after": "14"
+          },
+          {
+            "before": "84",
+            "after": "27"
+          }
+        ]
+      }
+    ],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 8,
+      "added": 11,
+      "materialRemoved": 3,
+      "materialAdded": 3
+    }
   }
 ]

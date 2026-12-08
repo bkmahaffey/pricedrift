@@ -930,5 +930,75 @@
       "materialRemoved": 0,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "devin-ai-pricing-20261204144817",
+    "url": "https://devin.ai/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 25,
+    "counts": {
+      "price": 5,
+      "limit": 1,
+      "plan": 4
+    },
+    "material": true,
+    "headline": "Windsurf: 5 prices, 1 limit, 4 plan names changed (removed “$80 /month for team plan + $40/mo per full de…”; added “Shared on-demand credits for up to 100 members”)",
+    "pairs": [],
+    "added": [
+      "Shared on-demand credits for up to 100 members",
+      "2 concurrent sessions in Free mode per user",
+      "Everything in Free, plus: Increased quotas, including frontier models from OpenAI, Claude, Gemini, and SpaceXAI",
+      "Free SWE model",
+      "2 concurrent sessions in Free mode",
+      "4 concurrent sessions in Free mode",
+      "Free",
+      "Teams $80/month Start",
+      "Free SWE model",
+      "Concurrent sessions in Free mode",
+      "Teams is self-serve at a flat $80/month.",
+      "Teams is a flat $80/month for up to 100 members, with no per-seat price. The subscription is added to your team's shared on-demand credits each month, and any usage beyond that draws from on-demand credits that admins top up as needed."
+    ],
+    "removed": [
+      "Everything in Free, plus:",
+      "$80 /month for team plan + $40/mo per full dev seat",
+      "Up to 200 users",
+      "Up to 200 users $40/month per full user Each full user includes their own generous quota and access to Devin Desktop"
+    ],
+    "totals": {
+      "removed": 43,
+      "added": 104,
+      "materialRemoved": 8,
+      "materialAdded": 16
+    }
+  },
+  {
+    "id": "docs-devin-ai-desktop-accounts-usage-20261204144817",
+    "url": "https://docs.devin.ai/desktop/accounts/usage",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Windsurf: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 1,
+      "added": 3,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

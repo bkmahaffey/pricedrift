@@ -1949,5 +1949,157 @@
       "materialRemoved": 12,
       "materialAdded": 16
     }
+  },
+  {
+    "id": "prisma-io-pricing-20261204144817",
+    "url": "https://www.prisma.io/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "price",
+    "score": 174,
+    "counts": {
+      "price": 37,
+      "limit": 16,
+      "plan": 16
+    },
+    "material": true,
+    "headline": "Prisma Postgres: 37 prices, 16 limits, 16 plan names changed (20M → 1M; 50GB → 10GB)",
+    "pairs": [
+      {
+        "before": "20M requests / month, then $1 per million",
+        "after": "1M then $8 per million",
+        "confidence": 0.6,
+        "deltas": [
+          {
+            "before": "20M",
+            "after": "1M"
+          },
+          {
+            "before": "$1",
+            "after": "$8"
+          }
+        ]
+      },
+      {
+        "before": "50 GB storage, then $1.50 per GB",
+        "after": "10 GB then $2.00 per GB",
+        "confidence": 0.67,
+        "deltas": [
+          {
+            "before": "50GB",
+            "after": "10GB"
+          },
+          {
+            "before": "$1.50",
+            "after": "$2.00"
+          }
+        ]
+      },
+      {
+        "before": "$ 110 – 270 /month",
+        "after": "$130–240 /month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$110",
+            "after": "$130"
+          },
+          {
+            "before": "270",
+            "after": "240"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "360 GB-hours · 4 vCPU-hours · 10 GB included, no usage billing",
+      "The same on Starter, Pro and Business: Extra requests $1 per million Memory $0.006 per GB-hour Active CPU $0.064 per vCPU-hour Outbound bandwidth $0.025 per GB",
+      "$8 per million",
+      "$2 per million",
+      "$1 per million",
+      "50 GB",
+      "$2.00 per GB",
+      "$1.50 per GB",
+      "$1.00 per GB",
+      "7 days",
+      "30 days",
+      "Free",
+      "Free forever for production apps within its limits. No credit card.",
+      "Start for free",
+      "For apps that need backups or outgrow Free.",
+      "Free",
+      "$1 per million",
+      "Free: 360 GB-hours, 4 vCPU-hours and 10 GB included. No usage billing.",
+      "Free",
+      "2 GB No usage billing",
+      "50 GB then $1.50 per GB",
+      "100 GB then $1.00 per GB",
+      "Free",
+      "Free",
+      "7 days",
+      "30 days",
+      "Free",
+      "Fixed at $0",
+      "0.3 s",
+      "idle · $0",
+      "1.2 s",
+      "idle · $0",
+      "0.6 s",
+      "Free on every plan",
+      "20 credits per GB out of the database (about $0.13 per GB)",
+      "$70–125 /month",
+      "at ~50K MAU",
+      "Egress $0.05 per GB; app-to-database traffic stays on the private network",
+      "Estimated at list prices for about 50K monthly active users: 10M requests, 10–20M database operations, a 40 GB database, about 250 GB of data out and 1–3 developer seats. Prices checked 3 December 2026.",
+      "Point-in-time recovery Restore to any moment from your earliest backup up to 10 minutes ago, into a new database."
+    ],
+    "removed": [
+      "Builder's Day Talks on building AI agents in production, free to watch on demand Free, on demand Watch the talks",
+      "Free",
+      "Free forever. No credit card required.",
+      "1M requests / month",
+      "50 databases",
+      "5M requests / month, then $1 per million",
+      "$0.006 per GB-hour memory",
+      "1M operations / month, then $8 per million",
+      "10 GB storage, then $2.00 per GB",
+      "1,000 databases",
+      "$0.064 per active vCPU-hours",
+      "$0.025 per GB outbound bandwidth",
+      "1,000 databases",
+      "100M requests / month, then $1 per million",
+      "$0.006 per GB-hour memory",
+      "$0.064 per active vCPU-hours",
+      "$0.025 per GB outbound bandwidth",
+      "1,000 databases",
+      "The ceremony around shipping stays free: deploys, preview branches, idle time, and the number of people on your team never add to the bill. An idle app scales to zero and costs nothing. A request does the same work whether it comes from a person, a script, or an AI agent, so that work is all you're charged for.",
+      "Prisma ORM (always free)",
+      "Unlimited Prisma Postgres data transfer",
+      "Side project 200K · 500 MB",
+      "Startup 1M · 8 GB",
+      "Scaleup 20M · 40 GB",
+      "1 query = 1 operation",
+      "500 MB",
+      "Database data transfer — unlimited, included free",
+      "Free plan",
+      "200,000 ops • 2GB storage • free forever",
+      "1,000,000 ops included, then $0.008 per 1,000 • 10GB included, then $2/GB",
+      "10,000,000 ops included, then $0.002 per 1,000 • 50GB included, then $1.5/GB",
+      "50,000,000 ops included, then $0.001 per 1,000 • 100GB included, then $1/GB",
+      "500 GB egress per project included, then $0.10/GB",
+      "Free",
+      "Free",
+      "Free",
+      "Free",
+      "360 GB-hours"
+    ],
+    "totals": {
+      "removed": 216,
+      "added": 293,
+      "materialRemoved": 75,
+      "materialAdded": 90
+    }
   }
 ]

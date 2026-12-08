@@ -1,8 +1,8 @@
 {
   "slug": "cohere",
   "url": "https://docs.cohere.com/docs/rate-limits",
-  "ts": "20261204144817",
-  "hash": "ea97400bff044658",
+  "ts": "20261208181947",
+  "hash": "cec167ff49f1b46c",
   "source": "http",
   "lines": [
     "For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or.md for the markdown version of any page.",
@@ -59,7 +59,7 @@
     "Trial rate limit",
     "Production and evaluation rate limit",
     "Audio Transcriptions",
-    "5 req / min",
+    "20 req / min, 1,000 req / month",
     "Contact sales@cohere.com",
     "Embed",
     "2,000 inputs / min",

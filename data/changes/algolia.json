@@ -821,5 +821,47 @@
       "materialRemoved": 10,
       "materialAdded": 16
     }
+  },
+  {
+    "id": "algolia-com-pricing-20261204144817",
+    "url": "https://www.algolia.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260903111316",
+    "kind": "price",
+    "score": 20,
+    "counts": {
+      "price": 2,
+      "limit": 3,
+      "plan": 4
+    },
+    "material": true,
+    "headline": "Algolia: 2 prices, 3 limits, 4 plan names changed (added “$ 0 / month”)",
+    "pairs": [],
+    "added": [
+      "$ 0 / month",
+      "90 days analytics retention",
+      "Start for free",
+      "$ 0 / month",
+      "30 days analytics retention",
+      "Start for free",
+      "Free",
+      "Get started building your best search experiences ever with access to some of our features to start for free.",
+      "No credit card required.",
+      "10K search requests/month",
+      "50K records included",
+      "5K recommendation requests/month",
+      "5K crawls/month",
+      "Build for free",
+      "Your selected usage exceeds the limits of our free plan. Get started with a monthly plan instead."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 5,
+      "added": 78,
+      "materialRemoved": 2,
+      "materialAdded": 17
+    }
   }
 ]

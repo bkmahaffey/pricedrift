@@ -1194,5 +1194,57 @@
       "materialRemoved": 1,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "pinecone-io-pricing-20261204144817",
+    "url": "https://www.pinecone.io/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "price",
+    "score": 38,
+    "counts": {
+      "price": 10,
+      "limit": 4,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Pinecone: 10 prices, 4 limits changed (removed “~ 660 document updates per day”; added “An upsert uses 1 write unit per KB of the req…”)",
+    "pairs": [],
+    "added": [
+      "An upsert uses 1 write unit per KB of the request, with a minimum of 5 per request. An upsert or update that replaces an existing record also counts that record's size. Batching records into fewer requests avoids paying the minimum on each one.",
+      "Standard has a $50 monthly minimum. Enterprise has $500. Your usage counts toward the minimum. Anything over it is billed pay-as-you-go.",
+      "10M tokens/mo included",
+      "Unlimited",
+      "$0.20/M tokens",
+      "Unlimited",
+      "$0.20/M tokens",
+      "5M tokens/mo included",
+      "10M tokens/mo included",
+      "Unlimited",
+      "$0.13-$0.143/M tokens (varies by processing location)",
+      "Unlimited",
+      "$0.13-$0.143/M tokens (varies by processing location)",
+      "5M tokens/mo included",
+      "10M tokens/mo included",
+      "Unlimited",
+      "$0.02-$0.022/M tokens (varies by processing location)",
+      "Unlimited",
+      "$0.02-$0.022/M tokens (varies by processing location)",
+      "No. A full-text search is billed in read units like any query: 1 read unit per GB of the namespace searched, with a minimum of 0.25. Full-text search is available on every plan, including Starter.",
+      "What does the Standard plan's $50 minimum mean?",
+      "Standard bills at least $50 a month. Your usage counts toward that amount. Anything above it is billed at the pay-as-you-go rates. Starter and Builder organizations can try Standard for 3 weeks with $300 in credits."
+    ],
+    "removed": [
+      "~ 660 document updates per day",
+      "$50 monthly minimum that's applied to your usage. Anything over $50 is billed pay-as-you-go."
+    ],
+    "totals": {
+      "removed": 36,
+      "added": 100,
+      "materialRemoved": 14,
+      "materialAdded": 34
+    }
   }
 ]

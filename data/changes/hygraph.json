@@ -773,5 +773,34 @@
       "materialRemoved": 16,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "hygraph-com-pricing-20261204144817",
+    "url": "https://hygraph.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "limits",
+    "score": 2,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Hygraph: 1 limit changed (added “LIVE WEBINAR Your 2027 AI roadmap in 30 minutes”)",
+    "pairs": [],
+    "added": [
+      "LIVE WEBINAR Your 2027 AI roadmap in 30 minutes",
+      "LIVE WEBINAR Your 2027 AI roadmap in 30 minutes"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 2,
+      "added": 2,
+      "materialRemoved": 0,
+      "materialAdded": 2
+    }
   }
 ]

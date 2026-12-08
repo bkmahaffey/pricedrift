@@ -740,5 +740,37 @@
       "materialRemoved": 0,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "slack-com-pricing-20261204144817",
+    "url": "https://slack.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 4,
+    "counts": {
+      "price": 1,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Slack: 1 price, 1 limit changed (removed “$45 USD”; added “Slackbot Find answers, summarize channels, an…”)",
+    "pairs": [],
+    "added": [
+      "Slackbot Find answers, summarize channels, and work across your apps. 15 messages per user each week. Contact sales to add more.",
+      "Standard Success Plan Free, always-on resources and essential support — live help via Help Agent and chat, with 2-business-day target case response.",
+      "Free, always-on resources and essential support — live help via Help Agent and chat, with 2-business-day target case response."
+    ],
+    "removed": [
+      "$45 USD"
+    ],
+    "totals": {
+      "removed": 20,
+      "added": 39,
+      "materialRemoved": 2,
+      "materialAdded": 4
+    }
   }
 ]

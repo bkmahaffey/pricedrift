@@ -2279,5 +2279,105 @@
       "materialRemoved": 27,
       "materialAdded": 30
     }
+  },
+  {
+    "id": "runpod-io-pricing-20261204144817",
+    "url": "https://www.runpod.io/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "price",
+    "score": 31,
+    "counts": {
+      "price": 9,
+      "limit": 2,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "RunPod: 9 prices, 2 limits changed ($1.99 removed; $2.69 removed)",
+    "pairs": [
+      {
+        "before": "Runpod rents the H100 PCIe at $2.89/hr on Secure Cloud, or from $1.99/hr on Community Cloud, billed per second with no commitment.",
+        "after": "Runpod rents the H100 PCIe at $2.89/hr on Secure Cloud, billed per second with no commitment.",
+        "confidence": 0.85,
+        "deltas": [
+          {
+            "before": "$1.99",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "Runpod rents the H100 SXM at $4.39/hr on Secure Cloud, or from $2.69/hr on Community Cloud, billed per second with no commitment.",
+        "after": "Runpod rents the H100 SXM at $4.39/hr on Secure Cloud, billed per second with no commitment.",
+        "confidence": 0.85,
+        "deltas": [
+          {
+            "before": "$2.69",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "Runpod rents the A100 PCIe at $2.09/hr on Secure Cloud, or from $1.19/hr on Community Cloud, billed per second with no commitment.",
+        "after": "Runpod rents the A100 PCIe at $2.09/hr on Secure Cloud, billed per second with no commitment.",
+        "confidence": 0.85,
+        "deltas": [
+          {
+            "before": "$1.19",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "Runpod rents the A100 SXM at $2.19/hr on Secure Cloud, or from $1.39/hr on Community Cloud, billed per second with no commitment.",
+        "after": "Runpod rents the A100 SXM at $2.19/hr on Secure Cloud, billed per second with no commitment.",
+        "confidence": 0.85,
+        "deltas": [
+          {
+            "before": "$1.39",
+            "after": null
+          }
+        ]
+      },
+      {
+        "before": "Runpod rents the H200 at $5.29/hr on Secure Cloud, or from $3.59/hr on Community Cloud, billed per second with no commitment.",
+        "after": "Runpod rents the B300 at $9.29/hr on Secure Cloud, billed per second with no commitment.",
+        "confidence": 0.83,
+        "deltas": [
+          {
+            "before": "200",
+            "after": "300"
+          },
+          {
+            "before": "$5.29",
+            "after": "$9.29"
+          },
+          {
+            "before": "$3.59",
+            "after": null
+          }
+        ]
+      }
+    ],
+    "added": [
+      "$ 9.29 /hr",
+      "13.99 /hr",
+      "12.19 /hr",
+      "Runpod rents the B200 at $8.99/hr on Secure Cloud, billed per second with no commitment.",
+      "Runpod rents the H200 at $5.29/hr on Secure Cloud, billed per second with no commitment."
+    ],
+    "removed": [
+      "$ 7.99 /hr",
+      "11.99 /hr",
+      "10.79 /hr"
+    ],
+    "totals": {
+      "removed": 14,
+      "added": 20,
+      "materialRemoved": 9,
+      "materialAdded": 11
+    }
   }
 ]

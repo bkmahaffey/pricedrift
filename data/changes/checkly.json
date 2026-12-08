@@ -814,5 +814,35 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "checklyhq-com-pricing-20261204144817",
+    "url": "https://www.checklyhq.com/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "price",
+    "score": 9,
+    "counts": {
+      "price": 3,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Checkly: 3 prices changed (added “Starter and Team plans are paid upfront at th…”)",
+    "pairs": [],
+    "added": [
+      "Starter and Team plans are paid upfront at the start of each billing period. On monthly billing, overage is added to the invoice at the start of the next period. On yearly billing, overage is invoiced each time it reaches $300, and any overage not yet invoiced is charged at the end of the billing year.",
+      "Yes. On Starter and Team, you can set an overage spending limit: the most you want to pay for overage in a billing period, on top of your plan. For example, a $29 plan with a $50 limit costs up to $79 for the period.",
+      "Only API, Multistep, Browser and Playwright Check Suite runs count toward it. Your plan price, add-ons, and uptime and heartbeat monitors don't. On yearly plans, one limit covers the whole year. A $0 limit allows no overage."
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 3,
+      "added": 12,
+      "materialRemoved": 0,
+      "materialAdded": 3
+    }
   }
 ]

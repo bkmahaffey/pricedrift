@@ -729,5 +729,51 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "influxdata-com-influxdb-pricing-20261204144817",
+    "url": "https://www.influxdata.com/influxdb-pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "browser",
+    "transition": true,
+    "prevTs": "20260705091138",
+    "kind": "price",
+    "score": 13,
+    "counts": {
+      "price": 2,
+      "limit": 1,
+      "plan": 3
+    },
+    "material": true,
+    "headline": "InfluxDB Cloud: 2 prices, 1 limit, 3 plan names changed (removed “30-day trial · Installs in under 5 minutes · …”; added “$250 free credit included when you upgrade to…”)",
+    "pairs": [],
+    "added": [
+      "Purpose-built for real-time data. Choose the deployment that fits your workload, and start free.",
+      "Start a Free Trial",
+      "Start a Free Trial",
+      "Start a Free Trial",
+      "$250 free credit included when you upgrade to the usage-based plan. Great for prototyping and low-volume workloads. For dedicated compute, a specific zone, or your own encryption keys, try InfluxDB 3 Cloud.",
+      "How does the InfluxDB 3 Cloud free trial work?",
+      "Start free, or talk to our team about the right InfluxDB for your workloads.",
+      "Try InfluxDB 3 Cloud Free"
+    ],
+    "removed": [
+      "Start free with a self-managed trial. Move to fully managed cloud or enterprise scale — when you're ready, on your terms.",
+      "Start for Free",
+      "30-day trial · Installs in under 5 minutes · Enterprise SLA available",
+      "From free trials to fully managed enterprise — pick the deployment that fits your stack.",
+      "Unlimited scale — no service quotas",
+      "Start for Free",
+      "No credit card required",
+      "Free Forever",
+      "$250 free credit included when you upgrade to the usage-based plan. Great for prototyping and low-volume workloads. For production scale, talk to us about Cloud Dedicated."
+    ],
+    "totals": {
+      "removed": 80,
+      "added": 93,
+      "materialRemoved": 12,
+      "materialAdded": 11
+    }
   }
 ]

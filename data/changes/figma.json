@@ -880,5 +880,35 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "figma-com-pricing-20261204144817",
+    "url": "https://www.figma.com/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260918111244",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Figma: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "Unlimited libraries and multiple frameworks"
+    ],
+    "removed": [
+      "The agent is free to use during the beta. AI credits are not consumed for any prompts or actions. This allows you to explore and experiment without worrying about credit usage. Once the AI agent becomes generally available, standard AI credit usage will apply"
+    ],
+    "totals": {
+      "removed": 17,
+      "added": 45,
+      "materialRemoved": 1,
+      "materialAdded": 1
+    }
   }
 ]

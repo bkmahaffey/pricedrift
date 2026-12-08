@@ -1708,5 +1708,107 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "huggingface-co-pricing-20261204144817",
+    "url": "https://huggingface.co/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "price",
+    "score": 71,
+    "counts": {
+      "price": 17,
+      "limit": 10,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Hugging Face: 17 prices, 10 limits changed ($50 → $500)",
+    "pairs": [
+      {
+        "before": "$50 /month per user",
+        "after": "$500 /month per user",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$50",
+            "after": "$500"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "32GB",
+      "384GB"
+    ],
+    "removed": [
+      "2GB",
+      "$0.05 $36",
+      "4GB",
+      "$0.10 $72",
+      "8GB",
+      "$0.20 $144",
+      "$0.40 $288",
+      "14.5GB",
+      "$0.75 $540",
+      "124GB",
+      "760GB",
+      "16GB",
+      "$1.20 $864",
+      "$4.75 $3,420",
+      "128GB",
+      "$9.50 $6,840",
+      "14GB",
+      "56GB",
+      "80GB",
+      "$4.50 $3,240",
+      "160GB",
+      "$9.00 $6,480",
+      "320GB",
+      "$18.00 $12,960",
+      "640GB",
+      "$36.00 $25,920",
+      "179GB",
+      "$9.25 $6,660",
+      "358GB",
+      "$18.50 $13,320",
+      "716GB",
+      "$37.00 $26,640",
+      "1432GB",
+      "$74.00 $53,280"
+    ],
+    "totals": {
+      "removed": 56,
+      "added": 14,
+      "materialRemoved": 37,
+      "materialAdded": 5
+    }
+  },
+  {
+    "id": "huggingface-co-docs-hub-storage-limits-20261204144817",
+    "url": "https://huggingface.co/docs/hub/storage-limits",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Hugging Face: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 0,
+      "added": 5,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

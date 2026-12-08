@@ -1282,5 +1282,50 @@
       "materialRemoved": 0,
       "materialAdded": 5
     }
+  },
+  {
+    "id": "supabase-com-pricing-20261204144817",
+    "url": "https://supabase.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260925114938",
+    "kind": "price",
+    "score": 26,
+    "counts": {
+      "price": 6,
+      "limit": 4,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Supabase: 6 prices, 4 limits changed (removed “Total Compute $ 10”; added “Total Compute $ 10 1 0”)",
+    "pairs": [],
+    "added": [
+      "Total Compute $ 10 1 0",
+      "$ 25 2 5",
+      "$ 10 1 0",
+      "Micro First instance free on paid plans",
+      "64 TB",
+      "64 TB",
+      "24 hours",
+      "24 hours",
+      "You can create two projects, one for development and one for production — the Free Plan includes two free projects. You can also use Branching",
+      "Yes, you can pause a project at any time. Our Free Plan gives you 2 free projects, but you can have as many paused projects as you want. Just pause and unpause them as needed."
+    ],
+    "removed": [
+      "Total Compute $ 10",
+      "$ 25",
+      "$10",
+      "16 TB",
+      "16 TB",
+      "1 hour",
+      "1 hour"
+    ],
+    "totals": {
+      "removed": 33,
+      "added": 59,
+      "materialRemoved": 17,
+      "materialAdded": 20
+    }
   }
 ]

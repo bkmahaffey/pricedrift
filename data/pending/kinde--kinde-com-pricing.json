@@ -1,8 +1,8 @@
 {
   "slug": "kinde",
   "url": "https://kinde.com/pricing/",
-  "ts": "20261204144817",
-  "hash": "81eedb33b3e715d0",
+  "ts": "20261208181947",
+  "hash": "2959576d6601871d",
   "source": "http",
   "lines": [
     "Start for free, then pay as you grow",
@@ -2327,7 +2327,7 @@
     "Are enterprise and compliance features available on all plans?",
     "Enterprise features like advanced security, SSO, SCIM directory sync, audit logs, and compliance reporting are available on higher-tier plans.",
     "Does Kinde support SCIM directory sync?",
-    "Yes. SCIM directory sync is included on the Scale plan. Your customers’ IT admins connect Microsoft Entra ID, Okta, Google Workspace or any SCIM 2.0 provider to their organization, and Kinde keeps users, groups and roles in sync, suspending people and revoking their sessions the moment their IdP removes them.",
+    "Yes. SCIM directory sync is included on the Scale plan. Your customers’ IT admins connect Microsoft Entra ID, Okta, Google Workspace or any SCIM 2.0 provider to their organization, and Kinde keeps users, groups and roles in sync, suspending people as soon as their IdP deactivates or removes them.",
     "Do you charge extra for feature flags or other modules?",
     "No. Feature flags, custom roles, and core platform tools are included in all paid plans.",
     "Do you charge for inactive or test users?",

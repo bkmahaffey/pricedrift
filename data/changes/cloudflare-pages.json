@@ -1156,5 +1156,39 @@
       "materialRemoved": 1,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "developers-cloudflare-com-pages-platform-limits-20261204144817",
+    "url": "https://developers.cloudflare.com/pages/platform/limits/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260926112331",
+    "kind": "limits",
+    "score": 4,
+    "counts": {
+      "price": 0,
+      "limit": 2,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Cloudflare Pages: 2 limits changed (added “30 days”)",
+    "pairs": [],
+    "added": [
+      "30 days",
+      "Deployments are kept for 30 days. After 30 days, a deployment is deleted unless:",
+      "For example, a project has 250 deployments. Its 100 most recent deployments are always kept. Of the other 150, deployments created in the last 30 days are kept, and older ones are deleted unless one of them is your current production deployment.",
+      "Preview deployments count toward the deployments that Cloudflare keeps for each project. Preview deployments older than 30 days are deleted, unless they are one of the project's 100 most recent deployments. For more information, refer to Deployments"
+    ],
+    "removed": [
+      "Below are limits observed by the Cloudflare Free plan. For more details on removing these limits, refer to the Cloudflare plans ↗︎",
+      "You can have an unlimited number of preview deployments"
+    ],
+    "totals": {
+      "removed": 14,
+      "added": 27,
+      "materialRemoved": 5,
+      "materialAdded": 7
+    }
   }
 ]

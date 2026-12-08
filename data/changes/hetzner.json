@@ -3089,5 +3089,31 @@
       "materialRemoved": 0,
       "materialAdded": 6
     }
+  },
+  {
+    "id": "hetzner-com-cloud-20261204144817",
+    "url": "https://www.hetzner.com/cloud/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Hetzner Cloud: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 0,
+      "added": 6,
+      "materialRemoved": 0,
+      "materialAdded": 0
+    }
   }
 ]

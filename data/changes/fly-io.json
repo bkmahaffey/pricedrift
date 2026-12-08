@@ -721,5 +721,262 @@
       "materialRemoved": 10,
       "materialAdded": 8
     }
+  },
+  {
+    "id": "fly-io-docs-about-free-trial-20261204144817",
+    "url": "https://fly.io/docs/about/free-trial/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "price",
+    "score": 51,
+    "counts": {
+      "price": 13,
+      "limit": 3,
+      "plan": 3
+    },
+    "material": true,
+    "headline": "Fly.io: 13 prices, 3 limits, 3 plan names changed (removed “Machine size: up to shared-cpu-2x, with up to…”; added “Every new Fly.io account starts on the Free p…”)",
+    "pairs": [],
+    "added": [
+      "Every new Fly.io account starts on the Free plan. You get $1 of credit with no credit card, and $5 of usage every month once you add a card. This page explains what it covers, its limits, and what happens when you use it up.",
+      "How the Free plan works",
+      "Adding a card doesn’t move you to Pay As You Go. Your organization stays on the Free plan, with the same limits. Moving to Pay As You Go is a separate plan change that you choose. See Upgrade to Pay As You Go",
+      "The $1 credit and the monthly $5 cover: Machines",
+      "One Managed Postgres cluster on the $4 Developer plan",
+      "With a card, you get the full $5 in your first month, and a new $5 on the 1st of every month. Any of your $1 credit that’s left is used first. New Free organizations with a card also get the $30 Sprites credit, which is used before the $5. Each card can be on only one organization’s Free plan.",
+      "Free plan limits",
+      "Volumes: up to 5GB each.",
+      "fly deploy creates 2 Machines per app by default. Use fly deploy --ha=false to run 1 Machine per app, so you can run up to 3 apps.",
+      "These aren’t available on the Free plan: Managed Postgres plans other than Developer",
+      "Switch to the Free plan",
+      "When the $1 is used up, or after 7 days, you can’t create new resources, and we email you to let you know. To keep going, add a credit card to get $5 of usage every month.",
+      "When the $5 runs out",
+      "You can upgrade to Pay As You Go at any time from the Billing page in the dashboard. The Free plan limits are lifted right away. When you upgrade, Pay As You Go bills the whole month from the first cent, including the usage the $5 covered so far. For prices, see Fly.io Resource Pricing",
+      "You can see how much of the month’s $5 you’ve used on the Billing page in the dashboard.",
+      "Does Fly.io have a free tier?",
+      "Yes. Every new account starts on the Free plan, with $1 of credit and no credit card needed. Add a card to get $5 of usage every month.",
+      "Do I need a credit card for the Free plan?",
+      "No. Without a card, you get a one-time $1 of credit that lasts 7 days. With a card, you get $5 of usage every month. Adding a card keeps you on the Free plan.",
+      "Can I put other organizations on the Free plan?",
+      "No. Only your personal organization can be on the Free plan. Other organizations use Pay As You Go.",
+      "Can I use Managed Postgres on the Free plan?",
+      "Yes. You can have one cluster on the Developer plan, which costs $4 a month and counts toward your $5. To move it to a larger plan, or to create more clusters, upgrade to Pay As You Go first.",
+      "Will I be charged on the Free plan?",
+      "Not while your organization stays within the $5. If your usage goes over $5, your organization moves to Pay As You Go, and the whole month is billed at standard rates.",
+      "Do Free plan organizations get the under-$5 waiver?",
+      "No. The Free plan replaces the waiver"
+    ],
+    "removed": [
+      "Fly.io runs your apps close to your users. This page explains how our free trial works and what you can use before you add a payment method.",
+      "Free Trial overview",
+      "Machine size: up to shared-cpu-2x, with up to 4GB of memory",
+      "Volumes: up to 20GB in total",
+      "Trial Machines stop automatically after running for 5 minutes. There’s no limit on the number of apps. If you hit a trial limit, the error asks you to add a credit card, which lifts the limits.",
+      "fly deploy creates 2 Machines per app by default, so 10 Machines covers 5 apps. Use fly deploy --ha=false to run 1 Machine per app.",
+      "Free Waiver"
+    ],
+    "totals": {
+      "removed": 24,
+      "added": 52,
+      "materialRemoved": 9,
+      "materialAdded": 29
+    }
+  },
+  {
+    "id": "fly-io-docs-about-pricing-20261204144817",
+    "url": "https://fly.io/docs/about/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "browser",
+    "prevTs": "20260902202107",
+    "kind": "price",
+    "score": 8946,
+    "counts": {
+      "price": 2715,
+      "limit": 399,
+      "plan": 2
+    },
+    "material": true,
+    "headline": "Fly.io: 2715 prices, 399 limits, 2 plan names changed ($5 → $6; $144 → $1,680)",
+    "pairs": [
+      {
+        "before": "VM is the price of a named CPU/RAM preset, plus about $5 per 30 days per GB of additional RAM.",
+        "after": "VM is the price of a named CPU/RAM preset, plus about $6 per 30 days per GB of additional RAM.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$5",
+            "after": "$6"
+          }
+        ]
+      },
+      {
+        "before": "$144/year for $20/month of usage",
+        "after": "$1,680/year for $200/month of usage",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$144",
+            "after": "$1,680"
+          },
+          {
+            "before": "$20",
+            "after": "$200"
+          }
+        ]
+      },
+      {
+        "before": "$1,440/year for $200/month of usage",
+        "after": "$16,800/year for $2,000/month of usage",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$1,440",
+            "after": "$16,800"
+          },
+          {
+            "before": "$200",
+            "after": "$2,000"
+          }
+        ]
+      },
+      {
+        "before": "$14,400/year for $2,000/month of usage",
+        "after": "$420/year for $50/month of usage",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$14,400",
+            "after": "$420"
+          },
+          {
+            "before": "$2,000",
+            "after": "$50"
+          }
+        ]
+      },
+      {
+        "before": "$36/year for $5/month of usage",
+        "after": "$4,200/year for $500/month of usage",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$36",
+            "after": "$4,200"
+          },
+          {
+            "before": "$5",
+            "after": "$500"
+          }
+        ]
+      },
+      {
+        "before": "$360/year for $50/month of usage",
+        "after": "Shared Machines $42/year for $5/month of usage",
+        "confidence": 0.67,
+        "deltas": [
+          {
+            "before": "$360",
+            "after": "$42"
+          },
+          {
+            "before": "$50",
+            "after": "$5"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Fly.io bills for the resources you use, with no monthly platform fee. The smallest always-on app costs $2.19 per 30 days. A small web app with a Managed Postgres database costs about $9 a month. The table below lists what we charge for, followed by a few examples of what real-ish apps cost.",
+      "for the full list. Monthly Machine prices assume 30 days of continuous runtime. Machines are billed by the second while they’re running, so an always-on Machine costs slightly more in a 31-day month. What you pay for",
+      "$2.19/month",
+      "$3.69/month",
+      "$6.70/month",
+      "$13.39/month",
+      "$33.00/month",
+      "$66.00/month",
+      "$6.00/GB/month",
+      "$0.15/GB/month",
+      "$0.08/GB/month",
+      "First 10GB free each month. Based on data stored, not provisioned volume size",
+      "$2/month",
+      "$0.10/month per single hostname; $1/month per wildcard",
+      "$0.02/GB in North America and Europe",
+      "$0.04/GB in Asia Pacific, Oceania, and South America",
+      "$0.12/GB in Africa and India",
+      "Inbound data is free",
+      "$0.015/GB in Asia Pacific, Oceania, and South America",
+      "$0.050/GB in Africa and India",
+      "Data transfer within a region is free. Different rates apply to some older organizations; see data transfer pricing",
+      "$4/month (Developer) to $1,922/month (Performance)",
+      "The Developer plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing",
+      "$29/month Standard; $199/month Premium; Enterprise starts at $2,500/month",
+      "Optional. Community support is free",
+      "Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders",
+      "Your personal organization can use the Free plan",
+      "with $5 of usage every month. Other organizations use Pay As You Go pricing. There’s no monthly platform fee; you pay for the resources and services you use.",
+      "$3.69",
+      "10GB volume",
+      "$1.50",
+      "$4.00",
+      "Volume snapshots, within the 10GB free allowance (assumed)",
+      "$0.00",
+      "10GB outbound data to the internet from North America (assumed)",
+      "$0.20",
+      "$9.39",
+      "The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan",
+      "$2.19",
+      "$0.02"
+    ],
+    "removed": [
+      "$0.00000078",
+      "$0.0028",
+      "$2.02",
+      "$0.00000128",
+      "$0.0046",
+      "$3.32",
+      "$0.00000228",
+      "$0.0082",
+      "$5.92",
+      "$0.00000429",
+      "$0.0154",
+      "$11.11",
+      "$0.00000156",
+      "$0.0056",
+      "$4.04",
+      "$0.00000256",
+      "$0.0092",
+      "$6.64",
+      "$0.00000456",
+      "$0.0164",
+      "$11.83",
+      "$0.00000857",
+      "$0.0309",
+      "$22.22",
+      "$0.00000312",
+      "$0.0112",
+      "$8.08",
+      "2GB",
+      "$0.00000512",
+      "$0.0184",
+      "$13.27",
+      "4GB",
+      "$0.00000913",
+      "$0.0329",
+      "$23.66",
+      "8GB",
+      "$0.00001714",
+      "$0.0617",
+      "$44.44",
+      "1.5GB"
+    ],
+    "totals": {
+      "removed": 3969,
+      "added": 347,
+      "materialRemoved": 3351,
+      "materialAdded": 242
+    }
   }
 ]

@@ -3,7 +3,7 @@
   "urls": {
     "digitalocean-com-pricing-droplets": {
       "url": "https://www.digitalocean.com/pricing/droplets",
-      "lastChecked": "20261120152526",
+      "lastChecked": "20261208181947",
       "lastSource": "http",
       "latestTs": "20261120152526",
       "hash": "6a77633ab0caec44",
@@ -16,15 +16,16 @@
     },
     "docs-digitalocean-com-platform-billing-signup-credit": {
       "url": "https://docs.digitalocean.com/platform/billing/signup-credit/",
-      "status": "pending",
+      "status": "ok",
       "lastChecked": "20261204144817",
       "lastNote": "http: only 20 lines; browser: 200, 28 lines; wayback: 20 lines",
       "failures": 0,
-      "latestTs": "20260902202628",
-      "hash": "7b70d14e9e771657",
+      "latestTs": "20261204144817",
+      "hash": "2a9c6b6cb65a4e95",
       "firstTs": "20260902202628",
       "lastSource": "http",
-      "lineCount": 20
+      "lineCount": 18,
+      "lastChanged": "20261204144817"
     }
   }
 }

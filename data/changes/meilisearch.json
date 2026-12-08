@@ -516,5 +516,89 @@
       "materialRemoved": 0,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "meilisearch-com-pricing-20261204144817",
+    "url": "https://www.meilisearch.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261003113802",
+    "kind": "price",
+    "score": 64,
+    "counts": {
+      "price": 18,
+      "limit": 4,
+      "plan": 1
+    },
+    "material": true,
+    "headline": "Meilisearch Cloud: 18 prices, 4 limits, 1 plan name changed ($30 → $20; $5 → $5.28)",
+    "pairs": [
+      {
+        "before": "$ 30 /month",
+        "after": "$ 20 /month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$30",
+            "after": "$20"
+          }
+        ]
+      },
+      {
+        "before": "Disk ( 32 GiB billed ( 2.9 GiB calculated)) $ 5 /mo",
+        "after": "Disk ( 32 GiB billed ( 2.9 GiB calculated)) $ 5.28 /mo",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$5",
+            "after": "$5.28"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Meilisearch Cloud starts at $20/month with a 14-day free trial. Self-hosting the open-source engine is free.",
+      "XS to XL instances, up to 4 vCPU and 16 GB RAM",
+      "Unlimited team members, no per-seat fees",
+      "No credit card required to start",
+      "XS instance $ 14.88 /mo",
+      "1 GB",
+      "$ 14.88 /mo",
+      "2 GB",
+      "$ 29.28 /mo",
+      "4 GB",
+      "$ 58.08 /mo",
+      "8 GB",
+      "$ 115.68 /mo",
+      "16 GB",
+      "$ 259.36 /mo",
+      "$ 0.165 per GiB",
+      "32 GiB minimum, grows with your data",
+      "$0.15 per GB",
+      "$20/month XS instance (0.5 vCPU, 1 GB RAM) with 32 GiB of disk. Varies by region ( see prices per region",
+      "Included Faster disk tiers available as an add-on from $52/month",
+      "Free One bill for all your projects, no per-seat fees",
+      "Is Meilisearch free?",
+      "Yes, if you self-host. Meilisearch is open source under the MIT license, and you can deploy it on your own infrastructure for free with no usage limits. Meilisearch Cloud is a paid managed service starting at $20/month, with a 14-day free trial and no credit card required.",
+      "Self-hosting is free and gives you full infrastructure control, but you manage updates, backups, and scaling yourself. Cloud takes care of all of that: it is fully managed, with automatic upgrades and email support included. Most teams start on Cloud and never need to self-host.",
+      "You can move to a larger instance at any time. Disk grows automatically with your data at $0.165 per GiB beyond the 32 GiB minimum, and outbound bandwidth is billed at $0.15 per GB.",
+      "Self-serve Cloud instances go up to XL (4 vCPU, 16 GB RAM). Larger instances (2XL and above) and Enterprise contracts with volume discounts are available through our sales team. You can also self-host the open-source engine for free on your own infrastructure."
+    ],
+    "removed": [
+      "14-day free trial, no credit card required",
+      "Get started for free",
+      "Base plan (100K docs, 50K searches) $ 30 /mo",
+      "$ 23 /month",
+      "Instance $ 18 /mo",
+      "Self-hosting is free and gives you full infrastructure control, but you manage updates, backups, and scaling yourself. Cloud removes all of that. Fully managed, with automatic upgrades and email support included. Most teams start on Cloud and never need to self-host.",
+      "Can I self-host Meilisearch for free?"
+    ],
+    "totals": {
+      "removed": 26,
+      "added": 86,
+      "materialRemoved": 10,
+      "materialAdded": 29
+    }
   }
 ]

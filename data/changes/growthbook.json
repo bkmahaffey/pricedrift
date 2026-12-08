@@ -731,5 +731,34 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "growthbook-io-pricing-20261204144817",
+    "url": "https://www.growthbook.io/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260922113650",
+    "kind": "price",
+    "score": 4,
+    "counts": {
+      "price": 1,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "GrowthBook: 1 price, 1 limit changed (added “1M events/mo”)",
+    "pairs": [],
+    "added": [
+      "1M events/mo",
+      "2M events/mo (then $30/M)"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 9,
+      "added": 20,
+      "materialRemoved": 0,
+      "materialAdded": 2
+    }
   }
 ]

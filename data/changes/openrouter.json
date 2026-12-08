@@ -517,7 +517,8 @@
       "added": 12,
       "materialRemoved": 4,
       "materialAdded": 4
-    }
+    },
+    "flap": true
   },
   {
     "id": "openrouter-ai-docs-faq-20260916113123",
@@ -603,5 +604,69 @@
       "materialRemoved": 0,
       "materialAdded": 2
     }
+  },
+  {
+    "id": "openrouter-ai-docs-api-reference-limits-20261204144817",
+    "url": "https://openrouter.ai/docs/api-reference/limits",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260918111244",
+    "kind": "limits",
+    "score": 6,
+    "counts": {
+      "price": 0,
+      "limit": 3,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "OpenRouter: 3 limits changed (402 added; 429 added)",
+    "pairs": [
+      {
+        "before": "Credit limits govern how much you can spend. They come from three places: Account balance, your available credits across the account. If your account has a negative credit balance, you may see errors, including for free models. Adding credits to put your balance above zero allows you to use those models again.",
+        "after": "Credit limits govern how much you can spend. They come from three places: Account balance, your available credits across the account. If your account has a negative credit balance, you may see 402 errors, including for free models. Adding credits to put your balance above zero allows you to use those models again.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": null,
+            "after": "402"
+          }
+        ]
+      },
+      {
+        "before": "A error can come from two places: OpenRouter, when you hit one of the platform limits above (free-model requests per minute or per day, or DDoS protection).",
+        "after": "A 429 error can come from two places: OpenRouter, when you hit one of the platform limits above (free-model requests per minute or per day, key-management requests per day, per-IP burst limits, or DDoS protection).",
+        "confidence": 0.88,
+        "deltas": [
+          {
+            "before": null,
+            "after": "429"
+          }
+        ]
+      },
+      {
+        "before": "On free variants, purchase at least credits to raise your daily limit, or switch to the paid variant of the model, which has no platform-level request cap.",
+        "after": "On free variants, purchase at least 10 credits to raise your daily limit, or switch to the paid variant of the model, which has no platform-level request cap.",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": null,
+            "after": "10"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "How do I use the best free models in OpenRouter?",
+      "X-RateLimit-* headers on free-model and key-management errors"
+    ],
+    "removed": [],
+    "totals": {
+      "removed": 23,
+      "added": 70,
+      "materialRemoved": 5,
+      "materialAdded": 7
+    },
+    "flap": true
   }
 ]

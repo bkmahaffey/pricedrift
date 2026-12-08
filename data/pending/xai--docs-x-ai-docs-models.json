@@ -1,8 +1,8 @@
 {
   "slug": "xai",
   "url": "https://docs.x.ai/docs/models",
-  "ts": "20261204144817",
-  "hash": "400d547dc22ca17c",
+  "ts": "20261208181947",
+  "hash": "2baa5fb876c7a61a",
   "source": "http",
   "lines": [
     "Get Started",
@@ -100,7 +100,7 @@
     "Code review",
     "Origin",
     "SDK and API",
-    "Admin & Ent",
+    "Teams & Enterprise",
     "Models & pricing",
     "Learn",
     "Help",
@@ -266,7 +266,7 @@
     "Batch API Not every model accepts Batch API",
     "requests. See Details on each model page.",
     "Encrypted reasoning On the Responses API",
-    "grok-4.7 always returns reasoning.encrypted_content, even when include does not list it. See Encrypted reasoning content",
+    "Grok reasoning models always return reasoning.encrypted_content, even when include does not list it. Non-reasoning models do not return encrypted_content. Even though encrypted_content is enabled by default, it is still recommended to explicitly add reasoning.encrypted_content to the include list. See Encrypted reasoning content",
     ".",
     "The knowledge cut-off date of Grok 4.7 is May 2026.",
     "Model aliases",
@@ -275,6 +275,6 @@
     "<modelname>-latest is aliased to the latest version. This is suitable for users who want to access the latest features.",
     "<modelname>-<date> refers directly to a specific model release. This will not be updated and is for workflows that demand consistency.",
     "For most users, the aliased <modelname> or <modelname>-latest are recommended, as you would receive the latest features automatically.",
-    "Last updated: November 26, 2026"
+    "Last updated: December 7, 2026"
   ]
 }

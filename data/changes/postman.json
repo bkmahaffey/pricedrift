@@ -1168,5 +1168,54 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "postman-com-pricing-20261204144817",
+    "url": "https://www.postman.com/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261113143224",
+    "kind": "limits",
+    "score": 4,
+    "counts": {
+      "price": 0,
+      "limit": 2,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Postman: 2 limits changed (50 → 100; 50 → 100)",
+    "pairs": [
+      {
+        "before": "50 / month",
+        "after": "100 / month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "50",
+            "after": "100"
+          }
+        ]
+      },
+      {
+        "before": "50 / month",
+        "after": "100 / month",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "50",
+            "after": "100"
+          }
+        ]
+      }
+    ],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 3,
+      "added": 2,
+      "materialRemoved": 2,
+      "materialAdded": 2
+    }
   }
 ]

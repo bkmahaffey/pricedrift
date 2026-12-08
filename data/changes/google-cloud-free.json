@@ -903,5 +903,37 @@
       "materialRemoved": 10,
       "materialAdded": 7
     }
+  },
+  {
+    "id": "docs-cloud-google-com-free-docs-free-cloud-features-20261204144817",
+    "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260902202107",
+    "kind": "price",
+    "score": 8,
+    "counts": {
+      "price": 2,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Google Cloud Free Tier: 2 prices, 1 limit changed (removed “Full access to Google Cloud, with some restri…”; added “The $300 credit can't pay for Gemini API in A…”)",
+    "pairs": [],
+    "added": [
+      "The $300 credit can't pay for Gemini API in AI Studio"
+    ],
+    "removed": [
+      "Full access to Google Cloud, with some restrictions: The $300 credit can't be used for the following use cases: The $300 credit can't pay for Gemini API in AI Studio",
+      "vCPU - First 180,000 vCPU-seconds (50 hours) per month",
+      "RAM - First 360,000 GiB-seconds (100 hours) per month"
+    ],
+    "totals": {
+      "removed": 8,
+      "added": 3,
+      "materialRemoved": 3,
+      "materialAdded": 1
+    }
   }
 ]

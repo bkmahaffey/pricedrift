@@ -370,5 +370,62 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "loops-so-pricing-20261204144817",
+    "url": "https://loops.so/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260924114430",
+    "kind": "price",
+    "score": 40,
+    "counts": {
+      "price": 7,
+      "limit": 6,
+      "plan": 4
+    },
+    "material": true,
+    "headline": "Loops: 7 prices, 6 limits, 4 plan names changed (removed “100 1.5m+”; added “Free $0”)",
+    "pairs": [],
+    "added": [
+      "Free $0",
+      "· Growth $49 / month",
+      "$0",
+      "Subscribed contacts: Up to 1,000 contacts*",
+      "Start for free",
+      "$49 / month",
+      "Up to 1,000 emails per second",
+      "Subscribed contacts: Up to 5,000 contacts†",
+      "Marketing sends: Unlimited marketing sends",
+      "Transactional sends: Unlimited transactional sends",
+      "Start for free",
+      "* Free stores unlimited contacts and includes 4,000 total marketing and transactional sends per rolling 30 days to your first 1,000.",
+      "Free $0 Start for free",
+      "Growth From $49 / month Start for free",
+      "Unlimited",
+      "Unlimited, no seat fees",
+      "4,000 per 30 days*",
+      "Unlimited",
+      "Unlimited",
+      "Up to 10 per second",
+      "Up to 1,000 per second",
+      "* Free stores unlimited contacts and includes 4,000 total marketing and transactional sends per rolling 30 days to your first 1,000.",
+      "Framer · Customer since Dec 2022 Read the story →",
+      "Is Loops free?",
+      "Yes. The free plan includes unlimited contacts and up to 4,000 total emails to your first 1,000 contacts in any rolling 30-day window, counting marketing and transactional sends together. Every feature is included, and free emails carry Loops branding. Paid plans",
+      "are priced by subscribed contacts and start at $49 a month, with unlimited sends and no Loops branding."
+    ],
+    "removed": [
+      "100 1.5m+",
+      "The free plan is for early products and smaller audiences.",
+      "Loops is free to start, with no credit card required, and you can invite your entire team to help you make a decision. We believe we’ve built the best tool in our class. If you need to send email for your SaaS, we think Loops is the right choice."
+    ],
+    "totals": {
+      "removed": 19,
+      "added": 88,
+      "materialRemoved": 5,
+      "materialAdded": 28
+    }
   }
 ]

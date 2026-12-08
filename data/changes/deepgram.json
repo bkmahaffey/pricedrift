@@ -1990,5 +1990,94 @@
       "materialRemoved": 0,
       "materialAdded": 0
     }
+  },
+  {
+    "id": "deepgram-com-pricing-20261204144817",
+    "url": "https://deepgram.com/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260923113416",
+    "kind": "price",
+    "score": 126,
+    "counts": {
+      "price": 40,
+      "limit": 3,
+      "plan": 0
+    },
+    "material": true,
+    "headline": "Deepgram: 40 prices, 3 limits changed ($0.0012 → $0.0011)",
+    "pairs": [
+      {
+        "before": "$0.0012/min",
+        "after": "$0.0011 / min",
+        "confidence": 1,
+        "deltas": [
+          {
+            "before": "$0.0012",
+            "after": "$0.0011"
+          }
+        ]
+      }
+    ],
+    "added": [
+      "Free to start. Priced to scale.",
+      "Speech-to-text, text-to-speech, voice agents, and audio intelligence. Start free, pay for usage, and unlock better rates as you scale.",
+      "No minimums, no expiration, and no credit card required.",
+      "$4,000+ / year",
+      "Usage-based rates across every product, billed per second of audio, per 1,000 characters, or per minute of connection time. No minimums.",
+      "$0.0014 / min",
+      "Billed per 1,000 characters of input text.",
+      "Billed per 1,000 characters of input text. Concurrency limits apply per project and differ by plan and region. For Flux TTS, $1 in credits for every $1 spent, up to $500, through Dec. 31, 2026.",
+      "$0.056 / min",
+      "$0.040 / min",
+      "$0.00024 / 1k in $0.00048 / 1k out",
+      "$0.0003 / 1k in $0.0006 / 1k out",
+      "$0.00024 / 1k in $0.00048 / 1k out",
+      "$0.0003 / 1k in $0.0006 / 1k out",
+      "$0.00024 / 1k in $0.00048 / 1k out",
+      "Monolingual streaming is $0.29 an hour for Nova-3 and $0.39 for Flux STT on Pay as you go, and $0.25 and $0.34 on Growth. Multilingual is $0.35 for Nova-3 and $0.47 for Flux STT. Pre-recorded runs lower.",
+      "Pay as you go has no commitment and bills against credits as you use them. Growth starts at $4,000 a year in pre-paid annual credits for up to 20% off and higher streaming concurrency.",
+      "Roughly 43,000 minutes, over 700 hours, of Nova-3 transcription. It does not expire, so you can prototype without a clock running. No credit card is required to start.",
+      "Per 1,000 characters of input text, across Flux TTS, Aura-2, and Aura-1. Rates differ by model and plan, and the table above carries the current figures.",
+      "SOC 2 Type 1 and Type 2, HIPAA with a BAA for Enterprise, GDPR with an EU endpoint, CCPA, and PCI. FIPS 140-3 images are available for self-hosted deployments.",
+      "Yes, at unchanged rates for existing deployments: Nova-2 streaming $0.35 an hour, Enhanced $0.99, Base $0.87. Growth is about 12.5% lower. New projects should start with Nova-3 for general transcription or Flux for real-time voice agents.",
+      "To request a refund for unused credits purchased within the last 30 days, please contact consolebilling@deepgram.com"
+    ],
+    "removed": [
+      "No credit card required.",
+      "$4K+",
+      "Current price $0.0065/min Regular price $0.0077/min",
+      "$0.0078/min",
+      "Current price $0.0048/min Regular price $0.0077/min",
+      "Current price $0.0058/min Regular price $0.0092/min",
+      "$0.0043/min",
+      "$0.0036/min",
+      "$0.0052/min",
+      "$0.0043/min",
+      "$0.0048/min",
+      "$0.0043/min",
+      "$0.0052/min",
+      "$0.0048/min",
+      "$0.0020/min",
+      "$0.0013/min",
+      "$0.0012/min",
+      "$0.0017/min",
+      "$0.0450/1k characters",
+      "$0.030/1k characters",
+      "$0.0150/1k characters",
+      "$0.041/min i calculated based on websocket connection time.",
+      "$0.075/min i calculated based on websocket connection time.",
+      "$0.065/min i calculated based on websocket connection time.",
+      "$0.050/min i calculated based on websocket connection time.",
+      "$0.163/min i calculated based on websocket connection time.",
+      "$0.122/min i calculated based on websocket connection time."
+    ],
+    "totals": {
+      "removed": 260,
+      "added": 179,
+      "materialRemoved": 64,
+      "materialAdded": 59
+    }
   }
 ]

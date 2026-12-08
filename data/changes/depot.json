@@ -1098,5 +1098,31 @@
       "materialRemoved": 26,
       "materialAdded": 39
     }
+  },
+  {
+    "id": "depot-dev-pricing-20261204144817",
+    "url": "https://depot.dev/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20261031122445",
+    "kind": "copy",
+    "score": 0,
+    "counts": {
+      "price": 0,
+      "limit": 0,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "Depot: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [],
+    "removed": [],
+    "totals": {
+      "removed": 11,
+      "added": 64,
+      "materialRemoved": 6,
+      "materialAdded": 6
+    }
   }
 ]

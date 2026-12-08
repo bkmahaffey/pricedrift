@@ -3,7 +3,7 @@
   "urls": {
     "fly-io-pricing": {
       "url": "https://fly.io/pricing/",
-      "lastChecked": "20261204144817",
+      "lastChecked": "20261208181947",
       "lastSource": "http",
       "latestTs": "20260926112331",
       "hash": "331924ebceddae85",
@@ -16,29 +16,28 @@
     "fly-io-docs-about-pricing": {
       "url": "https://fly.io/docs/about/pricing/",
       "lastChecked": "20261204144817",
-      "lastSource": "http",
-      "latestTs": "20260902202107",
-      "hash": "9fa40418794a2ffa",
+      "lastSource": "browser",
+      "latestTs": "20261204144817",
+      "hash": "a865d73203c31f29",
       "firstTs": "20250104170030",
-      "status": "pending",
-      "lastChanged": "20260902202107",
+      "status": "ok",
+      "lastChanged": "20261204144817",
       "failures": 0,
-      "lineCount": 4152,
-      "suspiciousCount": 2,
+      "lineCount": 531,
       "lastNote": "capture 20260926112331 had 370 lines vs 4152; ignored (2/3)"
     },
     "fly-io-docs-about-free-trial": {
       "url": "https://fly.io/docs/about/free-trial/",
       "lastChecked": "20261204144817",
       "lastSource": "http",
-      "latestTs": "20261113143224",
-      "hash": "ab5065f91916dbdb",
+      "latestTs": "20261204144817",
+      "hash": "b58e2192d86875a9",
       "firstTs": "20251108012440",
-      "status": "pending",
-      "lastChanged": "20261113143224",
+      "status": "ok",
+      "lastChanged": "20261204144817",
       "lastNote": "http: only 35 lines; browser: 200, 35 lines; wayback: 1 lines",
       "failures": 0,
-      "lineCount": 39
+      "lineCount": 72
     }
   }
 }

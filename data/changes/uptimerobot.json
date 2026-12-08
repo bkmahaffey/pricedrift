@@ -769,5 +769,37 @@
       "materialRemoved": 6,
       "materialAdded": 6
     }
+  },
+  {
+    "id": "uptimerobot-com-pricing-20261204144817",
+    "url": "https://uptimerobot.com/pricing/",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260902202107",
+    "kind": "copy",
+    "score": 1,
+    "counts": {
+      "price": 0,
+      "limit": 1,
+      "plan": 0
+    },
+    "material": false,
+    "headline": "UptimeRobot: pricing page text changed (no price or limit change detected)",
+    "pairs": [],
+    "added": [
+      "False alert prevention on every plan, Free included. When a check times out or returns an error, other data centers in the same region, including one on a different provider, check it again before we alert you. How we prevent false alerts",
+      "Good for personal and commercial projects. No credit card required!"
+    ],
+    "removed": [
+      "Good for hobby and non-profit projects. No credit card required!",
+      "Set a threshold between 50 ms and 5000 ms, and receive alerts when performance dips or returns to normal."
+    ],
+    "totals": {
+      "removed": 16,
+      "added": 18,
+      "materialRemoved": 4,
+      "materialAdded": 4
+    }
   }
 ]

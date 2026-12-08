@@ -587,5 +587,50 @@
       "materialRemoved": 1,
       "materialAdded": 1
     }
+  },
+  {
+    "id": "lovable-dev-pricing-20261204144817",
+    "url": "https://lovable.dev/pricing",
+    "ts": "20261204144817",
+    "date": "2026-12-04",
+    "source": "http",
+    "prevTs": "20260919105727",
+    "kind": "price",
+    "score": 17,
+    "counts": {
+      "price": 3,
+      "limit": 3,
+      "plan": 1
+    },
+    "material": true,
+    "headline": "Lovable: 3 prices, 3 limits, 1 plan name changed (removed “The free plan includes a daily grant of 5 bui…”; added “Yearly 2 months free”)",
+    "pairs": [],
+    "added": [
+      "Yearly 2 months free",
+      "Free",
+      "$0",
+      "No credit card needed Free grants",
+      "Unlimited collaborators",
+      "$25 / month",
+      "Unlimited users Free grants",
+      "Everything in Free, plus",
+      "Credits roll over for 1 month on monthly plans, or until one month after the end of your annual plan.",
+      "Unlimited lovable.app domains",
+      "$50 / month",
+      "Unlimited users Free grants",
+      "Volume based pricing Unlimited users",
+      "In addition to your credit balance, Pro and Business subscriptions include grants for building, hosting with Cloud, AI features in your apps, and connectors billed by Lovable. The connector grant is 1 credit a month.",
+      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus a monthly grant of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe. It also grants 1 credit a month for connectors billed by Lovable."
+    ],
+    "removed": [
+      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.",
+      "Paid subscribers get their plan's credits added to their balance monthly. This balance can be used flexibly to cover building, Cloud, and AI features in user apps. On top, subscriptions include daily grants of 5 build credits (some regional plans cap these at 30 per month) and a monthly grant of 20 Cloud credits."
+    ],
+    "totals": {
+      "removed": 9,
+      "added": 83,
+      "materialRemoved": 2,
+      "materialAdded": 15
+    }
   }
 ]
